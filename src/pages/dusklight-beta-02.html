@@ -245,9 +245,10 @@
                     <code>/3ds/DuskLight/</code>: <code>zelda.twilight</code> and
                     <code>zelda.lod</code>, then reinsert the card and launch Dusklight.</p
                   ><p
-                    ><code>zelda.lod</code> holds lighter versions of distant models and makes busy
-                    areas faster. It needs Forge 3DS Converter 1.4 or newer; without it the game
-                    still runs, drawing every model at full detail.</p
+                    ><code>zelda.lod</code> is optional. It lets far models and shadow casters use
+                    fewer triangles and needs Forge 3DS Converter 1.4 or newer. If the converter did
+                    not make it, copy <code>zelda.twilight</code> alone; the game then draws every
+                    model at full detail.</p
                   ></div
                 >
               </div>
@@ -319,7 +320,7 @@
           <p
             >Copy the resulting pack to <code>/3ds/DuskLight/zelda.twilight</code> on the SD card.
             The Python extractor does not make <code>zelda.lod</code>; use the desktop converter for
-            the faster level-of-detail file.</p
+            the optional level-of-detail file.</p
           >
         </details>
       </section>
