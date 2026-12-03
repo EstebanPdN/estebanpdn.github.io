@@ -80,7 +80,9 @@ class DusklightBetaTests(unittest.TestCase):
         for target in ('#install', '#extractor', '#report', '#fps-report'):
             self.assertIn(target, self.page.links)
         start = self.source.index('id="sd-files"')
-        self.assertIn('/3ds/DuskLight/zelda.twilight', self.source[start:self.source.index('</div', start)])
+        sd_files = self.source[start:self.source.index('</div', start)]
+        for name in ('/3ds/DuskLight/', 'zelda.twilight', 'zelda.lod'):
+            self.assertIn(name, sd_files)
 
     def test_report_tables_match_the_measured_data(self):
         cells = self.page.cells

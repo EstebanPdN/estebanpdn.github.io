@@ -223,8 +223,8 @@
                 <h4>Convert and find the pack</h4>
                 <p
                   >Wait for <strong>Game data verified</strong>. Click
-                  <strong>Show in folder</strong> to find <code>zelda.twilight</code> beside your
-                  ISO.</p
+                  <strong>Show in folder</strong> to find <code>zelda.twilight</code> and
+                  <code>zelda.lod</code> beside your ISO.</p
                 >
               </div>
               <img
@@ -241,9 +241,13 @@
                 <div id="sd-files"
                   ><p
                     >On your 3DS SD card, open <code>3ds</code> and create a
-                    <code>DuskLight</code> folder if needed. Copy the pack to
-                    <code>/3ds/DuskLight/zelda.twilight</code>, reinsert the card and launch
-                    Dusklight.</p
+                    <code>DuskLight</code> folder if needed. Copy both files to
+                    <code>/3ds/DuskLight/</code>: <code>zelda.twilight</code> and
+                    <code>zelda.lod</code>, then reinsert the card and launch Dusklight.</p
+                  ><p
+                    ><code>zelda.lod</code> holds lighter versions of distant models and makes busy
+                    areas faster. It needs Forge 3DS Converter 1.4 or newer; without it the game
+                    still runs, drawing every model at full detail.</p
                   ></div
                 >
               </div>
@@ -313,8 +317,9 @@
             <pre><code>python3 twilight_pack.py --input "twilight.iso" --output "zelda.twilight"</code></pre>
           </figure>
           <p
-            >Copy the resulting pack to <code>/3ds/DuskLight/zelda.twilight</code> on the SD
-            card.</p
+            >Copy the resulting pack to <code>/3ds/DuskLight/zelda.twilight</code> on the SD card.
+            The Python extractor does not make <code>zelda.lod</code>; use the desktop converter for
+            the faster level-of-detail file.</p
           >
         </details>
       </section>
