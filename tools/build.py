@@ -19,6 +19,8 @@ ROOT = Path(__file__).resolve().parents[1]
 SHARED_SCRIPTS = {'theme.js', 'page-transitions.js', 'interaction-motion.js', 'forge-header.js'}
 SHARED_STYLES = {'page-transitions.css', 'forge-header.css'}
 SCRIPT_TAG = re.compile(r'<script\b[^>]*\bsrc="([^"?]+)(?:\?[^\"]*)?"[^>]*>\s*</script\s*>')
+# Pages whose form uploads tester dumps; only they may connect to the dump endpoint.
+DUMP_UPLOAD_PAGES = {'dusklight-beta-02.html'}
 POLICY = re.compile(r'(http-equiv="Content-Security-Policy"\s+content=")([^\"]+)')
 
 
@@ -74,7 +76,7 @@ def prepare_page(file, header, policy):
         return match[0] if name == 'welcome-init.js' else ''
 
     html = SCRIPT_TAG.sub(collect, html)
-    if file.name == 'dusklight-beta-01.html':
+    if file.name in DUMP_UPLOAD_PAGES:
         policy = policy.replace("connect-src 'self'", "connect-src 'self' https://estebansforge.estebanpdn.chatgpt.site")
     html = POLICY.sub(lambda match: match[1] + policy, html)
     if 'src="theme.js"' not in html:

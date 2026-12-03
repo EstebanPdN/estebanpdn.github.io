@@ -1,0 +1,41 @@
+{
+  "source": "DuskLight protocol round 1 on a real New Nintendo 3DS (forge.test), 2026-12-01 to 2026-12-03. Last measurement of each room; FPS = presented pictures / elapsed seconds; game cap 30 FPS.",
+  "baseline": "Reference sweep R80 (late November, days after Public Beta 01): 399 cases, 303 rooms. In 298 rooms at least one situation ran at 25 FPS or less; in 217 rooms at least one sustained stretch under 20 FPS.",
+  "overall": {"rooms_measured": 295, "hours_measured": 4.9, "mean_fps_per_room": 25.4, "time_weighted_fps": 25.0, "median_fps": 26.0, "cap_fps": 30},
+  "rooms_passing_full_target": {"passing": 75, "of": 305, "target": "average above 25 FPS in every situation and no sustained drop under 20 FPS"},
+  "distribution": [
+    {"range": "28 FPS or more", "rooms": 98},
+    {"range": "25-28 FPS", "rooms": 71},
+    {"range": "20-25 FPS", "rooms": 92},
+    {"range": "15-20 FPS", "rooms": 34},
+    {"range": "under 15 FPS", "rooms": 0}
+  ],
+  "by_area": [
+    {"area": "Interiors (houses, shops)", "rooms": 33, "fps": 27.4},
+    {"area": "Dungeons and grottos", "rooms": 197, "fps": 25.5},
+    {"area": "Overworld (fields, forests, towns)", "rooms": 65, "fps": 23.9}
+  ],
+  "by_activity": [
+    {"activity": "Pause menu", "fps": 26.8},
+    {"activity": "Camera turns", "fps": 25.6},
+    {"activity": "Standing views", "fps": 24.5},
+    {"activity": "Actions", "fps": 24.4},
+    {"activity": "Walking", "fps": 24.3},
+    {"activity": "Items", "fps": 23.6},
+    {"activity": "Targeting", "fps": 22.7}
+  ],
+  "examples_note": "Worst two-second window of the same situation (opening and closing the pause menu, the slowest situation of these rooms in the reference sweep). before = reference sweep R80, after = Beta 02 code; room_avg_after = average over every situation now.",
+  "examples": [
+    {"room": "Grotto 3", "id": "D_SB07/2", "before": 15.79, "after": 29.24, "room_avg_after": 30.34},
+    {"room": "Light Arrows cutscene", "id": "R_SP300/0", "before": 16.84, "after": 29.62, "room_avg_after": 30.6},
+    {"room": "Palace of Twilight", "id": "D_MN08/9", "before": 16.82, "after": 29.35, "room_avg_after": 28.86},
+    {"room": "Palace of Twilight, Zant battle", "id": "D_MN08D/53", "before": 16.04, "after": 28.25, "room_avg_after": 29.73},
+    {"room": "Faron Woods", "id": "F_SP108/0", "before": 16.90, "after": 25.48, "room_avg_after": 28.97},
+    {"room": "Arbiter's Grounds", "id": "D_MN10/14", "before": 18.19, "after": 29.42, "room_avg_after": 30.35},
+    {"room": "Cave of Ordeals", "id": "D_SB01/29", "before": 18.90, "after": 29.64, "room_avg_after": 29.88},
+    {"room": "Goron Mines", "id": "D_MN04/14", "before": 19.19, "after": 29.62, "room_avg_after": 30.5},
+    {"room": "Lakebed Temple", "id": "D_MN01/12", "before": 19.64, "after": 29.06, "room_avg_after": 30.27},
+    {"room": "Snowpeak Ruins", "id": "D_MN11/1", "before": 19.95, "after": 29.45, "room_avg_after": 30.48}
+  ],
+  "still_slow": "Large overworld areas (Ordon Village, Hidden Village, Lake Hylia, Snowpeak summit) still run 16-20 FPS in places."
+}

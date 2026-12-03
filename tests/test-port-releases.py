@@ -26,12 +26,12 @@ class PortReleaseTests(unittest.TestCase):
 
     def test_public_beta_links_its_local_page_without_claiming_a_release(self):
         html = render_release_metadata('<!-- port-release: dusklight -->', ROOT)
-        self.assertIn('href="dusklight-beta-01.html"', html)
-        self.assertIn('Public Beta 01', html)
+        self.assertIn('href="dusklight-beta-02.html"', html)
+        self.assertIn('Public Beta 02', html)
         self.assertNotIn('Stable release', html)
         self.assertEqual(
             render_release_metadata('<!-- port-status: dusklight -->', ROOT),
-            'In development · Public Beta 01',
+            'In development · Public Beta 02',
         )
 
     def test_worms_beta_opens_its_installation_guide(self):

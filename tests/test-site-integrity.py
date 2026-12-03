@@ -192,7 +192,7 @@ def check_site(directory):
             elif key == "doom":
                 require("future improvements" not in text, "Doom must not imply future improvements")
             elif key == "dusklight":
-                require("public beta 01" in text, "Dusklight must point to Public Beta 01")
+                require("public beta 02" in text, "Dusklight must point to Public Beta 02")
             elif key == "sm64ds":
                 require("in development" in text and "nintendo ds" in text, "Super Mario 64 DS must be an in-development Nintendo DS port")
         require("Check it out!" in index.source, "Approved welcome button text is missing")
