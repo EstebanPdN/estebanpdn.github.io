@@ -83,7 +83,7 @@ const consoleMedia = {
   dusklight: {
     name: 'Dusklight',
     platform: 'GAMECUBE → NEW NINTENDO 3DS',
-    description: 'Between light and shadow.\nPublic Beta 01 is out now.',
+    description: 'Between light and shadow.\nPublic Beta 02 is out now.',
     logo: ['logos/dusklight.png', 2310, 495, '0 0 2310 495'],
     // Still Azahar capture of Public Beta 01: Ordon on top, the beta's status screen below.
     top: ['captures/dusklight/public-beta-01-ordon.webp', 720, 240, '0 0 400 240'],

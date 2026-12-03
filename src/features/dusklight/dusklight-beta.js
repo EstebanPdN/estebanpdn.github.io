@@ -1,3 +1,6 @@
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const stepEasing = 'cubic-bezier(.22,.68,.24,1)';
+
 const guide = document.querySelector('.guide-steps');
 const guideSteps = Array.from(guide.children);
 const guideControls = document.querySelector('.guide-controls');
@@ -6,6 +9,7 @@ const nextStep = guideControls.querySelector('.guide-next');
 const stepButtons = [...guideControls.querySelectorAll('[data-guide-step]')];
 const stepCount = guideControls.querySelector('.guide-count');
 let requestedStep = 0;
+let stepDirection = 1;
 
 function showGuideStep(index) {
   guideSteps.forEach((step, position) => {
@@ -15,6 +19,7 @@ function showGuideStep(index) {
     if (position === index) button.setAttribute('aria-current', 'step');
     else button.removeAttribute('aria-current');
   });
+  guideControls.style.setProperty('--guide-progress', index / (guideSteps.length - 1));
   stepCount.textContent = `Step ${index + 1} of ${guideSteps.length}`;
 }
 
@@ -23,11 +28,52 @@ function updateGuideArrows() {
   nextStep.setAttribute('aria-disabled', String(requestedStep === guideSteps.length - 1));
 }
 
+// Steps slide in the direction of travel; the screenshot settles a moment later.
+const stepMotion = {
+  leave: (element) =>
+    element.animate(
+      [
+        { opacity: 1, transform: 'none' },
+        { opacity: 0, transform: `translateX(${-28 * stepDirection}px)` },
+      ],
+      { duration: 170, easing: 'ease-in', fill: 'forwards' },
+    ),
+  enter: (element) => {
+    const image = element.querySelector('img');
+    image?.animate(
+      [
+        { transform: 'scale(.97)', opacity: 0.4 },
+        { transform: 'none', opacity: 1 },
+      ],
+      {
+        duration: 460,
+        delay: 60,
+        easing: stepEasing,
+        fill: 'backwards',
+      },
+    );
+    return element.animate(
+      [
+        { opacity: 0, transform: `translateX(${36 * stepDirection}px)` },
+        { opacity: 1, transform: 'none' },
+      ],
+      { duration: 380, easing: stepEasing, fill: 'both' },
+    );
+  },
+};
+
 function selectGuideStep(index) {
   if (index === requestedStep || index < 0 || index >= guideSteps.length) return;
+  stepDirection = index > requestedStep ? 1 : -1;
   requestedStep = index;
   updateGuideArrows();
-  window.ForgeMotion.change(guide, [guide], () => showGuideStep(index));
+  window.ForgeMotion.change(
+    guide,
+    guideSteps.filter((step) => !step.hidden),
+    () => showGuideStep(index),
+    () => [guideSteps[index]],
+    stepMotion,
+  );
 }
 
 previousStep.addEventListener('click', () => selectGuideStep(requestedStep - 1));
@@ -45,9 +91,30 @@ const progress = form.querySelector('progress');
 const button = form.querySelector('button');
 const endpoint = 'https://estebansforge.estebanpdn.chatgpt.site/api/dusklight/dumps';
 
+// The visual state only decorates the form; validation and upload stay unchanged.
 function showStatus(message, error = false) {
   status.textContent = message;
   status.toggleAttribute('data-error', error);
+  if (!message) delete form.dataset.state;
+  else if (error) form.dataset.state = 'error';
+  else if (progress.hidden) form.dataset.state = 'done';
+  else form.dataset.state = 'sending';
+  if (message && !reducedMotion.matches)
+    status.animate(
+      error
+        ? [
+            { opacity: 0, transform: 'translateX(0)' },
+            { opacity: 1, transform: 'translateX(-6px)', offset: 0.3 },
+            { transform: 'translateX(5px)', offset: 0.55 },
+            { transform: 'translateX(-3px)', offset: 0.8 },
+            { opacity: 1, transform: 'none' },
+          ]
+        : [
+            { opacity: 0, transform: 'translateY(6px)' },
+            { opacity: 1, transform: 'none' },
+          ],
+      { duration: error ? 420 : 320, easing: stepEasing },
+    );
 }
 
 form.addEventListener('submit', (event) => {
@@ -102,3 +169,44 @@ form.addEventListener('submit', (event) => {
   });
   xhr.send(file);
 });
+
+// FPS report: charts are complete in the markup; motion only replays them once in view.
+const fpsReport = document.querySelector('.fps-report');
+if (fpsReport && typeof IntersectionObserver === 'function' && !reducedMotion.matches) {
+  const counters = [...fpsReport.querySelectorAll('.fps-count')];
+  const format = (counter, value) => value.toFixed(Number(counter.dataset.decimals));
+  const countUp = (counter) => {
+    const target = Number(counter.dataset.count);
+    const started = performance.now();
+    const duration = 1300;
+    const frame = (now) => {
+      const progress = Math.min(1, (now - started) / duration);
+      counter.textContent = format(counter, target * (1 - (1 - progress) ** 3));
+      if (progress < 1) requestAnimationFrame(frame);
+    };
+    requestAnimationFrame(frame);
+  };
+  counters.forEach((counter) => {
+    counter.textContent = format(counter, 0);
+  });
+  fpsReport.classList.add('is-armed');
+  const observer = new IntersectionObserver(
+    (entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        observer.unobserve(entry.target);
+        entry.target.classList.add('is-shown');
+        entry.target.querySelectorAll('.fps-count').forEach(countUp);
+      }
+    },
+    { threshold: 0.25 },
+  );
+  fpsReport.querySelectorAll('[data-fps-reveal]').forEach((part) => observer.observe(part));
+  reducedMotion.addEventListener('change', () => {
+    if (!reducedMotion.matches) return;
+    fpsReport.classList.remove('is-armed');
+    counters.forEach((counter) => {
+      counter.textContent = format(counter, Number(counter.dataset.count));
+    });
+  });
+}
