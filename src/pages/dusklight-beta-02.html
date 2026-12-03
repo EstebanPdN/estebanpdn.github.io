@@ -186,19 +186,19 @@
           <p class="hero-lede">Install it, prepare your game files, send what you find.</p>
           <nav class="hero-actions" aria-label="Beta sections"
             ><a class="hero-button is-primary" href="#install"
-              ><span class="hero-button-index" aria-hidden="true"><span>01</span></span
+              ><span class="hero-button-index" aria-hidden="true"><span>1</span></span
               ><span class="hero-button-label">Installation</span
               ><span class="hero-button-arrow" aria-hidden="true">↓</span></a
             ><a class="hero-button" href="#extractor"
-              ><span class="hero-button-index" aria-hidden="true"><span>02</span></span
+              ><span class="hero-button-index" aria-hidden="true"><span>2</span></span
               ><span class="hero-button-label">Extractor guide</span
               ><span class="hero-button-arrow" aria-hidden="true">↓</span></a
             ><a class="hero-button" href="#report"
-              ><span class="hero-button-index" aria-hidden="true"><span>03</span></span
+              ><span class="hero-button-index" aria-hidden="true"><span>3</span></span
               ><span class="hero-button-label">Send a dump</span
               ><span class="hero-button-arrow" aria-hidden="true">↓</span></a
             ><a class="hero-button" href="#fps-report"
-              ><span class="hero-button-index" aria-hidden="true"><span>04</span></span
+              ><span class="hero-button-index" aria-hidden="true"><span>4</span></span
               ><span class="hero-button-label">FPS report</span
               ><span class="hero-button-arrow" aria-hidden="true">↓</span></a
             ></nav
@@ -208,7 +208,7 @@
 
       <section class="beta-card beta-install" id="install" aria-labelledby="install-title">
         <div class="beta-install-copy">
-          <p class="beta-section-mark"><span>01</span>Installation</p>
+          <p class="beta-section-mark"><span>1</span>Installation</p>
           <h2 id="install-title">Install the beta</h2>
           <p
             >In FBI on your New Nintendo 3DS, choose <strong>Remote Install</strong>, then
@@ -241,11 +241,12 @@
       </section>
 
       <section class="beta-card beta-extractor" id="extractor" aria-labelledby="extractor-title">
-        <p class="beta-section-mark"><span>02</span>Extractor guide</p>
+        <p class="beta-section-mark"><span>2</span>Extractor guide</p>
         <h2 id="extractor-title">Prepare the game files</h2>
         <p
-          >Use the Dusklight extractor with your own GameCube Twilight Princess ISO or RVZ (USA or
-          PAL revision 0, GZ2E01 or GZ2P01).</p
+          >Use Forge 3DS Converter with your own GameCube Twilight Princess ISO or RVZ (USA or PAL
+          revision 0, GZ2E01 or GZ2P01). It makes two files, <code>zelda.twilight</code> (game data)
+          and <code>zelda.lod</code> (level of detail); copy both to your SD card.</p
         >
         <section class="beta-guide" aria-label="Forge 3DS Converter guide">
           <div class="guide-top">
@@ -277,7 +278,7 @@
             <li class="guide-step">
               <div>
                 <p class="guide-step-number" aria-hidden="true">Step 2</p>
-                <h4>Convert and find the pack</h4>
+                <h4>Convert and find both files</h4>
                 <p
                   >Wait for <strong>Game data verified</strong>. Click
                   <strong>Show in folder</strong> to find <code>zelda.twilight</code> and
@@ -294,7 +295,7 @@
             <li class="guide-step">
               <div>
                 <p class="guide-step-number" aria-hidden="true">Step 3</p>
-                <h4>Copy to your SD card</h4>
+                <h4>Copy both files to your SD card</h4>
                 <div id="sd-files"
                   ><p
                     >On your 3DS SD card, open <code>3ds</code> and create a
@@ -302,10 +303,10 @@
                     <code>/3ds/DuskLight/</code>: <code>zelda.twilight</code> and
                     <code>zelda.lod</code>, then reinsert the card and launch Dusklight.</p
                   ><p
-                    ><code>zelda.lod</code> is optional. It lets far models and shadow casters use
-                    fewer triangles and needs Forge 3DS Converter 1.4 or newer. If the converter did
-                    not make it, copy <code>zelda.twilight</code> alone; the game then draws every
-                    model at full detail.</p
+                    ><code>zelda.lod</code> (level of detail) draws far models and shadows with
+                    fewer triangles, so the console has less to draw. If an older converter did not
+                    make it, the game still runs from <code>zelda.twilight</code> alone at full
+                    detail.</p
                   ></div
                 >
               </div>
@@ -335,13 +336,13 @@
               ><button
                 type="button"
                 data-guide-step="1"
-                aria-label="Step 2: Convert and find the pack"
+                aria-label="Step 2: Convert and find both files"
                 aria-controls="extractor-steps"
                 >2</button
               ><button
                 type="button"
                 data-guide-step="2"
-                aria-label="Step 3: Copy to your SD card"
+                aria-label="Step 3: Copy both files to your SD card"
                 aria-controls="extractor-steps"
                 >3</button
               ><span class="guide-rail" aria-hidden="true"><span></span></span
@@ -384,7 +385,7 @@
 
       <section class="beta-card beta-report" id="report" aria-labelledby="report-title"
         ><div class="report-intro">
-          <p class="beta-section-mark"><span>03</span>Testing feedback</p>
+          <p class="beta-section-mark"><span>3</span>Testing feedback</p>
           <h2 id="report-title">Send a dump</h2>
           <p
             >Tap <strong>DUMP</strong> on the lower screen and wait for <strong>DONE</strong>. ZIP
@@ -447,11 +448,10 @@
       </section>
 
       <section class="beta-card fps-report" id="fps-report" aria-labelledby="fps-title">
-        <p class="beta-section-mark"><span>04</span>FPS report</p>
-        <h2 id="fps-title">How fast it runs</h2>
+        <p class="beta-section-mark"><span>4</span>FPS report</p>
+        <h2 id="fps-title">Performance</h2>
         <p class="fps-lede"
-          >Measured on a real New Nintendo 3DS across 295 rooms (4.9 hours of play), not in an
-          emulator.</p
+          >Measured on a real New Nintendo 3DS across 295 rooms (4.9 hours of play).</p
         >
 
         <dl class="fps-counters" data-fps-reveal>

@@ -242,8 +242,10 @@
   align-self: stretch;
   padding: 0 12px 0 0;
   border-right: 1px solid currentColor;
+  min-width: 2ch;
+  justify-content: center;
   font:
-    italic 600 21px/1 Twilight Serif,
+    600 22px/1 Twilight Serif,
     Georgia,
     serif;
   font-variant-numeric: lining-nums;
@@ -491,10 +493,10 @@
   height: 30px;
   margin-right: 4px;
   font:
-    italic 600 15px/1 Twilight Serif,
-    Georgia,
-    serif;
-  font-variant-numeric: lining-nums;
+    700 13px/1 'DM Sans',
+    Arial,
+    sans-serif;
+  font-variant-numeric: lining-nums tabular-nums;
   letter-spacing: 0;
 }
 .beta-section-mark span::before {
@@ -955,7 +957,6 @@
   --fps-scale: 30;
 }
 .beta-card .fps-lede {
-  max-width: 640px;
   font-size: 17px;
   color: #e3ddc3;
 }
@@ -1551,7 +1552,10 @@
     justify-self: center;
   }
   .fps-grid {
-    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.15fr) minmax(0, 1fr);
+  }
+  .fps-grid .fps-chart {
+    --label: 172px;
   }
   .fps-distribution {
     grid-column: auto;
