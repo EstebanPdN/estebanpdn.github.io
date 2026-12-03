@@ -7,7 +7,7 @@
   --beta-teal: #79d0bf;
   --beta-line: #ad9c5e59;
   --beta-ease: cubic-bezier(0.22, 0.68, 0.24, 1);
-  max-width: 1160px;
+  max-width: 1480px;
   margin: auto;
   font-variant-numeric: lining-nums;
   padding: 0 clamp(14px, 4vw, 46px) 72px;
@@ -21,9 +21,9 @@
   overflow: hidden;
   display: grid;
   align-content: center;
-  min-height: clamp(540px, 66vh, 660px);
+  min-height: clamp(420px, 52vh, 500px);
   margin: 22px 0 26px;
-  padding: clamp(34px, 6vw, 70px) clamp(20px, 5vw, 60px) clamp(24px, 4vw, 40px);
+  padding: clamp(26px, 3.6vw, 44px) clamp(20px, 4.5vw, 60px) clamp(22px, 3vw, 34px);
   border: 1px solid #a58b5266;
   border-top-color: #d3c17c99;
   border-radius: 4px;
@@ -71,7 +71,7 @@
   z-index: 1;
   right: 1%;
   bottom: 0;
-  width: min(47%, 540px);
+  width: min(42%, 560px);
   height: 100%;
   margin: 0;
   display: grid;
@@ -137,8 +137,8 @@
 .hero-logo {
   position: relative;
   display: block;
-  width: min(100%, 430px);
-  margin: 20px 0 6px;
+  width: min(100%, 380px);
+  margin: 16px 0 4px;
 }
 .hero-logo img {
   width: 100%;
@@ -163,7 +163,7 @@
   align-items: baseline;
   gap: 0 0.28em;
   margin: 4px 0 0;
-  font-size: clamp(44px, 6.6vw, 86px);
+  font-size: clamp(42px, 5.4vw, 76px);
   line-height: 1;
   font-weight: 500;
   letter-spacing: -0.01em;
@@ -193,9 +193,10 @@
 }
 .hero-actions {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 12px;
-  margin-top: clamp(30px, 5vw, 54px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 12px;
+  max-width: min(56%, 720px);
+  margin-top: clamp(20px, 2.6vw, 30px);
 }
 .hero-button {
   position: relative;
@@ -205,8 +206,8 @@
   grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
   gap: 12px;
-  min-height: 62px;
-  padding: 12px 16px 12px 14px;
+  min-height: 54px;
+  padding: 10px 16px 10px 14px;
   border: 1px solid #ad9c5e8c;
   border-radius: 3px;
   background: linear-gradient(180deg, #1e2720e8, #101712eb);
@@ -236,13 +237,23 @@
   transition: transform 0.7s var(--beta-ease);
 }
 .hero-button-index {
-  padding-right: 12px;
+  display: inline-flex;
+  align-items: center;
+  align-self: stretch;
+  padding: 0 12px 0 0;
   border-right: 1px solid currentColor;
   font:
     italic 600 21px/1 Twilight Serif,
     Georgia,
     serif;
+  font-variant-numeric: lining-nums;
   color: var(--beta-gold);
+}
+/* Lining figures sit on the label's centre line; a hair of lift balances the
+   italic's descending tail. */
+.hero-button-index > span {
+  display: block;
+  translate: 0 -0.03em;
 }
 .hero-button-arrow {
   font-size: 17px;
@@ -483,6 +494,7 @@
     italic 600 15px/1 Twilight Serif,
     Georgia,
     serif;
+  font-variant-numeric: lining-nums;
   letter-spacing: 0;
 }
 .beta-section-mark span::before {
@@ -1394,6 +1406,7 @@
   }
   .hero-actions {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 62%;
   }
   .fps-counters {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1462,6 +1475,7 @@
   .hero-actions {
     grid-template-columns: 1fr;
     gap: 9px;
+    max-width: none;
     margin-top: 26px;
   }
   .hero-button {
@@ -1510,5 +1524,39 @@
   .guide-controls button,
   .guide-rail span {
     transition: none;
+  }
+}
+
+/* Wide screens: use the width instead of one long column. Installation sits
+   beside the extractor guide and the three FPS charts share one row. */
+@media (min-width: 1200px) {
+  .beta-page {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    column-gap: 22px;
+    align-items: stretch;
+  }
+  .beta-page > * {
+    grid-column: 1 / -1;
+  }
+  .beta-page > .beta-install {
+    grid-column: 1;
+    grid-template-columns: 1fr;
+    align-content: space-evenly;
+  }
+  .beta-page > .beta-extractor {
+    grid-column: 2;
+  }
+  .beta-install .beta-qr-frame {
+    justify-self: center;
+  }
+  .fps-grid {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .fps-distribution {
+    grid-column: auto;
+  }
+  .fps-columns {
+    height: 230px;
   }
 }
