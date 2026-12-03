@@ -422,17 +422,17 @@ p + p {
   width: var(--s);
   height: var(--s);
   opacity: 0;
-  background: linear-gradient(45deg, transparent 38%, #f0a35acc 46% 54%, transparent 62%), #0b100e;
+  /* Twilight motes: black squares with a thin cyan rim. */
+  background: #050807;
   box-shadow:
-    0 0 0 1px #f0a35ab3,
-    0 0 9px 1px #f0a35a66;
-  transform: rotate(var(--r));
+    0 0 0 1px #5fe1f0d9,
+    0 0 7px 1px #3ccfe466;
 }
 .twilight-embers > i.is-teal {
-  background: linear-gradient(45deg, transparent 38%, #79d0bfcc 46% 54%, transparent 62%), #0b100e;
+  background: #020403;
   box-shadow:
-    0 0 0 1px #79d0bfa6,
-    0 0 9px 1px #79d0bf59;
+    0 0 0 1px #9ef2ff,
+    0 0 10px 2px #5fe1f080;
 }
 @media (prefers-reduced-motion: no-preference) {
   .twilight-embers > i {
@@ -442,24 +442,27 @@ p + p {
 @media (prefers-reduced-motion: reduce) {
   .twilight-embers > i {
     top: var(--y);
-    opacity: 0.45;
+    opacity: 0.5;
   }
 }
+/* Each mote rises, drifts and breaks up into nothing. */
 @keyframes twilight-ember {
   0% {
     opacity: 0;
-    transform: translate(0, 0) rotate(var(--r)) scale(0.6);
+    transform: translate(0, 0) rotate(0deg) scale(0.7);
   }
-  12% {
+  10% {
     opacity: 0.95;
   }
-  75% {
-    opacity: 0.65;
+  60% {
+    opacity: 0.85;
+    transform: translate(calc(var(--dx) * 0.6), calc(-0.6 * var(--travel, 680px)))
+      rotate(calc(var(--r) * 0.08)) scale(1);
   }
   100% {
     opacity: 0;
-    transform: translate(var(--dx), calc(-1 * var(--travel, 680px))) rotate(calc(var(--r) + 240deg))
-      scale(1.15);
+    transform: translate(var(--dx), calc(-1 * var(--travel, 680px))) rotate(calc(var(--r) * 0.15))
+      scale(0.25);
   }
 }
 .twilight-cover-art {
