@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "project": "Esteban’s Forge · v1.0.0",
   "generatedBy": "tools/build-provenance.mjs",
-  "assetFileCount": 527,
+  "assetFileCount": 528,
   "counts": {
     "context-only-permission-not-established": 116,
     "license-named-in-source-record-recheck-rights-holder": 7,
     "source-and-permission-not-documented": 178,
-    "source-recorded-permission-not-established": 226
+    "source-recorded-permission-not-established": 227
   },
   "reviewScope": "This inventory records bundled evidence and file hashes. It does not independently verify copyright ownership, the continued availability of source pages, or permissions beyond the terms recorded in source manifests.",
   "attributionNotice": "A credit or source link does not by itself grant permission to copy, adapt, or redistribute a work. Unknown permissions remain unknown.",
@@ -1686,7 +1686,7 @@
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.7.file",
+          "field": "assets.8.file",
           "details": {
             "file": "collection-amber-twilight.webp",
             "source_page": "https://www.nintendo.co.jp/wiiu/azaj/index.html",
@@ -1714,7 +1714,7 @@
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.8.file",
+          "field": "assets.9.file",
           "details": {
             "file": "converter-choose-iso.webp",
             "title": "DuskLight port on the Forge 3DS Converter ISO picker",
@@ -1740,7 +1740,7 @@
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.9.file",
+          "field": "assets.10.file",
           "details": {
             "file": "converter-ready.webp",
             "title": "Forge 3DS Converter completion screen",
@@ -1766,7 +1766,7 @@
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.10.file",
+          "field": "assets.11.file",
           "details": {
             "file": "converter-sd-folder.webp",
             "title": "Example DuskLight folder on an SD card",
@@ -1861,7 +1861,7 @@
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.3.file",
+          "field": "assets.4.file",
           "details": {
             "file": "hyrule.webp",
             "title": "Hyrule in peace landscape from public original-game gallery",
@@ -1889,7 +1889,7 @@
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.2.file",
+          "field": "assets.3.file",
           "details": {
             "file": "link-epona.webp",
             "title": "Link riding Epona original promotional artwork",
@@ -1917,7 +1917,7 @@
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.5.file",
+          "field": "assets.6.file",
           "details": {
             "file": "manual-cover.webp",
             "title": "Original GameCube Twilight Princess booklet cover",
@@ -1945,7 +1945,7 @@
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.6.file",
+          "field": "assets.7.file",
           "details": {
             "file": "manual-moss-texture.webp",
             "title": "Blank dark moss paper from original GameCube manual controller spread",
@@ -1985,9 +1985,36 @@
       "permissionStatus": "source-recorded-permission-not-established"
     },
     {
+      "path": "public/assets/dusklight/public-beta-02-qr.png",
+      "bytes": 543,
+      "sha256": "3dd678744d30708c418979cae1486537b003df119804b803d2c3ca738d7bf18c",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.1.file",
+          "details": {
+            "file": "public-beta-02-qr.png",
+            "title": "DuskLight Public Beta 02 installer QR",
+            "source_url": "https://github.com/EstebanPdN/dusklight-3ds/releases/download/beta-02/DuskLight-Public-Beta-02.cia",
+            "processing": "Supplied by EstebanPdN with the Public Beta 02 build. Encodes the direct CIA download URL; verified pixel-identical to qrencode output for that URL (level L, 8 px modules, 2-module margin)."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
       "path": "public/assets/dusklight/sources.json",
-      "bytes": 8020,
-      "sha256": "b9014a4a392cecd3b119e2372a6d94ce471b2ed51163cac5a0809ea7ce8e45cb",
+      "bytes": 8462,
+      "sha256": "efc5c80e1fc933aba54521684f0e3a465c1ead11ac5c90f8e298787b48991412",
       "evidence": [
         {
           "record": "public/assets/dusklight/font-sources.json",
@@ -2023,7 +2050,7 @@
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.4.file",
+          "field": "assets.5.file",
           "details": {
             "file": "twilight-story.webp",
             "title": "Link and cloaked Zelda original illustration",
@@ -2051,7 +2078,7 @@
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.1.file",
+          "field": "assets.2.file",
           "details": {
             "file": "wolf-midna.webp",
             "title": "Wolf Link and Midna original promotional artwork",

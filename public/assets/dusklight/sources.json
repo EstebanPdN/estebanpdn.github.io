@@ -24,6 +24,12 @@
       "processing": "Generated locally with qrencode from the direct CIA download URL."
     },
     {
+      "file": "public-beta-02-qr.png",
+      "title": "DuskLight Public Beta 02 installer QR",
+      "source_url": "https://github.com/EstebanPdN/dusklight-3ds/releases/download/beta-02/DuskLight-Public-Beta-02.cia",
+      "processing": "Supplied by EstebanPdN with the Public Beta 02 build. Encodes the direct CIA download URL; verified pixel-identical to qrencode output for that URL (level L, 8 px modules, 2-module margin)."
+    },
+    {
       "file": "wolf-midna.webp",
       "title": "Wolf Link and Midna original promotional artwork",
       "type": "transparent artwork",
