@@ -1089,15 +1089,21 @@
 .fps-columns small {
   position: absolute;
   top: calc(100% + 10px);
+  left: 0;
+  right: 0;
   font:
-    600 13px/1.2 'DM Sans',
+    600 13px/1.25 'DM Sans',
     Arial,
     sans-serif;
   color: var(--beta-text);
+  text-align: center;
   white-space: nowrap;
 }
+/* The unit sits under the range so neighbouring labels never touch. */
 .fps-columns small::after {
-  content: ' FPS';
+  content: 'FPS';
+  display: block;
+  font-size: 11px;
   color: var(--beta-muted);
   font-weight: 400;
 }
@@ -1114,7 +1120,7 @@
   --tone: #f6e2a4;
 }
 .fps-distribution {
-  padding-bottom: 46px;
+  padding-bottom: 58px;
 }
 
 /* Horizontal bars on a 0–30 FPS scale with the 25 FPS line. */
@@ -1190,6 +1196,15 @@
     Arial,
     sans-serif;
   color: var(--beta-muted);
+}
+/* Narrow charts keep only 0, 25 and 30 so the ticks never overlap. */
+.fps-chart {
+  container-type: inline-size;
+}
+@container (max-width: 520px) {
+  .fps-scale span:is([style*='--at: 10'], [style*='--at: 20']) {
+    display: none;
+  }
 }
 .fps-scale .is-target {
   color: var(--beta-teal);
@@ -1551,16 +1566,7 @@
   .beta-install .beta-qr-frame {
     justify-self: center;
   }
-  .fps-grid {
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.15fr) minmax(0, 1fr);
-  }
   .fps-grid .fps-chart {
     --label: 172px;
-  }
-  .fps-distribution {
-    grid-column: auto;
-  }
-  .fps-columns {
-    height: 230px;
   }
 }
