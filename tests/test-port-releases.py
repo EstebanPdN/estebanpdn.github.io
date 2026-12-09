@@ -39,10 +39,10 @@ class PortReleaseTests(unittest.TestCase):
         self.assertIn('href="worms-3d.html#install"', html)
         self.assertIn('Public Beta 02', html)
 
-    def test_mario_beta_links_to_its_data_guide(self):
+    def test_mario_stable_links_to_its_release(self):
         html = render_release_metadata('<!-- port-release: sm64ds -->', ROOT)
-        self.assertIn('super-mario-64-ds.html#install', html)
-        self.assertIn('Public Beta 01', html)
+        self.assertIn('EstebanPdN/super-mario-64-3ds/releases/tag/v1.0', html)
+        self.assertIn('Stable release · v1.0', html)
 
     def test_unknown_project_fails_the_build(self):
         with self.assertRaises(KeyError):

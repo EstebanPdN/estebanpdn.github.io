@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Replace the Super Mario 64 DS beta guide with the v1.0 installation guide: Forge 3DS Converter (latest) makes `data.sm64ds`, the CIA installs with FBI, and beta users get upgrade steps.
 - Add the Dusklight Public Beta 02 page with an animated twilight hero, section buttons, the GitHub CIA download and FBI QR, release notes link, a step-animated extractor guide, a restyled dump form and a chart-based FPS report measured on a New Nintendo 3DS.
 - Point the Dusklight release label, game page buttons and homepage description to Public Beta 02, and state that public betas exist instead of calling the project unreleased.
 - Send the old Public Beta 01 address to the Public Beta 02 page, keeping its section anchor; keep the Beta 01 extractor download.

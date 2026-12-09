@@ -2089,3 +2089,8 @@ body[data-game='sm64ds'] {
   max-width: 72ch;
   margin-top: 0.75rem;
 }
+.ds-install-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}

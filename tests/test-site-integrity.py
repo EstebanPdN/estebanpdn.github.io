@@ -194,7 +194,7 @@ def check_site(directory):
             elif key == "dusklight":
                 require("public beta 02" in text, "Dusklight must point to Public Beta 02")
             elif key == "sm64ds":
-                require("in development" in text and "nintendo ds" in text, "Super Mario 64 DS must be an in-development Nintendo DS port")
+                require("v1.0" in text and "nintendo ds" in text, "Super Mario 64 DS must show its v1.0 Nintendo DS port")
         require("Check it out!" in index.source, "Approved welcome button text is missing")
 
     icon = directory / "assets/brand/estebans-forge-icon.png"
@@ -250,7 +250,8 @@ def check_site(directory):
             require(page.with_id(journal) is not None, f"{filename}: completed port needs its gameplay section")
         elif key == "sm64ds":
             guide = page.with_id("install")
-            require(guide is not None and all(word in guide.text() for word in ("beta-01", "CIA", "3DSX", "prepared.sm64ds", "build142-data.bin")), "Mario needs installation instructions for both beta downloads")
+            require(guide is not None and all(word in guide.text() for word in ("v1.0", "CIA", "data.sm64ds", "Forge 3DS Converter", "SD:/3ds/sm64ds/")), "Mario needs v1.0 installation instructions with the converter")
+            require(guide is not None and any(node.tag == "a" and node.attrs.get("href") == "https://github.com/EstebanPdN/forge-3ds-converter/releases/latest" for node in guide.all()), "Mario must link the latest Forge 3DS Converter")
         elif key == "viper":
             require(page.with_id("viper-gallery") is not None and len([node for node in page.nodes if node.has_class("vb-scene")]) == 7, "Red Viper Color needs its menu preview and six captured scenes")
             require("design preview" in page.root.text().casefold() and "azahar" in page.root.text().casefold(), "Red Viper Color must distinguish menu designs from Azahar captures")

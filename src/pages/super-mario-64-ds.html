@@ -55,7 +55,7 @@
     <main class="ds-page" id="project-main">
       <nav class="ds-file-nav" aria-label="Project menu"
         ><a href="index.html#collection">◀ Collection</a><span>ESTEBAN’S FORGE / FILE 007</span
-        ><a href="#install">Install beta-01 ↓</a></nav
+        ><a href="#install">Install v1.0 ↓</a></nav
       >
       <section class="ds-start" aria-labelledby="project-title">
         <div class="ds-hero-lcd"
@@ -142,7 +142,7 @@
                   class="ds-status-progress"
                   style="--ds-port-progress:85%"
                   ><span class="ds-status-fill" aria-hidden="true"></span
-                  ><span class="ds-status-copy">Port development: 85%. Public beta-01.</span></p
+                  ><span class="ds-status-copy">Port development: 85%. Version 1.0 is out.</span></p
                 ></div
               ></div
             ></section
@@ -165,7 +165,7 @@
             </div>
             <a class="ds-empty-slot" href="#install"
               ><span class="ds-pixel-sprite ds-gba-cartridge-icon" aria-hidden="true"></span
-              ><span>Install the public beta<br />&amp; prepare your SD card.</span></a
+              ><span>Install v1.0<br />&amp; prepare your SD card.</span></a
             >
             <div class="ds-touch-footer"
               ><span class="ds-pixel-sprite ds-brightness-icon" aria-hidden="true"></span
@@ -180,83 +180,116 @@
         </div>
         <div class="ds-system-foot"
           ><span>NINTENDO DS / THE ORIGINAL ADVENTURE</span
-          ><span>PROJECT FILE · IN DEVELOPMENT</span></div
+          ><span>PROJECT FILE · VERSION 1.0</span></div
         >
       </section>
       <section class="ds-workshop ds-install" id="install" aria-labelledby="install-title">
         <div class="ds-window-bar" id="ds-project-notes"
-          ><span>PUBLIC BETA 01</span><span>SD CARD</span></div
+          ><span>VERSION 1.0</span><span>SD CARD</span></div
         >
         <div class="ds-install-intro">
-          <h2 id="install-title">Install Super Mario 64 DS</h2>
+          <h2 id="install-title">Install Super Mario 64 3DS v1.0</h2>
           <p
-            >Start with your own European Nintendo DS copy of Super Mario 64 DS. Both downloads use
-            the ASMP revision 0 dump (16,777,216 bytes). Keep your existing saves and settings in
-            <code>SD:/3ds/sm64ds/</code>.</p
+            >Start with your own European Nintendo DS copy of Super Mario 64 DS: the ASMP revision 0
+            dump (16,777,216 bytes). Forge 3DS Converter turns it into one file,
+            <code>data.sm64ds</code>, and the v1.0 CIA reads it from <code>SD:/3ds/sm64ds/</code>.
+            Runs on Old 3DS (30 FPS) and New 3DS (60 FPS).</p
           >
-          <a
-            class="ds-outline-button"
-            href="https://github.com/EstebanPdN/sm64ds-3ds/releases/tag/beta-01"
-            >Download beta-01</a
+          <p class="ds-install-buttons"
+            ><a
+              class="ds-outline-button"
+              href="https://github.com/EstebanPdN/super-mario-64-3ds/releases/tag/v1.0"
+              >Download v1.0 (CIA)</a
+            >
+            <a
+              class="ds-outline-button"
+              href="https://github.com/EstebanPdN/forge-3ds-converter/releases/latest"
+              >Download Forge 3DS Converter</a
+            ></p
           >
         </div>
         <div class="ds-workshop-layout">
           <div
-            ><h3>CIA · Install on the HOME Menu</h3>
+            ><h3>1 · Make data.sm64ds on a computer</h3>
             <ol
               ><li
-                >Create <code>SD:/3ds/sm64ds/</code> and copy your European <code>.nds</code> dump
-                into it. If you already have a verified <code>prepared.sm64ds</code>, you can use
-                that instead.</li
+                >Download the
+                <a href="https://github.com/EstebanPdN/forge-3ds-converter/releases/latest"
+                  >latest Forge 3DS Converter</a
+                >
+                (1.6 or later) for your computer:
+                <a
+                  href="https://github.com/EstebanPdN/forge-3ds-converter/releases/latest/download/Forge-3DS-Converter-mac-arm64.zip"
+                  >Mac (Apple silicon)</a
+                >,
+                <a
+                  href="https://github.com/EstebanPdN/forge-3ds-converter/releases/latest/download/Forge-3DS-Converter-mac-intel.zip"
+                  >Mac (Intel)</a
+                >,
+                <a
+                  href="https://github.com/EstebanPdN/forge-3ds-converter/releases/latest/download/Forge-3DS-Converter-windows-x64.zip"
+                  >Windows (x64)</a
+                >
+                or
+                <a
+                  href="https://github.com/EstebanPdN/forge-3ds-converter/releases/latest/download/Forge-3DS-Converter-linux-x64.tar.gz"
+                  >Linux (x64)</a
+                >.</li
               >
               <li
-                >Install <code>SM64DS-Beta-01.cia</code> with FBI. To use the QR on the release
-                page, choose <strong>Remote Install → Scan QR Code</strong> in FBI.</li
+                >Extract the whole archive and open <strong>Forge 3DS Converter</strong>. Already on
+                1.5? Open it and click <strong>Update</strong>.</li
               >
               <li
-                >Launch the game and let it prepare the ROM on first startup. The CIA includes the
-                native renderer banks. Once the star appears on the lower screen, touch it to
-                start.</li
+                >Select <strong>Super Mario 64 DS</strong>, then drop in your European
+                <code>.nds</code> or choose it from your computer. When verification finishes, the
+                converter writes <code>data.sm64ds</code>.</li
               ></ol
             >
           </div>
           <div
-            ><h3>3DSX · Prepare the SD data on a computer</h3>
+            ><h3>2 · Copy it and install the CIA</h3>
             <ol
               ><li
-                >Download the
-                <a href="https://github.com/EstebanPdN/sm64ds-3ds/archive/refs/tags/beta-01.zip"
-                  >beta-01 source ZIP</a
-                >
-                and extract it. Install Git and Python 3.11 or later.</li
+                >Create <code>SD:/3ds/sm64ds/</code> on your SD card and copy
+                <code>data.sm64ds</code> into it.</li
               >
               <li
-                >Open a terminal in the extracted project and follow the
-                <a
-                  href="https://github.com/EstebanPdN/sm64ds-3ds/blob/beta-01/tools/native_renderer/README.md"
-                  >converter commands for beta-01</a
-                >. Supply your European <code>.nds</code> as the input. The first run downloads the
-                pinned dependencies.</li
+                >Install <code>Super-Mario-64-3DS-v1.0.cia</code> with FBI, from your SD card or
+                with <strong>Remote Install → Scan QR Code</strong> using the QR on the
+                <a href="https://github.com/EstebanPdN/super-mario-64-3ds/releases/tag/v1.0"
+                  >release page</a
+                >.</li
               >
               <li
-                >Copy <code>prepared.sm64ds</code>, <code>build142-data.bin</code> and the entire
-                <code>native/</code> folder from the converter output to
-                <code>SD:/3ds/sm64ds/</code>. Keep the 542 native banks together.</li
-              >
-              <li
-                >Copy <code>SM64DS-Public-Beta-01.3dsx</code> to the same folder. Launch it from
-                Homebrew Launcher and touch the star.</li
+                >Launch Super Mario 64 3DS from the HOME Menu and touch the star on the lower screen
+                to continue.</li
               ></ol
             >
           </div>
         </div>
+        <details class="ds-install-help" open
+          ><summary>Coming from beta-01 or beta-02?</summary>
+          <p
+            >The game files changed, so your old files do not work with v1.0. Make
+            <code>data.sm64ds</code> again with Forge 3DS Converter 1.6 or later and copy it to
+            <code>SD:/3ds/sm64ds/</code>. Delete the old <code>prepared.sm64ds</code>,
+            <code>mario.sm64ds</code>, <code>build142-data.bin</code> and <code>native/</code> files
+            from that folder. Keep <code>user-test.sav</code> and <code>settings.ini</code>: your
+            saves and settings carry over.</p
+          >
+        </details>
         <details class="ds-install-help"
-          ><summary>How do I check the ROM or a missing data file?</summary>
+          ><summary>How do I check the ROM or the download?</summary>
           <p
             >The supported ROM has SHA-1 <code>1367529f2cb23e76ef295cb1727333ae8f0a6cd7</code>. If
-            the CIA cannot find it, check that the extracted <code>.nds</code> is directly inside
-            <code>SD:/3ds/sm64ds/</code>. If the 3DSX reports missing BUILD 142 data, copy all three
-            converter outputs into that folder and check for an extra nested directory.</p
+            the game cannot find its data, check that <code>data.sm64ds</code> is directly inside
+            <code>SD:/3ds/sm64ds/</code>, not in an extra nested folder. Use
+            <code>SHA256SUMS.txt</code> on the release page to verify the CIA. To report a bug,
+            include your console model and the version on the lower screen (VER 1.0) in a
+            <a href="https://github.com/EstebanPdN/super-mario-64-3ds/issues/new?template=bug.yml"
+              >bug report</a
+            >.</p
           >
         </details>
       </section>
@@ -520,9 +553,10 @@
               ><b aria-hidden="true">+</b></summary
             ><div class="answer"
               ><p
-                >Yes. Choose the CIA or 3DSX from
-                <a href="https://github.com/EstebanPdN/sm64ds-3ds/releases/tag/beta-01">beta-01</a>,
-                then follow the <a href="#install">SD preparation guide</a> for that format.</p
+                >Yes. Download the CIA from
+                <a href="https://github.com/EstebanPdN/super-mario-64-3ds/releases/tag/v1.0">v1.0</a
+                >, then follow the <a href="#install">installation guide</a> to prepare your SD
+                card.</p
               ></div
             ></details
           ><details data-disclosure
@@ -553,8 +587,12 @@
               ><b aria-hidden="true">+</b></summary
             ><div class="answer"
               ><p
-                >The <a href="#install">installation guide</a> links to the beta-01 converter for
-                Homebrew Launcher. The CIA can prepare your DS dump on the console.</p
+                >Use the
+                <a href="https://github.com/EstebanPdN/forge-3ds-converter/releases/latest"
+                  >latest Forge 3DS Converter</a
+                >
+                (1.6 or later) on Mac, Windows or Linux. It makes <code>data.sm64ds</code>; the
+                <a href="#install">installation guide</a> explains each step.</p
               ></div
             ></details
           ></div

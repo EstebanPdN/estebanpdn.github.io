@@ -47,10 +47,9 @@
     },
     "sm64ds": {
       "page": "super-mario-64-ds.html",
-      "stable": null,
-      "beta": {
-        "version": "Public Beta 01",
-        "url": "super-mario-64-ds.html#install"
+      "stable": {
+        "version": "v1.0",
+        "url": "https://github.com/EstebanPdN/super-mario-64-3ds/releases/tag/v1.0"
       }
     },
     "dusklight": {
