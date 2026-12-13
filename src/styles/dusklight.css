@@ -1105,6 +1105,71 @@ p + p {
   margin-top: 22px;
   text-align: center;
 }
+/* Public Beta 03 captures: each top screen above its narrower lower screen. */
+.twilight-captures {
+  padding: 40px 5.3% 34px;
+  background: radial-gradient(70% 80% at 85% 0%, #e0c58110, transparent 60%), #121a16;
+  border-top: 1px solid #a7966560;
+}
+.twilight-captures .art-heading .twilight-button {
+  margin-top: 0;
+  flex: none;
+}
+.capture-pairs {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}
+.capture-pair {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  height: 100%;
+  margin: 0;
+  padding: 12px 12px 14px;
+  border: 3px double #948458;
+  background: #101913;
+  box-shadow:
+    0 0 0 5px #17201a,
+    inset 0 0 40px #0006;
+}
+.capture-pair img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #000;
+  box-shadow: 0 0 0 1px #000;
+}
+.capture-pair .capture-bottom {
+  width: 80%;
+}
+.capture-pair figcaption {
+  margin-top: 4px;
+  font:
+    9px/1.5 'DM Sans',
+    Arial;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #d4c9a0;
+}
+@media (max-width: 1100px) {
+  .capture-pairs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .twilight-captures .art-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .capture-pairs {
+    grid-template-columns: 1fr;
+  }
+}
 .twilight-record {
   display: grid;
   grid-template-columns: 1fr 1fr;

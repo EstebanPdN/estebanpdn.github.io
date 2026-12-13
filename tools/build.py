@@ -20,7 +20,7 @@ SHARED_SCRIPTS = {'theme.js', 'page-transitions.js', 'interaction-motion.js', 'f
 SHARED_STYLES = {'page-transitions.css', 'forge-header.css'}
 SCRIPT_TAG = re.compile(r'<script\b[^>]*\bsrc="([^"?]+)(?:\?[^\"]*)?"[^>]*>\s*</script\s*>')
 # Pages whose form uploads tester dumps; only they may connect to the dump endpoint.
-DUMP_UPLOAD_PAGES = {'dusklight-beta-02.html'}
+DUMP_UPLOAD_PAGES = {'dusklight-beta-03.html'}
 POLICY = re.compile(r'(http-equiv="Content-Security-Policy"\s+content=")([^\"]+)')
 
 
