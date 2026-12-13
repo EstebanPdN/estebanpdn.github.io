@@ -1,0 +1,12 @@
+{
+  "source": "Public Beta 03 release notes (GitHub pre-release beta-03, 2026-12-13): the same 80 rooms measured on a real New Nintendo 3DS for Public Beta 02 and Public Beta 03. Averages; individual frames still drop.",
+  "rooms_compared": 80,
+  "comparison": [
+    {"measure": "Average per room", "beta_02": "25.3 FPS", "beta_03": "28.0 FPS"},
+    {"measure": "Median room", "beta_02": "25.8 FPS", "beta_03": "28.8 FPS"},
+    {"measure": "Rooms at 30 FPS", "beta_02": "13", "beta_03": "31"},
+    {"measure": "Rooms under 20 FPS", "beta_02": "11", "beta_03": "1"},
+    {"measure": "GPU time per picture", "beta_02": "27.5 ms", "beta_03": "21.8 ms"}
+  ],
+  "still_slow": "Large overworld areas run at 22-25 FPS, the Palace of Twilight near 18, and occasional graphical glitches remain."
+}
