@@ -263,7 +263,7 @@ def check_site(directory):
             captures = page.with_id("port-captures")
             require(captures is not None and len([node for node in captures.all() if node.tag == "img" and "beta-03/" in node.attrs.get("src", "")]) == 8,
                     "Dusklight needs its four Public Beta 03 screen pairs")
-            require(captures is not None and "azahar" in captures.text().casefold(), "Dusklight must say its captures come from Azahar")
+            require(captures is not None and "performance tests were done on a new 3ds" in captures.text().casefold(), "Dusklight must identify the system used for performance tests")
         else:
             require("development captures will appear here" in page.root.text().casefold(), f"{filename}: unreleased project needs its forthcoming-captures message")
 
