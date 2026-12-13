@@ -187,29 +187,276 @@
             >A new lower screen, 28 FPS on average. Install it and send what you find.</p
           >
           <nav class="hero-actions" aria-label="Beta sections"
-            ><a class="hero-button" href="#whats-new"
-              ><span class="hero-button-index" aria-hidden="true"><span>1</span></span
-              ><span class="hero-button-label">What’s new</span
-              ><span class="hero-button-arrow" aria-hidden="true">↓</span></a
             ><a class="hero-button is-primary" href="#install"
-              ><span class="hero-button-index" aria-hidden="true"><span>2</span></span
+              ><span class="hero-button-index" aria-hidden="true"><span>1</span></span
               ><span class="hero-button-label">Installation</span
               ><span class="hero-button-arrow" aria-hidden="true">↓</span></a
             ><a class="hero-button" href="#extractor"
-              ><span class="hero-button-index" aria-hidden="true"><span>3</span></span
+              ><span class="hero-button-index" aria-hidden="true"><span>2</span></span
               ><span class="hero-button-label">Extractor guide</span
               ><span class="hero-button-arrow" aria-hidden="true">↓</span></a
             ><a class="hero-button" href="#report"
-              ><span class="hero-button-index" aria-hidden="true"><span>4</span></span
+              ><span class="hero-button-index" aria-hidden="true"><span>3</span></span
               ><span class="hero-button-label">Send a dump</span
+              ><span class="hero-button-arrow" aria-hidden="true">↓</span></a
+            ><a class="hero-button" href="#whats-new"
+              ><span class="hero-button-index" aria-hidden="true"><span>4</span></span
+              ><span class="hero-button-label">What’s new on the Beta 03</span
               ><span class="hero-button-arrow" aria-hidden="true">↓</span></a
             ></nav
           ></div
         >
       </header>
 
+      <section class="beta-card beta-install" id="install" aria-labelledby="install-title">
+        <div class="beta-install-copy">
+          <p class="beta-section-mark"><span>1</span>Installation</p>
+          <h2 id="install-title">Install the beta</h2>
+          <p
+            >In FBI on your New Nintendo 3DS, choose <strong>Remote Install</strong>, then
+            <strong>Scan QR Code</strong>. You can also download the CIA and install it from your SD
+            card.</p
+          >
+          <p class="beta-install-note"
+            >Beta 03 installs over every earlier build. Your saves, <code>zelda.twilight</code> and
+            <code>zelda.lod</code> stay valid.</p
+          >
+          <div class="beta-install-actions"
+            ><a
+              class="twilight-button is-primary beta-download"
+              href="https://github.com/EstebanPdN/dusklight-3ds/releases/download/beta-03/DuskLight-Public-Beta-03.cia"
+              >Download CIA <span aria-hidden="true">↓</span></a
+            ><a
+              class="twilight-button"
+              href="https://github.com/EstebanPdN/dusklight-3ds/releases/tag/beta-03"
+              target="_blank"
+              rel="noreferrer"
+              >Release notes on GitHub <span aria-hidden="true">↗</span></a
+            ></div
+          >
+        </div>
+        <figure class="beta-qr-frame"
+          ><img
+            class="beta-qr"
+            src="assets/dusklight/public-beta-03-qr.png"
+            width="328"
+            height="328"
+            alt="FBI installation QR for the Dusklight Public Beta 03 CIA"
+          /><figcaption>Scan with FBI</figcaption></figure
+        >
+      </section>
+
+      <section class="beta-card beta-extractor" id="extractor" aria-labelledby="extractor-title">
+        <p class="beta-section-mark"><span>2</span>Extractor guide</p>
+        <h2 id="extractor-title">Prepare the game files</h2>
+        <p
+          >Use Forge 3DS Converter with your own GameCube Twilight Princess ISO or RVZ (USA or PAL
+          revision 0, GZ2E01 or GZ2P01). It makes two files, <code>zelda.twilight</code> (game data)
+          and <code>zelda.lod</code> (level of detail); copy both to your SD card. Files made for
+          Beta 02 still work.</p
+        >
+        <section class="beta-guide" aria-label="Forge 3DS Converter guide">
+          <div class="guide-top">
+            <h3 class="guide-heading">Forge 3DS Converter</h3>
+            <a
+              class="twilight-button is-primary"
+              href="https://github.com/EstebanPdN/forge-3ds-converter/releases/latest"
+              >Download Forge 3DS Converter <span aria-hidden="true">↓</span></a
+            >
+          </div>
+          <ol class="guide-steps" id="extractor-steps">
+            <li class="guide-step">
+              <div>
+                <p class="guide-step-number" aria-hidden="true">Step 1</p>
+                <h4>Select your disc image</h4>
+                <p
+                  >Open Forge 3DS Converter and select <strong>DuskLight</strong>. Drag your ISO or
+                  RVZ onto the window or click <strong>Choose ISO or RVZ</strong> to browse for
+                  it.</p
+                >
+              </div>
+              <img
+                src="assets/dusklight/converter-choose-iso.webp"
+                width="1060"
+                height="960"
+                alt="DuskLight converter with the ISO drop area and the Choose ISO button"
+              />
+            </li>
+            <li class="guide-step">
+              <div>
+                <p class="guide-step-number" aria-hidden="true">Step 2</p>
+                <h4>Convert and find both files</h4>
+                <p
+                  >Wait for <strong>Game data verified</strong>. Click
+                  <strong>Show in folder</strong> to find <code>zelda.twilight</code> and
+                  <code>zelda.lod</code> beside your ISO.</p
+                >
+              </div>
+              <img
+                src="assets/dusklight/converter-ready.webp"
+                width="1060"
+                height="960"
+                alt="Completed conversion at 100% with Game data verified and the Show in folder button"
+              />
+            </li>
+            <li class="guide-step">
+              <div>
+                <p class="guide-step-number" aria-hidden="true">Step 3</p>
+                <h4>Copy both files to your SD card</h4>
+                <div id="sd-files"
+                  ><p
+                    >On your 3DS SD card, open <code>3ds</code> and create a
+                    <code>DuskLight</code> folder if needed. Copy both files to
+                    <code>/3ds/DuskLight/</code>: <code>zelda.twilight</code> and
+                    <code>zelda.lod</code>, then reinsert the card and launch Dusklight.</p
+                  ><p
+                    ><code>zelda.lod</code> (level of detail) draws far models and shadows with
+                    fewer triangles, so the console has less to draw. If an older converter did not
+                    make it, the game still runs from <code>zelda.twilight</code> alone at full
+                    detail.</p
+                  ></div
+                >
+              </div>
+              <img
+                src="assets/dusklight/converter-sd-folder.webp"
+                width="1110"
+                height="593"
+                alt="Example SD card folder open at 3ds/DuskLight with zelda.twilight selected"
+              />
+            </li>
+          </ol>
+          <nav class="guide-controls" aria-label="Extractor steps" hidden>
+            <button
+              type="button"
+              class="guide-previous"
+              aria-label="Previous step"
+              aria-controls="extractor-steps"
+              >←</button
+            >
+            <span class="guide-dots"
+              ><button
+                type="button"
+                data-guide-step="0"
+                aria-label="Step 1: Select your disc image"
+                aria-controls="extractor-steps"
+                >1</button
+              ><button
+                type="button"
+                data-guide-step="1"
+                aria-label="Step 2: Convert and find both files"
+                aria-controls="extractor-steps"
+                >2</button
+              ><button
+                type="button"
+                data-guide-step="2"
+                aria-label="Step 3: Copy both files to your SD card"
+                aria-controls="extractor-steps"
+                >3</button
+              ><span class="guide-rail" aria-hidden="true"><span></span></span
+            ></span>
+            <button
+              type="button"
+              class="guide-next"
+              aria-label="Next step"
+              aria-controls="extractor-steps"
+              >→</button
+            >
+            <span class="sr-only guide-count" role="status"></span>
+          </nav>
+        </section>
+        <details class="beta-guide cli-guide">
+          <summary>Use the Python extractor instead</summary>
+          <p
+            >Download and unzip the script, then place your ISO beside
+            <code>twilight_pack.py</code> and name it <code>twilight.iso</code>. Open a terminal in
+            that folder and run the command for your computer.</p
+          >
+          <a class="twilight-button" href="downloads/dusklight-beta-02-extractor.zip" download
+            >Download Python extractor <span aria-hidden="true">↓</span></a
+          >
+          <figure>
+            <figcaption>Windows</figcaption>
+            <pre><code>py -3 twilight_pack.py --input "twilight.iso" --output "zelda.twilight"</code></pre>
+          </figure>
+          <figure>
+            <figcaption>macOS / Linux</figcaption>
+            <pre><code>python3 twilight_pack.py --input "twilight.iso" --output "zelda.twilight"</code></pre>
+          </figure>
+          <p
+            >Copy the resulting pack to <code>/3ds/DuskLight/zelda.twilight</code> on the SD card.
+            The Python extractor does not make <code>zelda.lod</code>; use the desktop converter for
+            the optional level-of-detail file.</p
+          >
+        </details>
+      </section>
+
+      <section class="beta-card beta-report" id="report" aria-labelledby="report-title"
+        ><div class="report-intro">
+          <p class="beta-section-mark"><span>3</span>Testing feedback</p>
+          <h2 id="report-title">Send a dump</h2>
+          <p
+            >Press <strong>L+R+SELECT</strong> while the issue is on screen and wait for
+            <strong>Dump saved</strong> on the lower screen. ZIP one completed folder from
+            <code>/3ds/DuskLight/dumps/</code>, include <code>dump.dpk</code> and send each dump
+            separately. Say where it happened and what you were doing.</p
+          > </div
+        ><form id="beta-report">
+          <div class="beta-fields">
+            <label
+              >Username
+              <input
+                name="username"
+                placeholder="Your tester handle"
+                type="text"
+                maxlength="40"
+                required
+            /></label>
+            <label
+              >Category
+              <select name="category" required>
+                <option value="">Choose a category</option>
+                <option>Bug</option>
+                <option>Visual</option>
+                <option>Crash</option>
+                <option>Other</option>
+              </select>
+            </label>
+          </div>
+          <label
+            >Description
+            <textarea
+              name="description"
+              rows="4"
+              maxlength="500"
+              placeholder="Where did it happen, what were you doing, and what did you expect?"
+              required
+            ></textarea>
+          </label>
+          <label class="beta-file"
+            >Dump ZIP
+            <input
+              name="dump"
+              type="file"
+              accept=".zip,application/zip"
+              aria-describedby="beta-zip-limit"
+              required
+          /></label>
+          <p class="beta-hint" id="beta-zip-limit">One ZIP, up to 50 MB.</p>
+          <label class="beta-consent"
+            ><input name="consent" type="checkbox" required />
+            <span
+              >I agree to share this dump and report privately with the Dusklight developer. The
+              dump may include screenshots and game memory.</span
+            ></label
+          >
+          <button class="twilight-button is-primary" type="submit">Send dump</button>
+          <progress aria-label="Dump upload progress" max="100" hidden></progress>
+          <p class="beta-status" role="status"></p>
+        </form>
+      </section>
+
       <section class="beta-card beta-news" id="whats-new" aria-labelledby="news-title">
-        <p class="beta-section-mark"><span>1</span>What’s new</p>
+        <p class="beta-section-mark"><span>4</span>What’s new on the Beta 03</p>
         <h2 id="news-title">A new lower screen</h2>
         <p class="beta-news-lede"
           >Beta 03 turns the lower screen into a real game interface: <strong>Collection</strong>,
@@ -478,253 +725,6 @@
             Palace of Twilight near 18, and occasional graphical glitches remain.</p
           >
         </div>
-      </section>
-
-      <section class="beta-card beta-install" id="install" aria-labelledby="install-title">
-        <div class="beta-install-copy">
-          <p class="beta-section-mark"><span>2</span>Installation</p>
-          <h2 id="install-title">Install the beta</h2>
-          <p
-            >In FBI on your New Nintendo 3DS, choose <strong>Remote Install</strong>, then
-            <strong>Scan QR Code</strong>. You can also download the CIA and install it from your SD
-            card.</p
-          >
-          <p class="beta-install-note"
-            >Beta 03 installs over every earlier build. Your saves, <code>zelda.twilight</code> and
-            <code>zelda.lod</code> stay valid.</p
-          >
-          <div class="beta-install-actions"
-            ><a
-              class="twilight-button is-primary beta-download"
-              href="https://github.com/EstebanPdN/dusklight-3ds/releases/download/beta-03/DuskLight-Public-Beta-03.cia"
-              >Download CIA <span aria-hidden="true">↓</span></a
-            ><a
-              class="twilight-button"
-              href="https://github.com/EstebanPdN/dusklight-3ds/releases/tag/beta-03"
-              target="_blank"
-              rel="noreferrer"
-              >Release notes on GitHub <span aria-hidden="true">↗</span></a
-            ></div
-          >
-        </div>
-        <figure class="beta-qr-frame"
-          ><img
-            class="beta-qr"
-            src="assets/dusklight/public-beta-03-qr.png"
-            width="328"
-            height="328"
-            alt="FBI installation QR for the Dusklight Public Beta 03 CIA"
-          /><figcaption>Scan with FBI</figcaption></figure
-        >
-      </section>
-
-      <section class="beta-card beta-extractor" id="extractor" aria-labelledby="extractor-title">
-        <p class="beta-section-mark"><span>3</span>Extractor guide</p>
-        <h2 id="extractor-title">Prepare the game files</h2>
-        <p
-          >Use Forge 3DS Converter with your own GameCube Twilight Princess ISO or RVZ (USA or PAL
-          revision 0, GZ2E01 or GZ2P01). It makes two files, <code>zelda.twilight</code> (game data)
-          and <code>zelda.lod</code> (level of detail); copy both to your SD card. Files made for
-          Beta 02 still work.</p
-        >
-        <section class="beta-guide" aria-label="Forge 3DS Converter guide">
-          <div class="guide-top">
-            <h3 class="guide-heading">Forge 3DS Converter</h3>
-            <a
-              class="twilight-button is-primary"
-              href="https://github.com/EstebanPdN/forge-3ds-converter/releases/latest"
-              >Download Forge 3DS Converter <span aria-hidden="true">↓</span></a
-            >
-          </div>
-          <ol class="guide-steps" id="extractor-steps">
-            <li class="guide-step">
-              <div>
-                <p class="guide-step-number" aria-hidden="true">Step 1</p>
-                <h4>Select your disc image</h4>
-                <p
-                  >Open Forge 3DS Converter and select <strong>DuskLight</strong>. Drag your ISO or
-                  RVZ onto the window or click <strong>Choose ISO or RVZ</strong> to browse for
-                  it.</p
-                >
-              </div>
-              <img
-                src="assets/dusklight/converter-choose-iso.webp"
-                width="1060"
-                height="960"
-                alt="DuskLight converter with the ISO drop area and the Choose ISO button"
-              />
-            </li>
-            <li class="guide-step">
-              <div>
-                <p class="guide-step-number" aria-hidden="true">Step 2</p>
-                <h4>Convert and find both files</h4>
-                <p
-                  >Wait for <strong>Game data verified</strong>. Click
-                  <strong>Show in folder</strong> to find <code>zelda.twilight</code> and
-                  <code>zelda.lod</code> beside your ISO.</p
-                >
-              </div>
-              <img
-                src="assets/dusklight/converter-ready.webp"
-                width="1060"
-                height="960"
-                alt="Completed conversion at 100% with Game data verified and the Show in folder button"
-              />
-            </li>
-            <li class="guide-step">
-              <div>
-                <p class="guide-step-number" aria-hidden="true">Step 3</p>
-                <h4>Copy both files to your SD card</h4>
-                <div id="sd-files"
-                  ><p
-                    >On your 3DS SD card, open <code>3ds</code> and create a
-                    <code>DuskLight</code> folder if needed. Copy both files to
-                    <code>/3ds/DuskLight/</code>: <code>zelda.twilight</code> and
-                    <code>zelda.lod</code>, then reinsert the card and launch Dusklight.</p
-                  ><p
-                    ><code>zelda.lod</code> (level of detail) draws far models and shadows with
-                    fewer triangles, so the console has less to draw. If an older converter did not
-                    make it, the game still runs from <code>zelda.twilight</code> alone at full
-                    detail.</p
-                  ></div
-                >
-              </div>
-              <img
-                src="assets/dusklight/converter-sd-folder.webp"
-                width="1110"
-                height="593"
-                alt="Example SD card folder open at 3ds/DuskLight with zelda.twilight selected"
-              />
-            </li>
-          </ol>
-          <nav class="guide-controls" aria-label="Extractor steps" hidden>
-            <button
-              type="button"
-              class="guide-previous"
-              aria-label="Previous step"
-              aria-controls="extractor-steps"
-              >←</button
-            >
-            <span class="guide-dots"
-              ><button
-                type="button"
-                data-guide-step="0"
-                aria-label="Step 1: Select your disc image"
-                aria-controls="extractor-steps"
-                >1</button
-              ><button
-                type="button"
-                data-guide-step="1"
-                aria-label="Step 2: Convert and find both files"
-                aria-controls="extractor-steps"
-                >2</button
-              ><button
-                type="button"
-                data-guide-step="2"
-                aria-label="Step 3: Copy both files to your SD card"
-                aria-controls="extractor-steps"
-                >3</button
-              ><span class="guide-rail" aria-hidden="true"><span></span></span
-            ></span>
-            <button
-              type="button"
-              class="guide-next"
-              aria-label="Next step"
-              aria-controls="extractor-steps"
-              >→</button
-            >
-            <span class="sr-only guide-count" role="status"></span>
-          </nav>
-        </section>
-        <details class="beta-guide cli-guide">
-          <summary>Use the Python extractor instead</summary>
-          <p
-            >Download and unzip the script, then place your ISO beside
-            <code>twilight_pack.py</code> and name it <code>twilight.iso</code>. Open a terminal in
-            that folder and run the command for your computer.</p
-          >
-          <a class="twilight-button" href="downloads/dusklight-beta-02-extractor.zip" download
-            >Download Python extractor <span aria-hidden="true">↓</span></a
-          >
-          <figure>
-            <figcaption>Windows</figcaption>
-            <pre><code>py -3 twilight_pack.py --input "twilight.iso" --output "zelda.twilight"</code></pre>
-          </figure>
-          <figure>
-            <figcaption>macOS / Linux</figcaption>
-            <pre><code>python3 twilight_pack.py --input "twilight.iso" --output "zelda.twilight"</code></pre>
-          </figure>
-          <p
-            >Copy the resulting pack to <code>/3ds/DuskLight/zelda.twilight</code> on the SD card.
-            The Python extractor does not make <code>zelda.lod</code>; use the desktop converter for
-            the optional level-of-detail file.</p
-          >
-        </details>
-      </section>
-
-      <section class="beta-card beta-report" id="report" aria-labelledby="report-title"
-        ><div class="report-intro">
-          <p class="beta-section-mark"><span>4</span>Testing feedback</p>
-          <h2 id="report-title">Send a dump</h2>
-          <p
-            >Press <strong>L+R+SELECT</strong> while the issue is on screen and wait for
-            <strong>Dump saved</strong> on the lower screen. ZIP one completed folder from
-            <code>/3ds/DuskLight/dumps/</code>, include <code>dump.dpk</code> and send each dump
-            separately. Say where it happened and what you were doing.</p
-          > </div
-        ><form id="beta-report">
-          <div class="beta-fields">
-            <label
-              >Username
-              <input
-                name="username"
-                placeholder="Your tester handle"
-                type="text"
-                maxlength="40"
-                required
-            /></label>
-            <label
-              >Category
-              <select name="category" required>
-                <option value="">Choose a category</option>
-                <option>Bug</option>
-                <option>Visual</option>
-                <option>Crash</option>
-                <option>Other</option>
-              </select>
-            </label>
-          </div>
-          <label
-            >Description
-            <textarea
-              name="description"
-              rows="4"
-              maxlength="500"
-              placeholder="Where did it happen, what were you doing, and what did you expect?"
-              required
-            ></textarea>
-          </label>
-          <label class="beta-file"
-            >Dump ZIP
-            <input
-              name="dump"
-              type="file"
-              accept=".zip,application/zip"
-              aria-describedby="beta-zip-limit"
-              required
-          /></label>
-          <p class="beta-hint" id="beta-zip-limit">One ZIP, up to 50 MB.</p>
-          <label class="beta-consent"
-            ><input name="consent" type="checkbox" required />
-            <span
-              >I agree to share this dump and report privately with the Dusklight developer. The
-              dump may include screenshots and game memory.</span
-            ></label
-          >
-          <button class="twilight-button is-primary" type="submit">Send dump</button>
-          <progress aria-label="Dump upload progress" max="100" hidden></progress>
-          <p class="beta-status" role="status"></p>
-        </form>
       </section>
     </main>
   </body>
