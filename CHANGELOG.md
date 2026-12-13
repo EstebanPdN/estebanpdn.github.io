@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Add the Dusklight Public Beta 03 page: what's new with twelve native-resolution captures of both screens, the igawa6 lower-screen credit, the fix list, a Beta 02 → Beta 03 comparison of the same 80 rooms on a New Nintendo 3DS, the GitHub CIA and FBI QR, the extractor guide and the dump form with the new L+R+SELECT chord.
+- Send the Public Beta 01 and 02 addresses to the Beta 03 page, keeping their section anchors, and let only the Beta 03 page reach the dump endpoint.
+- Point the Dusklight release label, game page buttons and homepage card to Public Beta 03; the homepage card now plays a Beta 03 Death Mountain clip.
+- Add a "Hyrule, on two screens" capture section to the Dusklight game page and say where its captures come from.
+
 - Replace the Super Mario 64 DS beta guide with the v1.0 installation guide: Forge 3DS Converter (latest) makes `data.sm64ds`, the CIA installs with FBI, and beta users get upgrade steps.
 - Add the Dusklight Public Beta 02 page with an animated twilight hero, section buttons, the GitHub CIA download and FBI QR, release notes link, a step-animated extractor guide, a restyled dump form and a chart-based FPS report measured on a New Nintendo 3DS.
 - Point the Dusklight release label, game page buttons and homepage description to Public Beta 02, and state that public betas exist instead of calling the project unreleased.

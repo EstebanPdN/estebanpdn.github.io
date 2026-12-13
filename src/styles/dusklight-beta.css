@@ -1543,6 +1543,175 @@
   }
 }
 
+/* What's new: the Beta 03 captures, changes and Beta 02 → 03 comparison. */
+.beta-card .beta-news-lede {
+  max-width: 78ch;
+  font-size: 17px;
+  color: #e3ddc3;
+}
+.beta-card .beta-news-lede strong {
+  color: var(--beta-cream);
+}
+.beta-shots {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 22px);
+  margin: 26px 0 0;
+  padding: 0;
+}
+.beta-shot {
+  display: grid;
+  gap: 10px;
+  height: 100%;
+  margin: 0;
+  padding: 12px 12px 10px;
+  border: 1px solid #ad9c5e40;
+  border-radius: 10px;
+  background: linear-gradient(170deg, #1a201b, #0e130f);
+  box-shadow:
+    inset 0 1px #ffffff0d,
+    0 8px 22px #0005;
+  transition:
+    transform 0.35s var(--beta-ease),
+    border-color 0.35s var(--beta-ease);
+}
+.beta-shot:hover {
+  transform: translateY(-3px);
+  border-color: #e0c58180;
+}
+.beta-shot-screens {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+}
+.beta-shot img {
+  display: block;
+  height: auto;
+  border-radius: 2px;
+  background: #000;
+  box-shadow:
+    0 0 0 1px #000,
+    0 0 0 3px #2b302a;
+}
+.beta-shot-top {
+  width: 100%;
+}
+/* The lower screen keeps its true 320:400 width ratio to the top screen. */
+.beta-shot-bottom {
+  width: 80%;
+}
+.beta-shot figcaption {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 2px 2px 0;
+  font:
+    13px/1.35 'DM Sans',
+    Arial,
+    sans-serif;
+  color: var(--beta-muted);
+}
+.beta-shot figcaption strong {
+  font:
+    600 18px/1.2 Twilight Serif,
+    Georgia,
+    serif;
+  color: var(--beta-cream);
+}
+.beta-card .beta-shots-note,
+.beta-card .beta-credit {
+  margin-top: 14px;
+  font-size: 13px;
+  color: var(--beta-muted);
+}
+.beta-card .beta-credit {
+  margin-top: 6px;
+}
+.beta-credit a {
+  color: var(--beta-gold);
+}
+.beta-changes {
+  margin-top: 30px;
+  padding: clamp(18px, 2.6vw, 26px);
+  border: 1px solid #ad9c5e40;
+  background: #111813b8;
+}
+.beta-changes h3,
+.beta-performance h3 {
+  margin: 0 0 14px;
+  font:
+    600 clamp(24px, 3vw, 30px) / 1.15 Twilight Serif,
+    Georgia,
+    serif;
+  color: #fff0c9;
+}
+.beta-changes ul {
+  columns: 2 300px;
+  column-gap: 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font:
+    15px/1.5 'DM Sans',
+    Arial,
+    sans-serif;
+  color: var(--beta-text);
+}
+.beta-changes li {
+  position: relative;
+  break-inside: avoid;
+  padding: 4px 0 4px 20px;
+}
+.beta-changes li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 0.85em;
+  width: 7px;
+  height: 7px;
+  transform: rotate(45deg);
+  border: 1px solid var(--beta-gold);
+  background: #e0c58133;
+}
+.beta-changes strong {
+  color: var(--beta-cream);
+}
+.beta-performance {
+  margin-top: 34px;
+}
+.fps-compare {
+  --fps-scale: 100;
+}
+/* Mixed units: the 25 FPS guide of the Beta 02 charts does not apply here. */
+.fps-compare .fps-track::after {
+  display: none;
+}
+.beta-install-note {
+  margin-top: 12px;
+  font-size: 15px !important;
+  color: var(--beta-muted) !important;
+}
+@media (max-width: 1100px) {
+  .beta-shots {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .beta-shots {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .beta-shot {
+    transition: none;
+  }
+  .beta-shot:hover {
+    transform: none;
+  }
+}
+
 /* Wide screens: use the width instead of one long column. Installation sits
    beside the extractor guide and the three FPS charts share one row. */
 @media (min-width: 1200px) {

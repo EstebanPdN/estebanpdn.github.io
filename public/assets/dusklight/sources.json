@@ -178,6 +178,92 @@
       "file": "converter-sd-folder.webp",
       "title": "Example DuskLight folder on an SD card",
       "processing": "WebP screenshot of a sample folder view showing the exact installation path."
+    },
+    {
+      "file": "beta-03/title-top.webp",
+      "title": "Dusklight Public Beta 03 — Title screen (top) and Press any button screen (bottom); top screen, 400 × 240",
+      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+    },
+    {
+      "file": "beta-03/title-bottom.webp",
+      "title": "Dusklight Public Beta 03 — Title screen (top) and Press any button screen (bottom); lower screen, 320 × 240",
+      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+    },
+    {
+      "file": "beta-03/snowpeak-ruins-top.webp",
+      "title": "Dusklight Public Beta 03 — Snowpeak Ruins (D_MN11) with the lower-screen Map tab; top screen, 400 × 240",
+      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+    },
+    {
+      "file": "beta-03/snowpeak-ruins-bottom.webp",
+      "title": "Dusklight Public Beta 03 — Snowpeak Ruins (D_MN11) with the lower-screen Map tab; lower screen, 320 × 240",
+      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+    },
+    {
+      "file": "beta-03/death-mountain-top.webp",
+      "title": "Dusklight Public Beta 03 — Death Mountain (F_SP110) with the lower-screen Map tab; top screen, 400 × 240",
+      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+    },
+    {
+      "file": "beta-03/death-mountain-bottom.webp",
+      "title": "Dusklight Public Beta 03 — Death Mountain (F_SP110) with the lower-screen Map tab; lower screen, 320 × 240",
+      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+    },
+    {
+      "file": "beta-03/collection-top.webp",
+      "title": "Dusklight Public Beta 03 — Death Mountain (F_SP110) with the lower-screen Collection tab; top screen, 400 × 240",
+      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+    },
+    {
+      "file": "beta-03/collection-bottom.webp",
+      "title": "Dusklight Public Beta 03 — Death Mountain (F_SP110) with the lower-screen Collection tab; lower screen, 320 × 240",
+      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+    },
+    {
+      "file": "beta-03/hyrule-field-twilight-top.webp",
+      "title": "Dusklight Public Beta 03 — Twilit Hyrule Field (F_SP121) battle with the lower-screen Items tab; top screen, 400 × 240",
+      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+    },
+    {
+      "file": "beta-03/hyrule-field-twilight-bottom.webp",
+      "title": "Dusklight Public Beta 03 — Twilit Hyrule Field (F_SP121) battle with the lower-screen Items tab; lower screen, 320 × 240",
+      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+    },
+    {
+      "file": "beta-03/snowpeak-top.webp",
+      "title": "Dusklight Public Beta 03 — Wolf Link on Snowpeak (F_SP114) with the lower-screen Map tab; top screen, 400 × 240",
+      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+    },
+    {
+      "file": "beta-03/snowpeak-bottom.webp",
+      "title": "Dusklight Public Beta 03 — Wolf Link on Snowpeak (F_SP114) with the lower-screen Map tab; lower screen, 320 × 240",
+      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+    },
+    {
+      "file": "public-beta-03-qr.png",
+      "title": "FBI installation QR for the Dusklight Public Beta 03 CIA",
+      "source_url": "https://github.com/EstebanPdN/dusklight-3ds/releases/download/beta-03/QR-beta-03-github.png",
+      "processing": "Downloaded unchanged from the beta-03 GitHub release; encodes the release CIA URL."
+    },
+    {
+      "file": "../captures/dusklight/public-beta-03-death-mountain.mp4",
+      "title": "Dusklight Public Beta 03 homepage clip: Death Mountain, both screens side by side",
+      "processing": "10-second H.264 excerpt of EstebanPdN's Azahar recording of Public Beta 03, chosen where the emulator's lower-screen counter stays at 27-31 FPS; top 400 × 240 and lower 320 × 240 screens joined at native size, no audio."
+    },
+    {
+      "file": "../captures/dusklight/public-beta-03-death-mountain.webp",
+      "title": "Poster frame for the Dusklight Public Beta 03 homepage clip",
+      "processing": "Frame 1 s into the clip, WebP quality 90."
+    },
+    {
+      "file": "../captures/dusklight/public-beta-03-death-mountain-top.mp4",
+      "title": "Dusklight Public Beta 03 homepage clip, top screen, 400 × 240",
+      "processing": "Cropped from the joined homepage clip for phones; H.264, no audio, square pixels."
+    },
+    {
+      "file": "../captures/dusklight/public-beta-03-death-mountain-bottom.mp4",
+      "title": "Dusklight Public Beta 03 homepage clip, lower screen, 320 × 240",
+      "processing": "Cropped from the joined homepage clip for phones; H.264, no audio, square pixels."
     }
   ]
 }

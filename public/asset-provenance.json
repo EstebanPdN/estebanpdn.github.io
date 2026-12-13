@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "project": "Esteban’s Forge · v1.0.0",
   "generatedBy": "tools/build-provenance.mjs",
-  "assetFileCount": 528,
+  "assetFileCount": 545,
   "counts": {
     "context-only-permission-not-established": 116,
     "license-named-in-source-record-recheck-rights-holder": 7,
     "source-and-permission-not-documented": 178,
-    "source-recorded-permission-not-established": 227
+    "source-recorded-permission-not-established": 244
   },
   "reviewScope": "This inventory records bundled evidence and file hashes. It does not independently verify copyright ownership, the continued availability of source pages, or permissions beyond the terms recorded in source manifests.",
   "attributionNotice": "A credit or source link does not by itself grant permission to copy, adapt, or redistribute a work. Unknown permissions remain unknown.",
@@ -1054,6 +1054,78 @@
       "permissionStatus": "source-and-permission-not-documented"
     },
     {
+      "path": "public/assets/captures/dusklight/public-beta-03-death-mountain-bottom.mp4",
+      "bytes": 52535,
+      "sha256": "d056683ce56110eda1521346e0db872607d66ed283cbac1534da716c9652e4c9",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.28.file",
+          "details": {
+            "file": "../captures/dusklight/public-beta-03-death-mountain-bottom.mp4",
+            "title": "Dusklight Public Beta 03 homepage clip, lower screen, 320 × 240",
+            "processing": "Cropped from the joined homepage clip for phones; H.264, no audio, square pixels."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/dusklight/public-beta-03-death-mountain-top.mp4",
+      "bytes": 125991,
+      "sha256": "c1bfcfd0e05edcc69b4e2592288fad082bb286bbc53626c1428382b26851f1f4",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.27.file",
+          "details": {
+            "file": "../captures/dusklight/public-beta-03-death-mountain-top.mp4",
+            "title": "Dusklight Public Beta 03 homepage clip, top screen, 400 × 240",
+            "processing": "Cropped from the joined homepage clip for phones; H.264, no audio, square pixels."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/dusklight/public-beta-03-death-mountain.mp4",
+      "bytes": 179632,
+      "sha256": "16e0664ed3f8621e39fb2a74c2f34079d4f10f08af992f6e056c93f24fab0b41",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.25.file",
+          "details": {
+            "file": "../captures/dusklight/public-beta-03-death-mountain.mp4",
+            "title": "Dusklight Public Beta 03 homepage clip: Death Mountain, both screens side by side",
+            "processing": "10-second H.264 excerpt of EstebanPdN's Azahar recording of Public Beta 03, chosen where the emulator's lower-screen counter stays at 27-31 FPS; top 400 × 240 and lower 320 × 240 screens joined at native size, no audio."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/dusklight/public-beta-03-death-mountain.webp",
+      "bytes": 26406,
+      "sha256": "4ba06b49187578567022c1c4a32e1440b1c0fe7af8521d6b1217a14fd25d819f",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.26.file",
+          "details": {
+            "file": "../captures/dusklight/public-beta-03-death-mountain.webp",
+            "title": "Poster frame for the Dusklight Public Beta 03 homepage clip",
+            "processing": "Frame 1 s into the clip, WebP quality 90."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
       "path": "public/assets/captures/legend-of-doom/01-title.webp",
       "bytes": 38274,
       "sha256": "d5773b95d0332e6f2f23297a15e4eea4fd734a4a8a7855295b1fc6b11ab9a325",
@@ -1671,6 +1743,318 @@
       "permissionStatus": "context-only-permission-not-established"
     },
     {
+      "path": "public/assets/dusklight/beta-03/collection-bottom.webp",
+      "bytes": 48618,
+      "sha256": "95d2953e67990e7ed662c9303e13da49079b11221d290baa11a960886041062e",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.19.file",
+          "details": {
+            "file": "beta-03/collection-bottom.webp",
+            "title": "Dusklight Public Beta 03 — Death Mountain (F_SP110) with the lower-screen Collection tab; lower screen, 320 × 240",
+            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/beta-03/collection-top.webp",
+      "bytes": 62454,
+      "sha256": "fefc607f26e1696a334846105584c311f7ddae622b4acbce23e8231a3ef7c66a",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.18.file",
+          "details": {
+            "file": "beta-03/collection-top.webp",
+            "title": "Dusklight Public Beta 03 — Death Mountain (F_SP110) with the lower-screen Collection tab; top screen, 400 × 240",
+            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/beta-03/death-mountain-bottom.webp",
+      "bytes": 51488,
+      "sha256": "74f55b75fbb328c01669f82f2f8a74cbd2c47b6a0b3d04911696ff94513d42cc",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.17.file",
+          "details": {
+            "file": "beta-03/death-mountain-bottom.webp",
+            "title": "Dusklight Public Beta 03 — Death Mountain (F_SP110) with the lower-screen Map tab; lower screen, 320 × 240",
+            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/beta-03/death-mountain-top.webp",
+      "bytes": 54668,
+      "sha256": "b3c7eff6527ad80bfd281c5226c85739fa00312f18a1d925a0273e0727c828e7",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.16.file",
+          "details": {
+            "file": "beta-03/death-mountain-top.webp",
+            "title": "Dusklight Public Beta 03 — Death Mountain (F_SP110) with the lower-screen Map tab; top screen, 400 × 240",
+            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/beta-03/hyrule-field-twilight-bottom.webp",
+      "bytes": 42938,
+      "sha256": "5b73aa84443bdbe2b37619991c961d80785ab0bd8c48482478fcfc44590171da",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.21.file",
+          "details": {
+            "file": "beta-03/hyrule-field-twilight-bottom.webp",
+            "title": "Dusklight Public Beta 03 — Twilit Hyrule Field (F_SP121) battle with the lower-screen Items tab; lower screen, 320 × 240",
+            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/beta-03/hyrule-field-twilight-top.webp",
+      "bytes": 96052,
+      "sha256": "29ef7d9945ef3d84ac9696c1ef65e88cdc30c3f2e45e53c78cd1cff20ab8c5bf",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.20.file",
+          "details": {
+            "file": "beta-03/hyrule-field-twilight-top.webp",
+            "title": "Dusklight Public Beta 03 — Twilit Hyrule Field (F_SP121) battle with the lower-screen Items tab; top screen, 400 × 240",
+            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/beta-03/snowpeak-bottom.webp",
+      "bytes": 56588,
+      "sha256": "0476aa781c87b88982becb9b847f6f48b6abebecb090aea98c33f05f155c1665",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.23.file",
+          "details": {
+            "file": "beta-03/snowpeak-bottom.webp",
+            "title": "Dusklight Public Beta 03 — Wolf Link on Snowpeak (F_SP114) with the lower-screen Map tab; lower screen, 320 × 240",
+            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/beta-03/snowpeak-ruins-bottom.webp",
+      "bytes": 51576,
+      "sha256": "a27693531637b79eff812c837aae4c6894a41b04f5b98407874a0e7145609b25",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.15.file",
+          "details": {
+            "file": "beta-03/snowpeak-ruins-bottom.webp",
+            "title": "Dusklight Public Beta 03 — Snowpeak Ruins (D_MN11) with the lower-screen Map tab; lower screen, 320 × 240",
+            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/beta-03/snowpeak-ruins-top.webp",
+      "bytes": 88662,
+      "sha256": "5c79187a00d355c76997f1278e6c422d3d44935d622b332e96b7f9228c8bae70",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.14.file",
+          "details": {
+            "file": "beta-03/snowpeak-ruins-top.webp",
+            "title": "Dusklight Public Beta 03 — Snowpeak Ruins (D_MN11) with the lower-screen Map tab; top screen, 400 × 240",
+            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/beta-03/snowpeak-top.webp",
+      "bytes": 58840,
+      "sha256": "fdcfc7e76f8ad7d5dc25fbd99e2747678e8250c83100240e67d8b135afd114e0",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.22.file",
+          "details": {
+            "file": "beta-03/snowpeak-top.webp",
+            "title": "Dusklight Public Beta 03 — Wolf Link on Snowpeak (F_SP114) with the lower-screen Map tab; top screen, 400 × 240",
+            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/beta-03/title-bottom.webp",
+      "bytes": 75996,
+      "sha256": "24d07a7df9917c04062c937620f2a50c9bbd85a7c71677d6ed76b27c6f950fc5",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.13.file",
+          "details": {
+            "file": "beta-03/title-bottom.webp",
+            "title": "Dusklight Public Beta 03 — Title screen (top) and Press any button screen (bottom); lower screen, 320 × 240",
+            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/beta-03/title-top.webp",
+      "bytes": 80608,
+      "sha256": "0af9a721d20bd494a8f329dcbb76122f50b73698c8eacaae08f7f57fa1d0afdc",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.12.file",
+          "details": {
+            "file": "beta-03/title-top.webp",
+            "title": "Dusklight Public Beta 03 — Title screen (top) and Press any button screen (bottom); top screen, 400 × 240",
+            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
       "path": "public/assets/dusklight/collection-amber-twilight.webp",
       "bytes": 473880,
       "sha256": "7a8bb0e70e4784d51a0cac2a40536c1c6edc78866e24740171ec607f974b42f7",
@@ -2012,9 +2396,36 @@
       "permissionStatus": "source-recorded-permission-not-established"
     },
     {
+      "path": "public/assets/dusklight/public-beta-03-qr.png",
+      "bytes": 558,
+      "sha256": "23024f6d2185a0571f50c96631dd1b19ff790fb145ae3222596dc3d0274ef7fe",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.24.file",
+          "details": {
+            "file": "public-beta-03-qr.png",
+            "title": "FBI installation QR for the Dusklight Public Beta 03 CIA",
+            "source_url": "https://github.com/EstebanPdN/dusklight-3ds/releases/download/beta-03/QR-beta-03-github.png",
+            "processing": "Downloaded unchanged from the beta-03 GitHub release; encodes the release CIA URL."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
       "path": "public/assets/dusklight/sources.json",
-      "bytes": 8462,
-      "sha256": "efc5c80e1fc933aba54521684f0e3a465c1ead11ac5c90f8e298787b48991412",
+      "bytes": 15665,
+      "sha256": "f8b4c1cfcb4e6c039ef4935dcae28e2d80c7994cff0c420e01aa4ab70a97cc8f",
       "evidence": [
         {
           "record": "public/assets/dusklight/font-sources.json",

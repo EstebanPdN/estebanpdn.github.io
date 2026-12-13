@@ -10,8 +10,8 @@ const server = await serve(dist);
 const routes = (await readdir(dist)).filter((file) => file.endsWith('.html')).sort();
 assert.equal(
   routes.length,
-  17,
-  'The published route set includes the Dusklight beta page and its Public Beta 01 address',
+  18,
+  'The published route set includes the Dusklight beta page and its Public Beta 01 and 02 addresses',
 );
 
 for (const [engineName, browserType] of [

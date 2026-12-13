@@ -192,7 +192,7 @@ def check_site(directory):
             elif key == "doom":
                 require("future improvements" not in text, "Doom must not imply future improvements")
             elif key == "dusklight":
-                require("public beta 02" in text, "Dusklight must point to Public Beta 02")
+                require("public beta 03" in text, "Dusklight must point to Public Beta 03")
             elif key == "sm64ds":
                 require("v1.0" in text and "nintendo ds" in text, "Super Mario 64 DS must show its v1.0 Nintendo DS port")
         require("Check it out!" in index.source, "Approved welcome button text is missing")
@@ -259,6 +259,11 @@ def check_site(directory):
             require(page.with_id("worms-gallery") is not None and len([node for node in page.nodes if node.has_class("w3-scene")]) >= 3, "Worms 3D needs its capture gallery")
             text = page.root.text().casefold()
             require("20–25 fps" in text and "lower screen" in text and "ultimate mayhem" in text, "Worms 3D must state its frame rate, lower-screen status and Ultimate Mayhem plans")
+        elif key == "dusklight":
+            captures = page.with_id("port-captures")
+            require(captures is not None and len([node for node in captures.all() if node.tag == "img" and "beta-03/" in node.attrs.get("src", "")]) == 8,
+                    "Dusklight needs its four Public Beta 03 screen pairs")
+            require(captures is not None and "azahar" in captures.text().casefold(), "Dusklight must say its captures come from Azahar")
         else:
             require("development captures will appear here" in page.root.text().casefold(), f"{filename}: unreleased project needs its forthcoming-captures message")
 

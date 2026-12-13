@@ -83,11 +83,23 @@ const consoleMedia = {
   dusklight: {
     name: 'Dusklight',
     platform: 'GAMECUBE → NEW NINTENDO 3DS',
-    description: 'Between light and shadow.\nPublic Beta 02 is out now.',
+    description: 'Between light and shadow.\nPublic Beta 03 is out now.',
     logo: ['logos/dusklight.png', 2310, 495, '0 0 2310 495'],
-    // Still Azahar capture of Public Beta 01: Ordon on top, the beta's status screen below.
-    top: ['captures/dusklight/public-beta-01-ordon.webp', 720, 240, '0 0 400 240'],
-    bottom: ['captures/dusklight/public-beta-01-ordon.webp', 720, 240, '400 0 320 240'],
+    // Azahar recording of Public Beta 03: Death Mountain on top, the new lower-screen map below.
+    top: [
+      'captures/dusklight/public-beta-03-death-mountain.mp4',
+      720,
+      240,
+      '0 0 400 240',
+      'captures/dusklight/public-beta-03-death-mountain.webp',
+    ],
+    bottom: [
+      'captures/dusklight/public-beta-03-death-mountain.mp4',
+      720,
+      240,
+      '400 0 320 240',
+      'captures/dusklight/public-beta-03-death-mountain.webp',
+    ],
   },
   doom: {
     name: 'Legend of Doom',
