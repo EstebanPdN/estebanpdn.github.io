@@ -20,7 +20,7 @@ PROJECTS = {
     "alttp": ("a-link-to-the-past.html", 100, "zelda-alttp-3ds"),
     "doom": ("legend-of-doom.html", 100, "legend-of-doom-3ds"),
     "starwing": ("star-fox.html", 70, "starwing-3ds"),
-    "dusklight": ("dusklight.html", 45, None),
+    "dusklight": ("dusklight.html", 60, None),
     "sm64ds": ("super-mario-64-ds.html", 85, None),
     "viper": ("red-viper-color.html", 50, None),
     "worms": ("worms-3d.html", 70, None),
@@ -263,7 +263,7 @@ def check_site(directory):
             captures = page.with_id("port-captures")
             require(captures is not None and len([node for node in captures.all() if node.tag == "img" and "beta-03/" in node.attrs.get("src", "")]) == 8,
                     "Dusklight needs its four Public Beta 03 screen pairs")
-            require(captures is not None and "azahar" in captures.text().casefold(), "Dusklight must say its captures come from Azahar")
+            require(captures is not None and "all tests were done on a new 3ds" in captures.text().casefold(), "Dusklight must identify the system used for performance tests")
         else:
             require("development captures will appear here" in page.root.text().casefold(), f"{filename}: unreleased project needs its forthcoming-captures message")
 
