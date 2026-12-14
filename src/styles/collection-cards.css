@@ -671,7 +671,7 @@
   }
 }
 
-/* A released fifth port keeps the same full-width shelf treatment as GitHub. */
-#dual .released-mosaic .game-starwing {
+/* Six released ports fill three even rows; the three in development lead with Dusklight. */
+#dual .development-mosaic .game-dusklight {
   grid-column: 1 / -1;
 }

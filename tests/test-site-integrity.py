@@ -149,8 +149,8 @@ def check_site(directory):
         expected_tiles = ["minish", "doom", "alttp", "kart", "starwing", "sm64ds", "dusklight", "viper", "worms"]
         require(len(tiles) == 9, f"Collection must contain exactly nine tiles, found {len(tiles)}")
         for group_class, keys, title_id, title in (
-            ("released-mosaic", expected_tiles[:5], "library-title", "Released Ports"),
-            ("development-mosaic", expected_tiles[5:], "development-library-title", "Ports in Development"),
+            ("released-mosaic", expected_tiles[:6], "library-title", "Released Ports"),
+            ("development-mosaic", expected_tiles[6:], "development-library-title", "Ports in Development"),
         ):
             group = next((node for node in index.nodes if node.has_class(group_class)), None)
             links = [node.attrs.get("href") for node in group.all() if node.has_class("game-channel")] if group else []
