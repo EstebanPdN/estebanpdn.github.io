@@ -20,7 +20,7 @@
     "test:visual": "node tests/visual.mjs"
   },
   "devDependencies": {
-    "acorn": "8.19.0",
+    "acorn": "8.19.2",
     "postcss": "8.5.29",
     "prettier": "3.9.10",
     "playwright": "1.64.0",
