@@ -1,7 +1,7 @@
 {
   "format": "portfolio-forge-store/1",
   "catalog_revision": 3,
-  "catalog_updated": "2026-11-12",
+  "catalog_updated": "2026-12-13",
   "store": {
     "version": "1.1",
     "cia_bytes": 50254784,
@@ -282,8 +282,8 @@
       ],
       "author": "EstebanPdN",
       "origin": "NDS",
-      "status": "development",
-      "progress": 85,
+      "status": "released",
+      "progress": null,
       "stars": 2,
       "tagline": "Native Super Mario 64 DS with analog control, C-Stick camera and 3D.",
       "compat": {
@@ -291,16 +291,19 @@
         "n3ds": true,
         "stereo": true
       },
-      "release": null,
-      "repo": "EstebanPdN/sm64ds-3ds",
+      "release": {
+        "tag": "v1.0",
+        "date": "2026-12-09"
+      },
+      "repo": "EstebanPdN/super-mario-64-3ds",
       "page": "super-mario-64-ds.html",
       "needs": [
-        "rom"
+        "data"
       ],
       "icon": "assets/forge-store/icons/sm64ds.webp",
       "iconBackground": null,
       "pixelIcon": false,
-      "download_bytes": null,
+      "download_bytes": 4840896,
       "banner": {
         "art": "assets/forge-store/banners/sm64ds-art.webp",
         "position": "50% 45%",
@@ -393,7 +396,7 @@
       "author": "EstebanPdN",
       "origin": "GameCube",
       "status": "development",
-      "progress": 45,
+      "progress": 60,
       "stars": 6,
       "tagline": "Twilight Princess running natively on New 3DS. An early-stage project.",
       "compat": {

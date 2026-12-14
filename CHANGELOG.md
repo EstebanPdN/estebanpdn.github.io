@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Move Super Mario 64 DS to Released Ports as v1.0 (homepage card, Forge Store snapshot, page description, FAQ and footer); its progress card notes that development continues.
+- Set Dusklight to 60% in the Forge Store snapshot, call it "in development" rather than "early development", and label the Dusklight and Worms cards with their public betas instead of "Unreleased".
+- Show A Link to the Past v4.1 as stable with v4.2-E2 as the pre-release, and fairies restoring ten hearts; list the Mario Kart 64 v2.1-E2 and Starwing v1.2-E3 pre-releases.
+- Starwing: answer that v1.1 is downloadable, install its CIA from GitHub, and show v1.1 as out now.
+- Fix the progress counts (nine ports, five in development) and sort the in-development cards by completion.
+- Worms 3D: the lower screen already works, so list more lower-screen features as next, and say more mods are on the way.
+- Put the igawa6 credit above the New 3DS testing note on the Beta 03 page.
+
 - Add the Dusklight Public Beta 03 page: what's new with twelve native-resolution captures of both screens, the igawa6 lower-screen credit, the fix list, a Beta 02 → Beta 03 comparison of the same 80 rooms on a New Nintendo 3DS, the GitHub CIA and FBI QR, the extractor guide and the dump form with the new L+R+SELECT chord.
 - Send the Public Beta 01 and 02 addresses to the Beta 03 page, keeping their section anchors, and let only the Beta 03 page reach the dump endpoint.
 - Point the Dusklight release label, game page buttons and homepage card to Public Beta 03; the homepage card now plays a Beta 03 Death Mountain clip.
