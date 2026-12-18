@@ -1,18 +1,18 @@
 {
   "format": "portfolio-forge-store/1",
-  "catalog_revision": 3,
-  "catalog_updated": "2026-12-13",
+  "catalog_revision": 4,
+  "catalog_updated": "2026-11-25",
   "store": {
-    "version": "1.1",
-    "cia_bytes": 50254784,
+    "version": "1.7",
+    "cia_bytes": 11023296,
     "repository": "https://github.com/EstebanPdN/forge.store",
-    "release": "https://github.com/EstebanPdN/forge.store/releases/tag/v1.1"
+    "release": "https://github.com/EstebanPdN/forge.store/releases/tag/v1.7"
   },
   "categories": [
     {
       "id": "all",
       "label": "All",
-      "count": 36
+      "count": 35
     },
     {
       "id": "forge",
@@ -22,7 +22,7 @@
     {
       "id": "community",
       "label": "Community",
-      "count": 9
+      "count": 8
     },
     {
       "id": "emulators",
@@ -47,7 +47,7 @@
       "origin": "SNES",
       "status": "released",
       "progress": null,
-      "stars": 792,
+      "stars": 826,
       "tagline": "Native dual-screen Zelda 3 with languages, skins and a randomizer.",
       "compat": {
         "o3ds": true,
@@ -87,7 +87,7 @@
       "origin": "GBA",
       "status": "released",
       "progress": null,
-      "stars": 813,
+      "stars": 870,
       "tagline": "The Minish Cap in widescreen, with map and items on the touch screen.",
       "compat": {
         "o3ds": true,
@@ -127,7 +127,7 @@
       "origin": "N64",
       "status": "released",
       "progress": null,
-      "stars": 258,
+      "stars": 268,
       "tagline": "Native Mario Kart 64 with touch menus, five HUDs and CPU rivals in every mode.",
       "compat": {
         "o3ds": true,
@@ -168,7 +168,7 @@
       "origin": "GZDoom",
       "status": "released",
       "progress": null,
-      "stars": 41,
+      "stars": 43,
       "tagline": "The first Zelda reimagined as a GZDoom shooter, native on New 3DS.",
       "compat": {
         "o3ds": false,
@@ -206,16 +206,16 @@
       "origin": "SNES",
       "status": "released",
       "progress": null,
-      "stars": 25,
-      "tagline": "SNES Star Fox running natively, with a touch interface and experimental 3D.",
+      "stars": 31,
+      "tagline": "SNES Star Fox running natively, with a touch interface and stereoscopic 3D.",
       "compat": {
-        "o3ds": "experimental",
+        "o3ds": true,
         "n3ds": true,
-        "stereo": "experimental"
+        "stereo": true
       },
       "release": {
-        "tag": "v1.1",
-        "date": "2026-10-19"
+        "tag": "v2.0",
+        "date": "2026-12-17"
       },
       "repo": "EstebanPdN/starwing-3ds",
       "page": "star-fox.html",
@@ -225,7 +225,7 @@
       "icon": "assets/forge-store/icons/starwing.webp",
       "iconBackground": null,
       "pixelIcon": false,
-      "download_bytes": 4670400,
+      "download_bytes": 4481984,
       "banner": {
         "art": "assets/forge-store/banners/starwing-art.webp",
         "position": "50% 35%",
@@ -246,7 +246,7 @@
       "origin": "Flash",
       "status": "released",
       "progress": null,
-      "stars": 2,
+      "stars": 3,
       "tagline": "Nitrome's pirate artillery game on two screens, aimed with the stylus.",
       "compat": {
         "o3ds": true,
@@ -275,7 +275,7 @@
     },
     {
       "id": "sm64ds",
-      "title": "Super Mario 64 DS",
+      "title": "Super Mario 64 3DS",
       "category": "forge",
       "tags": [
         "forge"
@@ -284,7 +284,7 @@
       "origin": "NDS",
       "status": "released",
       "progress": null,
-      "stars": 2,
+      "stars": 54,
       "tagline": "Native Super Mario 64 DS with analog control, C-Stick camera and 3D.",
       "compat": {
         "o3ds": true,
@@ -295,7 +295,7 @@
         "tag": "v1.0",
         "date": "2026-12-09"
       },
-      "repo": "EstebanPdN/super-mario-64-3ds",
+      "repo": "EstebanPdN/sm64ds-3ds",
       "page": "super-mario-64-ds.html",
       "needs": [
         "data"
@@ -314,6 +314,90 @@
       }
     },
     {
+      "id": "celeste3ds",
+      "title": "Celeste 3DS",
+      "category": "community",
+      "tags": [
+        "community"
+      ],
+      "author": "alberdura",
+      "origin": "PC",
+      "status": "released",
+      "progress": null,
+      "stars": 62,
+      "tagline": "Native Celeste for Nintendo 3DS.",
+      "compat": {
+        "o3ds": true,
+        "n3ds": true,
+        "stereo": false
+      },
+      "release": {
+        "tag": "v1.5.7",
+        "date": "2026-12-17"
+      },
+      "repo": "alberdura/Celeste3DS-releases",
+      "page": null,
+      "needs": [],
+      "icon": "assets/forge-store/icons/celeste3ds.webp",
+      "iconBackground": "#1f2440",
+      "pixelIcon": true,
+      "download_bytes": 1472960,
+      "banner": {
+        "art": "assets/forge-store/banners/celeste3ds-art.webp",
+        "position": "50% 50%",
+        "logo": "assets/forge-store/banners/celeste3ds-logo.webp",
+        "logo_scale": 1,
+        "pixel": false,
+        "gradient": [
+          "#20243d",
+          "#553551",
+          "#cb8bab"
+        ]
+      }
+    },
+    {
+      "id": "silenthill",
+      "title": "Silent Hill",
+      "category": "community",
+      "tags": [
+        "community"
+      ],
+      "author": "platonovns",
+      "origin": "PlayStation",
+      "status": "released",
+      "progress": null,
+      "stars": 18,
+      "tagline": "Native Silent Hill for Old and New 3DS, with stereoscopic 3D and new cameras on New 3DS.",
+      "compat": {
+        "o3ds": true,
+        "n3ds": true,
+        "stereo": true
+      },
+      "release": {
+        "tag": "sh-3ds-v0.9.5.1",
+        "date": "2026-12-16"
+      },
+      "repo": "platonovns/sh-3ds",
+      "page": null,
+      "needs": [],
+      "icon": "assets/forge-store/icons/silenthill.webp",
+      "iconBackground": null,
+      "pixelIcon": false,
+      "download_bytes": 2879424,
+      "banner": {
+        "art": "assets/forge-store/banners/silenthill-art.webp",
+        "position": "50% 50%",
+        "logo": "assets/forge-store/banners/silenthill-logo.webp",
+        "logo_scale": 1,
+        "pixel": false,
+        "gradient": [
+          "#171a17",
+          "#3b4037",
+          "#939866"
+        ]
+      }
+    },
+    {
       "id": "rvc",
       "title": "Red Viper Color",
       "category": "emulators",
@@ -323,9 +407,9 @@
       ],
       "author": "EstebanPdN",
       "origin": "Virtual Boy",
-      "status": "development",
-      "progress": 50,
-      "stars": null,
+      "status": "released",
+      "progress": null,
+      "stars": 8,
       "tagline": "Virtual Boy in full color, keeping its stereoscopic 3D.",
       "compat": {
         "o3ds": true,
@@ -333,7 +417,7 @@
         "stereo": true
       },
       "release": null,
-      "repo": null,
+      "repo": "EstebanPdN/red-viper-color-3ds",
       "page": "red-viper-color.html",
       "needs": [],
       "icon": "assets/forge-store/icons/rvc.webp",
@@ -351,17 +435,17 @@
     },
     {
       "id": "worms",
-      "title": "Worms 3D",
+      "title": "Worms 3DS",
       "category": "forge",
       "tags": [
         "forge"
       ],
       "author": "EstebanPdN",
       "origin": "GameCube",
-      "status": "development",
-      "progress": 70,
-      "stars": null,
-      "tagline": "Worms 3D rebuilt from its recovered code, native on New 3DS.",
+      "status": "released",
+      "progress": null,
+      "stars": 3,
+      "tagline": "Worms 3D on two screens, with the radar always in view.",
       "compat": {
         "o3ds": false,
         "n3ds": true,
@@ -388,17 +472,17 @@
     },
     {
       "id": "dusklight",
-      "title": "Dusklight",
+      "title": "DuskLight",
       "category": "forge",
       "tags": [
         "forge"
       ],
       "author": "EstebanPdN",
       "origin": "GameCube",
-      "status": "development",
-      "progress": 60,
-      "stars": 6,
-      "tagline": "Twilight Princess running natively on New 3DS. An early-stage project.",
+      "status": "released",
+      "progress": null,
+      "stars": 61,
+      "tagline": "Twilight Princess · Public beta for New Nintendo 3DS.",
       "compat": {
         "o3ds": false,
         "n3ds": true,
@@ -407,7 +491,9 @@
       "release": null,
       "repo": "EstebanPdN/dusklight-3ds",
       "page": "dusklight.html",
-      "needs": [],
+      "needs": [
+        "data"
+      ],
       "icon": "assets/forge-store/icons/dusklight.webp",
       "iconBackground": null,
       "pixelIcon": false,
@@ -432,7 +518,7 @@
       "origin": "N64",
       "status": "released",
       "progress": null,
-      "stars": 117,
+      "stars": 139,
       "tagline": "Native Paper Mario with a map and partners on the touch screen.",
       "compat": {
         "o3ds": "experimental",
@@ -441,8 +527,8 @@
         "o3ds3dsx": false
       },
       "release": {
-        "tag": "v1.3.14",
-        "date": "2026-11-13"
+        "tag": "v1.4.1",
+        "date": "2026-12-06"
       },
       "repo": "SecondaryLifer/StarHaven",
       "page": null,
@@ -452,7 +538,7 @@
       "icon": "assets/forge-store/icons/starhaven.webp",
       "iconBackground": null,
       "pixelIcon": false,
-      "download_bytes": 10601408,
+      "download_bytes": 10924992,
       "banner": {
         "art": "assets/forge-store/banners/starhaven-art.webp",
         "position": "50% 50%",
@@ -477,7 +563,7 @@
       "origin": "N64",
       "status": "released",
       "progress": null,
-      "stars": 23,
+      "stars": 30,
       "tagline": "Donkey Kong 64 recompiled for 3DS with stereoscopic 3D. New 3DS recommended; use CIA on Old 3DS.",
       "compat": {
         "o3ds": "experimental",
@@ -486,7 +572,7 @@
       },
       "release": {
         "tag": "rolling",
-        "date": "2026-11-15"
+        "date": "2026-12-12"
       },
       "repo": "oneup03/Donkey-Kong-64-3D",
       "page": null,
@@ -496,7 +582,7 @@
       "icon": "assets/forge-store/icons/dk64.webp",
       "iconBackground": null,
       "pixelIcon": false,
-      "download_bytes": 5843904,
+      "download_bytes": 5891008,
       "banner": {
         "art": "assets/forge-store/banners/dk64-art.webp",
         "position": "50% 50%",
@@ -521,7 +607,7 @@
       "origin": "N64",
       "status": "released",
       "progress": null,
-      "stars": 25,
+      "stars": 40,
       "tagline": "Banjo and Kazooie on 3DS, with 3D and camera options. New 3DS recommended; CIA preferred on Old 3DS.",
       "compat": {
         "o3ds": "experimental",
@@ -530,7 +616,7 @@
       },
       "release": {
         "tag": "rolling",
-        "date": "2026-11-14"
+        "date": "2026-12-14"
       },
       "repo": "oneup03/BanjoRecomp3D",
       "page": null,
@@ -540,7 +626,7 @@
       "icon": "assets/forge-store/icons/banjo.webp",
       "iconBackground": null,
       "pixelIcon": false,
-      "download_bytes": 7482304,
+      "download_bytes": 7541184,
       "banner": {
         "art": "assets/forge-store/banners/banjo-art.webp",
         "position": "50% 50%",
@@ -565,7 +651,7 @@
       "origin": "N64",
       "status": "released",
       "progress": null,
-      "stars": 15,
+      "stars": 21,
       "tagline": "Mystical Ninja Starring Goemon recompiled, with touch HUD and 3D. New 3DS recommended.",
       "compat": {
         "o3ds": "experimental",
@@ -574,7 +660,7 @@
       },
       "release": {
         "tag": "rolling",
-        "date": "2026-11-14"
+        "date": "2026-12-12"
       },
       "repo": "oneup03/Goemon64Recomp3D",
       "page": null,
@@ -584,7 +670,7 @@
       "icon": "assets/forge-store/icons/goemon.webp",
       "iconBackground": null,
       "pixelIcon": false,
-      "download_bytes": 5422016,
+      "download_bytes": 5468608,
       "banner": {
         "art": "assets/forge-store/banners/goemon-art.webp",
         "position": "50% 50%",
@@ -609,7 +695,7 @@
       "origin": "Wii",
       "status": "development",
       "progress": null,
-      "stars": 33,
+      "stars": 38,
       "tagline": "Epic0522’s Mario Kart Wii port. In development: no published downloads yet.",
       "compat": {
         "o3ds": true,
@@ -648,7 +734,7 @@
       "origin": "Android / iOS",
       "status": "released",
       "progress": null,
-      "stars": 154,
+      "stars": 166,
       "tagline": "Geometry Dash for 3DS with an editor, levels and stereoscopic 3D. See the repository for level packs.",
       "compat": {
         "o3ds": true,
@@ -680,138 +766,6 @@
       }
     },
     {
-      "id": "xash3ds",
-      "title": "Half-Life 1",
-      "category": "community",
-      "tags": [
-        "community"
-      ],
-      "author": "masterfeizz",
-      "origin": "PC",
-      "status": "released",
-      "progress": null,
-      "stars": 184,
-      "tagline": "Xash3D engine for Half-Life on 3DS. Requires the original data from your own copy of Half-Life.",
-      "compat": {
-        "o3ds": true,
-        "n3ds": true,
-        "stereo": false
-      },
-      "release": {
-        "tag": "v0.2",
-        "date": "2019-09-14"
-      },
-      "repo": "masterfeizz/Xash3DS",
-      "page": null,
-      "needs": [
-        "data"
-      ],
-      "icon": "assets/forge-store/icons/xash3ds.webp",
-      "iconBackground": null,
-      "pixelIcon": false,
-      "download_bytes": 1756608,
-      "banner": {
-        "art": "assets/forge-store/banners/xash3ds-art.webp",
-        "position": "50% 50%",
-        "logo": null,
-        "logo_scale": 1,
-        "pixel": false,
-        "gradient": [
-          "#261b16",
-          "#5b3218",
-          "#e99023"
-        ]
-      }
-    },
-    {
-      "id": "ctrquake",
-      "title": "Quake · ctrQuake",
-      "category": "community",
-      "tags": [
-        "community"
-      ],
-      "author": "masterfeizz",
-      "origin": "PC",
-      "status": "released",
-      "progress": null,
-      "stars": 105,
-      "tagline": "Native Quake for 3DS. Copy your game’s PAK files into /3ds/ctrQuake/id1/.",
-      "compat": {
-        "o3ds": true,
-        "n3ds": true,
-        "stereo": false
-      },
-      "release": {
-        "tag": "v0.8",
-        "date": "2016-09-13"
-      },
-      "repo": "masterfeizz/ctrQuake",
-      "page": null,
-      "needs": [
-        "data"
-      ],
-      "icon": "assets/forge-store/icons/ctrquake.webp",
-      "iconBackground": "#d5b88c",
-      "pixelIcon": false,
-      "download_bytes": 984000,
-      "banner": {
-        "art": "assets/forge-store/banners/ctrquake-art.webp",
-        "position": "50% 50%",
-        "logo": null,
-        "logo_scale": 1,
-        "pixel": false,
-        "gradient": [
-          "#1e1713",
-          "#4b3123",
-          "#ad6840"
-        ]
-      }
-    },
-    {
-      "id": "openlara",
-      "title": "OpenLara",
-      "category": "community",
-      "tags": [
-        "community"
-      ],
-      "author": "XProger",
-      "origin": "PS1 / PC",
-      "status": "released",
-      "progress": null,
-      "stars": 5151,
-      "tagline": "Open-source Tomb Raider engine. Requires original levels and sounds in /3ds/OpenLara/.",
-      "compat": {
-        "o3ds": true,
-        "n3ds": true,
-        "stereo": false
-      },
-      "release": {
-        "tag": "latest",
-        "date": "2019-01-11"
-      },
-      "repo": "XProger/OpenLara",
-      "page": null,
-      "needs": [
-        "data"
-      ],
-      "icon": "assets/forge-store/icons/openlara.webp",
-      "iconBackground": null,
-      "pixelIcon": false,
-      "download_bytes": 599718,
-      "banner": {
-        "art": "assets/forge-store/banners/openlara-art.webp",
-        "position": "50% 50%",
-        "logo": null,
-        "logo_scale": 1,
-        "pixel": false,
-        "gradient": [
-          "#141e29",
-          "#304555",
-          "#96b9b1"
-        ]
-      }
-    },
-    {
       "id": "snes9x",
       "title": "Snes9x",
       "category": "emulators",
@@ -822,7 +776,7 @@
       "origin": "SNES",
       "status": "released",
       "progress": null,
-      "stars": 92,
+      "stars": 99,
       "tagline": "Super Nintendo on 3DS. Updated bubble2k16 fork with save states, cheats and RetroAchievements.",
       "compat": {
         "o3ds": true,
@@ -830,8 +784,8 @@
         "stereo": false
       },
       "release": {
-        "tag": "v2.0",
-        "date": "2026-11-09"
+        "tag": "v2.1",
+        "date": "2026-11-24"
       },
       "repo": "matbo87/snes9x_3ds",
       "page": null,
@@ -839,7 +793,7 @@
       "icon": "assets/forge-store/icons/snes9x.webp",
       "iconBackground": null,
       "pixelIcon": false,
-      "download_bytes": 3855296,
+      "download_bytes": 3863488,
       "banner": {
         "art": "assets/forge-store/banners/snes9x-art.webp",
         "position": "50% 50%",
@@ -864,7 +818,7 @@
       "origin": "N64",
       "status": "released",
       "progress": null,
-      "stars": 382,
+      "stars": 383,
       "tagline": "Nintendo 64 emulator with dynamic recompilation. Compatibility and speed depend on the game; New 3DS recommended.",
       "compat": {
         "o3ds": true,
@@ -906,7 +860,7 @@
       "origin": "GBA",
       "status": "released",
       "progress": null,
-      "stars": 7594,
+      "stars": 7696,
       "tagline": "Game Boy, Game Boy Color and Game Boy Advance with saves and configurable controls. GBA works best on New 3DS.",
       "compat": {
         "o3ds": true,
@@ -948,7 +902,7 @@
       "origin": "PS1",
       "status": "released",
       "progress": null,
-      "stars": 23,
+      "stars": 36,
       "tagline": "PlayStation for Old and New 3DS: cover-art library, GPU rendering and touch controls. Copy your games to /roms/psx/.",
       "compat": {
         "o3ds": true,
@@ -1032,7 +986,7 @@
       "origin": "Multi-system",
       "status": "released",
       "progress": null,
-      "stars": 14591,
+      "stars": 14868,
       "tagline": "Libretro emulator collection. Includes the official Homebrew Launcher frontend, cores and assets; requires free SD space.",
       "compat": {
         "o3ds": true,
@@ -1074,7 +1028,7 @@
       "origin": "3DS",
       "status": "released",
       "progress": null,
-      "stars": 3123,
+      "stars": 3161,
       "tagline": "Back up and restore your 3DS and DS save files.",
       "compat": {
         "o3ds": true,
@@ -1116,7 +1070,7 @@
       "origin": "3DS",
       "status": "released",
       "progress": null,
-      "stars": 280,
+      "stars": 288,
       "tagline": "Switch between Nintendo Network and Pretendo. Includes Nimbus resources; enable external modules and game patching in Luma3DS.",
       "compat": {
         "o3ds": true,
@@ -1158,7 +1112,7 @@
       "origin": "3DS",
       "status": "released",
       "progress": null,
-      "stars": 240,
+      "stars": 306,
       "tagline": "URL and QR downloads, file manager and file transfers from your phone over Wi-Fi.",
       "compat": {
         "o3ds": true,
@@ -1166,8 +1120,8 @@
         "stereo": false
       },
       "release": {
-        "tag": "v0.9.0",
-        "date": "2026-10-31"
+        "tag": "v0.10.1",
+        "date": "2026-12-16"
       },
       "repo": "ankushKun/3dsDL",
       "page": null,
@@ -1175,7 +1129,7 @@
       "icon": "assets/forge-store/icons/3dsdl.webp",
       "iconBackground": null,
       "pixelIcon": false,
-      "download_bytes": 3052480,
+      "download_bytes": 3130304,
       "banner": {
         "art": "assets/forge-store/banners/3dsdl-art.webp",
         "position": "50% 50%",
@@ -1200,7 +1154,7 @@
       "origin": "3DS",
       "status": "released",
       "progress": null,
-      "stars": 1332,
+      "stars": 1367,
       "tagline": "Install and update homebrew from Universal-DB and other Unistore catalogs.",
       "compat": {
         "o3ds": true,
@@ -1242,7 +1196,7 @@
       "origin": "3DS",
       "status": "released",
       "progress": null,
-      "stars": 193,
+      "stars": 201,
       "tagline": "YouTube client for 3DS. Playback availability depends on changes to the service.",
       "compat": {
         "o3ds": true,
@@ -1284,7 +1238,7 @@
       "origin": "3DS",
       "status": "released",
       "progress": null,
-      "stars": 1172,
+      "stars": 1193,
       "tagline": "Theme and splash manager with previews and Theme Plaza downloads.",
       "compat": {
         "o3ds": true,
@@ -1326,7 +1280,7 @@
       "origin": "3DS",
       "status": "released",
       "progress": null,
-      "stars": 499,
+      "stars": 506,
       "tagline": "WumiiboHelper installs and manages Wumiibo for amiibo emulation. Follow the project’s Luma setup instructions.",
       "compat": {
         "o3ds": true,
@@ -1368,7 +1322,7 @@
       "origin": "3DS",
       "status": "released",
       "progress": null,
-      "stars": 176,
+      "stars": 187,
       "tagline": "CIA installer and manager for titles, files and QR downloads.",
       "compat": {
         "o3ds": true,
@@ -1410,7 +1364,7 @@
       "origin": "3DS",
       "status": "released",
       "progress": null,
-      "stars": 26,
+      "stars": 164,
       "tagline": "Record both screens and audio to SD, convert to MP4 and send to your phone. Beta; requires Luma3DS external modules.",
       "compat": {
         "o3ds": true,
@@ -1418,8 +1372,8 @@
         "stereo": false
       },
       "release": {
-        "tag": "v1.3.0",
-        "date": "2026-11-16"
+        "tag": "v2.1.0",
+        "date": "2026-12-11"
       },
       "repo": "BolgarMaxym97/3ds-recorder",
       "page": null,
@@ -1427,7 +1381,7 @@
       "icon": "assets/forge-store/icons/recorder.webp",
       "iconBackground": null,
       "pixelIcon": false,
-      "download_bytes": 2876352,
+      "download_bytes": 8852416,
       "banner": {
         "art": "assets/forge-store/banners/recorder-art.webp",
         "position": "50% 50%",
@@ -1452,7 +1406,7 @@
       "origin": "3DS",
       "status": "released",
       "progress": null,
-      "stars": 186,
+      "stars": 191,
       "tagline": "Prepare your console for Artic and Azahar using your own console data.",
       "compat": {
         "o3ds": true,
@@ -1494,7 +1448,7 @@
       "origin": "3DS",
       "status": "released",
       "progress": null,
-      "stars": 1743,
+      "stars": 1757,
       "tagline": "FTP server to transfer files over Wi-Fi without removing the SD card.",
       "compat": {
         "o3ds": true,

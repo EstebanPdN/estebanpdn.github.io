@@ -81,15 +81,15 @@
             ><a class="sf-button" href="#gallery">Enter the flight deck <span>↓</span></a
             ><a
               class="text-link"
-              href="https://github.com/EstebanPdN/starwing-3ds/releases/tag/v1.1"
+              href="https://github.com/EstebanPdN/starwing-3ds/releases/tag/v2.0"
               target="_blank"
               rel="noreferrer"
-              >Download v1.1</a
+              >Download v2.0</a
             ></div
           ><div class="hero-status"
             ><span class="signal-dot"></span
-            ><div><strong>STARWING 3DS</strong><span>Latest release · v1.1</span></div
-            ><b>1.1</b></div
+            ><div><strong>STARWING 3DS</strong><span>Latest release · v2.0</span></div
+            ><b>2.0</b></div
           ></div
         >
         <figure class="hero-fleet"
@@ -697,17 +697,17 @@
               ><p
                 >Move with the Circle Pad or D-pad. A, B, X, Y, L and R map to their SNES
                 counterparts. START and SELECT retain their roles, with additional developer
-                shortcuts.</p
+                shortcuts. In menus, A accepts and B goes back.</p
               ></div
             ><div class="feature-band"
-              ><span>03 / EXPERIMENTAL DEPTH</span><h3>A little more space between the wings.</h3
+              ><span>03 / STEREOSCOPIC 3D</span><h3>A little more space between the wings.</h3
               ><p
-                >The 3D slider enables experimental depth in eligible wide gameplay and training.
-                Other screens remain flat.</p
+                >Raise the 3D slider for stereoscopic depth in wide gameplay and training, improved
+                in version 2.0. Other screens remain flat.</p
               ></div
             ><p class="hardware-note"
-              >New 3DS is the current hardware target. Old 3DS compatibility, sustained performance
-              and full-game testing are still being validated.</p
+              >Since version 2.0, Starwing 3DS runs on every model: New 3DS, New 3DS XL, New 2DS XL,
+              Old 3DS, Old 3DS XL and 2DS, with better performance on Old 3DS.</p
             ></div
           ></div
         ></section
@@ -789,17 +789,19 @@
             ><h2 id="install-title">Prepare for your next launch.</h2></div
           ><span class="chapter-code">GETTING READY</span></header
         ><p class="availability"
-          ><b>Public release: v1.1.</b> CIA and 3DSX packages are available on GitHub. These are the
-          setup steps documented by the source project for a compatible build.</p
+          ><b>Public release: v2.0.</b> CIA and 3DSX packages are available on GitHub and in
+          <a href="forge-store.html">forge.store</a>. Version 2.0 installs over v1.x and keeps your
+          files and saves.</p
         ><div class="preflight-layout"
           ><ol class="install-steps"
             ><li
               ><span>01</span
               ><div
-                ><h3>Install the matching CIA.</h3
+                ><h3>Install the CIA.</h3
                 ><p
-                  >Download the v1.1 CIA from GitHub and install it using FBI on a homebrew-enabled
-                  console. Follow the release notes for that version.</p
+                  >Scan the QR code on the v2.0 release page with FBI, install the CIA from your SD
+                  card, or install Starwing from forge.store. The 3DSX works in the Homebrew
+                  Launcher.</p
                 ></div
               ></li
             ><li
@@ -881,9 +883,9 @@ sdmc:/
                 ><b aria-hidden="true">+</b></summary
               ><div class="faq-answer"
                 ><p
-                  >Yes. Version 1.1 is on GitHub as a CIA and a 3DSX; the preflight checklist covers
-                  setup. Development continues: the collection’s 70% is a development status, not a
-                  frame-rate or gameplay-completion claim.</p
+                  >Yes. Version 2.0 is on GitHub as a CIA and a 3DSX, and in forge.store; the
+                  preflight checklist covers setup. Development continues: the collection’s 70% is a
+                  development status, not a frame-rate or gameplay-completion claim.</p
                 ></div
               ></details
             ><details class="flight-faq"
@@ -925,11 +927,11 @@ sdmc:/
                 ><b aria-hidden="true">+</b></summary
               ><div class="faq-answer"
                 ><p
-                  >These are separate questions. Current hardware work targets New 3DS; Old 3DS
-                  qualification is still pending. The original game logic runs near 20 Hz, while
+                  >Version 2.0 runs on Old 3DS, Old 3DS XL and 2DS as well as New 3DS, with improved
+                  performance on Old 3DS. The original game logic runs near 20 Hz, while
                   presentation has a separate 60 Hz target. That target is not a confirmed sustained
-                  frame rate. Slider-based depth is experimental and limited to eligible wide
-                  gameplay and training; other screens remain flat.</p
+                  frame rate. Stereoscopic 3D works in wide gameplay and training; other screens
+                  remain flat.</p
                 ></div
               ></details
             ><details class="flight-faq"
@@ -938,8 +940,9 @@ sdmc:/
                 ><b aria-hidden="true">+</b></summary
               ><div class="faq-answer"
                 ><p
-                  >Keep your ROM, asset bundle, EX SRAM and autosaves when upgrading. Optional
-                  per-game checkpoints are available; autosave is off by default. Settings live in
+                  >Keep your ROM, asset bundle, EX SRAM and autosaves when upgrading. Auto Save is
+                  on by default: press Y on the title screen to resume. Optional per-game
+                  checkpoints are also available. Settings live in
                   <code>sdmc:/3ds/Starwing/options.cfg</code>. To restore defaults, close the
                   application and rename that file. Save behavior and system lifecycle checks remain
                   part of development testing.</p
@@ -998,6 +1001,9 @@ sdmc:/
             ><div
               ><span>DIAGNOSTIC OVERLAY</span><kbd>L + R + SELECT</kbd
               ><p>Show or hide the diagnostic display.</p></div
+            ><div
+              ><span>HARDWARE TEST</span><kbd>START + SELECT</kbd
+              ><p>With Options closed, run the test tour. Hold R as well for the long tour.</p></div
             ><p class="dump-location">sdmc:/3ds/Starwing/dumps/</p></div
           ></div
         ><p class="comms-note"
@@ -1022,7 +1028,7 @@ sdmc:/
           ></div
         ><div class="progress-display"
           ><strong>70<span>%</span></strong
-          ><p>PORT DEVELOPMENT · v1.1 OUT NOW</p
+          ><p>PORT DEVELOPMENT · v2.0 OUT NOW</p
           ><div
             class="flight-progress"
             role="progressbar"

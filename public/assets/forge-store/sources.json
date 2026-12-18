@@ -165,7 +165,7 @@
     },
     {
       "file": "icons/sm64ds.webp",
-      "title": "Super Mario 64 DS icon as shown in forge.store",
+      "title": "Super Mario 64 3DS icon as shown in forge.store",
       "author": "EstebanPdN",
       "source": "forge.store catalog, assets/ports/sm64ds/icon.webp",
       "source_url": "https://github.com/EstebanPdN/sm64ds-3ds",
@@ -174,7 +174,7 @@
     },
     {
       "file": "banners/sm64ds-art.webp",
-      "title": "Super Mario 64 DS banner art as shown in forge.store",
+      "title": "Super Mario 64 3DS banner art as shown in forge.store",
       "author": "EstebanPdN",
       "source": "forge.store catalog, assets/ports/sm64ds/art.webp",
       "source_url": "https://github.com/EstebanPdN/sm64ds-3ds",
@@ -183,19 +183,73 @@
     },
     {
       "file": "banners/sm64ds-logo.webp",
-      "title": "Super Mario 64 DS banner logo as shown in forge.store",
+      "title": "Super Mario 64 3DS banner logo as shown in forge.store",
       "author": "EstebanPdN",
       "source": "forge.store catalog, assets/ports/sm64ds/logo.webp",
       "source_url": "https://github.com/EstebanPdN/sm64ds-3ds",
       "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
-      "sha256": "24bd734f0cfca0b39acaa428168fe92a95f7392194bcf6bec7a4b242dfa0adce"
+      "sha256": "47c46c66110b4ff9ab7c1992dc5a3c0aa740053892c884216384105ff0b62fa7"
+    },
+    {
+      "file": "icons/celeste3ds.webp",
+      "title": "Celeste 3DS icon as shown in forge.store",
+      "author": "alberdura",
+      "source": "forge.store catalog, assets/community/celeste3ds/icon.webp",
+      "source_url": "https://github.com/alberdura/Celeste3DS-releases",
+      "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
+      "sha256": "6d73e81fec2f52b8c1f7a274e6fb117c1f30f1f6af0c849f14ac23e093e65e2d"
+    },
+    {
+      "file": "banners/celeste3ds-art.webp",
+      "title": "Celeste 3DS banner art as shown in forge.store",
+      "author": "alberdura",
+      "source": "forge.store catalog, assets/community/celeste3ds/background.webp",
+      "source_url": "https://github.com/alberdura/Celeste3DS-releases",
+      "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
+      "sha256": "5159ed906a0938479abdf1bae30012abfa0080a8786744dd4d5759dfb9f55d5b"
+    },
+    {
+      "file": "banners/celeste3ds-logo.webp",
+      "title": "Celeste 3DS banner logo as shown in forge.store",
+      "author": "alberdura",
+      "source": "forge.store catalog, assets/community/celeste3ds/logo.webp",
+      "source_url": "https://github.com/alberdura/Celeste3DS-releases",
+      "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
+      "sha256": "983e6a80caa01fa5518f6a5e7951a61ea81b522cebcad4d9507b1eca9c769b46"
+    },
+    {
+      "file": "icons/silenthill.webp",
+      "title": "Silent Hill icon as shown in forge.store",
+      "author": "platonovns",
+      "source": "forge.store catalog, assets/community/silenthill/icon.webp",
+      "source_url": "https://github.com/platonovns/sh-3ds",
+      "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
+      "sha256": "2a52b24600b3fd8fd1a9b41b13e8c340bdad400ddc5dec63be9ae6a5ca954ade"
+    },
+    {
+      "file": "banners/silenthill-art.webp",
+      "title": "Silent Hill banner art as shown in forge.store",
+      "author": "platonovns",
+      "source": "forge.store catalog, assets/community/silenthill/background.webp",
+      "source_url": "https://github.com/platonovns/sh-3ds",
+      "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
+      "sha256": "fac13f3a9ddcaa79f3249209c8c23c38236f55641e63079f4c7de66fbc72b088"
+    },
+    {
+      "file": "banners/silenthill-logo.webp",
+      "title": "Silent Hill banner logo as shown in forge.store",
+      "author": "platonovns",
+      "source": "forge.store catalog, assets/community/silenthill/logo.webp",
+      "source_url": "https://github.com/platonovns/sh-3ds",
+      "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
+      "sha256": "1330601608d73973f04bb08a7d6a3c34625123c745108173c468f6d9012cfc42"
     },
     {
       "file": "icons/rvc.webp",
       "title": "Red Viper Color icon as shown in forge.store",
       "author": "EstebanPdN",
       "source": "forge.store catalog, assets/ports/rvc/icon.webp",
-      "source_url": "https://github.com/EstebanPdN/forge.store",
+      "source_url": "https://github.com/EstebanPdN/red-viper-color-3ds",
       "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
       "sha256": "e1fec5ca528deacffc5490475711998c8213043baf176e410b89e3137fa3cdd8"
     },
@@ -204,7 +258,7 @@
       "title": "Red Viper Color banner art as shown in forge.store",
       "author": "EstebanPdN",
       "source": "forge.store catalog, assets/ports/rvc/art.webp",
-      "source_url": "https://github.com/EstebanPdN/forge.store",
+      "source_url": "https://github.com/EstebanPdN/red-viper-color-3ds",
       "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
       "sha256": "1947fdd7f001fe527514fe0dfd203f81a8a4323c615ff0b2aa890824014c6f09"
     },
@@ -213,40 +267,40 @@
       "title": "Red Viper Color banner logo as shown in forge.store",
       "author": "EstebanPdN",
       "source": "forge.store catalog, assets/ports/rvc/logo.webp",
-      "source_url": "https://github.com/EstebanPdN/forge.store",
+      "source_url": "https://github.com/EstebanPdN/red-viper-color-3ds",
       "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
       "sha256": "fbc047d43f88d291f6ddc465b8e735aa487317b58238c45f0f6542b5ad038959"
     },
     {
       "file": "icons/worms.webp",
-      "title": "Worms 3D icon as shown in forge.store",
+      "title": "Worms 3DS icon as shown in forge.store",
       "author": "EstebanPdN",
       "source": "forge.store catalog, assets/ports/worms/icon.webp",
-      "source_url": "https://github.com/EstebanPdN/forge.store",
+      "source_url": "https://github.com/EstebanPdN/worms-3ds",
       "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
       "sha256": "4ffad8e109aa30517be04fca8e1da49c458716905347a1f7f7cccf74b1b78b69"
     },
     {
       "file": "banners/worms-art.webp",
-      "title": "Worms 3D banner art as shown in forge.store",
+      "title": "Worms 3DS banner art as shown in forge.store",
       "author": "EstebanPdN",
       "source": "forge.store catalog, assets/ports/worms/art.webp",
-      "source_url": "https://github.com/EstebanPdN/forge.store",
+      "source_url": "https://github.com/EstebanPdN/worms-3ds",
       "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
       "sha256": "0391194d159fbaa852981a35e4b2f611f34c89195393072e1f22fdc148995d1a"
     },
     {
       "file": "banners/worms-logo.webp",
-      "title": "Worms 3D banner logo as shown in forge.store",
+      "title": "Worms 3DS banner logo as shown in forge.store",
       "author": "EstebanPdN",
       "source": "forge.store catalog, assets/ports/worms/logo.webp",
-      "source_url": "https://github.com/EstebanPdN/forge.store",
+      "source_url": "https://github.com/EstebanPdN/worms-3ds",
       "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
       "sha256": "0eafd6d7e0dc3d4d47955bcad88d487c24f9ec6210e42cd5a86ed4f03613c10b"
     },
     {
       "file": "icons/dusklight.webp",
-      "title": "Dusklight icon as shown in forge.store",
+      "title": "DuskLight icon as shown in forge.store",
       "author": "EstebanPdN",
       "source": "forge.store catalog, assets/ports/dusklight/icon.webp",
       "source_url": "https://github.com/EstebanPdN/dusklight-3ds",
@@ -255,7 +309,7 @@
     },
     {
       "file": "banners/dusklight-art.webp",
-      "title": "Dusklight banner art as shown in forge.store",
+      "title": "DuskLight banner art as shown in forge.store",
       "author": "EstebanPdN",
       "source": "forge.store catalog, assets/ports/dusklight/art.webp",
       "source_url": "https://github.com/EstebanPdN/dusklight-3ds",
@@ -264,7 +318,7 @@
     },
     {
       "file": "banners/dusklight-logo.webp",
-      "title": "Dusklight banner logo as shown in forge.store",
+      "title": "DuskLight banner logo as shown in forge.store",
       "author": "EstebanPdN",
       "source": "forge.store catalog, assets/ports/dusklight/logo.webp",
       "source_url": "https://github.com/EstebanPdN/dusklight-3ds",
@@ -405,60 +459,6 @@
       "source_url": "https://github.com/AleFunky/gd3ds",
       "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
       "sha256": "d89ba95c94836c7cc091bc3ab3ea0da3a911b3eda4e545b517b75c6be4b4b9e8"
-    },
-    {
-      "file": "icons/xash3ds.webp",
-      "title": "Half-Life 1 icon as shown in forge.store",
-      "author": "masterfeizz",
-      "source": "forge.store catalog, assets/community/xash3ds/icon.webp",
-      "source_url": "https://github.com/masterfeizz/Xash3DS",
-      "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
-      "sha256": "70fbaa29278de7f77846328d943065dc00cacc7b140ed1469aa415d45c6eebef"
-    },
-    {
-      "file": "banners/xash3ds-art.webp",
-      "title": "Half-Life 1 banner art as shown in forge.store",
-      "author": "masterfeizz",
-      "source": "forge.store catalog, assets/community/xash3ds/background.webp",
-      "source_url": "https://github.com/masterfeizz/Xash3DS",
-      "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
-      "sha256": "d3aae3ef73e9c58615f22d2bac187c724dbdd09dc3b589fa5359169bf0452fb2"
-    },
-    {
-      "file": "icons/ctrquake.webp",
-      "title": "Quake · ctrQuake icon as shown in forge.store",
-      "author": "masterfeizz",
-      "source": "forge.store catalog, assets/community/ctrquake/icon.webp",
-      "source_url": "https://github.com/masterfeizz/ctrQuake",
-      "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
-      "sha256": "c0731a287e5f185a458296ac6e2878ff64b377129e8670f6289834c2f259d8e0"
-    },
-    {
-      "file": "banners/ctrquake-art.webp",
-      "title": "Quake · ctrQuake banner art as shown in forge.store",
-      "author": "masterfeizz",
-      "source": "forge.store catalog, assets/community/ctrquake/background.webp",
-      "source_url": "https://github.com/masterfeizz/ctrQuake",
-      "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
-      "sha256": "bc434d877e463b1b61c40dad6273d43412f9c1bad378b86704e20a4153378114"
-    },
-    {
-      "file": "icons/openlara.webp",
-      "title": "OpenLara icon as shown in forge.store",
-      "author": "XProger",
-      "source": "forge.store catalog, assets/community/openlara/icon.webp",
-      "source_url": "https://github.com/XProger/OpenLara",
-      "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
-      "sha256": "be3d9781cadad4466de2a138029cca6ff0eb913ccaeba9e638d2704497f9a11f"
-    },
-    {
-      "file": "banners/openlara-art.webp",
-      "title": "OpenLara banner art as shown in forge.store",
-      "author": "XProger",
-      "source": "forge.store catalog, assets/community/openlara/background.webp",
-      "source_url": "https://github.com/XProger/OpenLara",
-      "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
-      "sha256": "18ee8382023f9c87113427700e6dadb8083bf85a78589151da81204564999e13"
     },
     {
       "file": "icons/snes9x.webp",
@@ -863,7 +863,7 @@
       "source": "forge.store repository, docs/images/forge-store-qr.png",
       "source_url": "https://github.com/EstebanPdN/forge.store",
       "notes": "Copied unchanged. Displayed game artwork belongs to its respective owners.",
-      "sha256": "c5babce4bb50c78b17e55d8737a9c90ac3de849643560f3105abb3ce05139ece"
+      "sha256": "c98ff9f54f6d52d6adb449c751d21f8bbeaf3f7abeafeb288a1fe1b6e25519ba"
     }
   ]
 }
