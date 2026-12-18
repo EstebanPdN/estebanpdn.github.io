@@ -1,5 +1,5 @@
 {
-  "verified_at": "2026-12-13",
+  "verified_at": "2026-12-17",
   "scope": "Public releases of EstebanPdN ports; local candidates and upstream versions are excluded.",
   "ports": {
     "minish": {
@@ -45,12 +45,8 @@
     "starwing": {
       "page": "star-fox.html",
       "stable": {
-        "version": "v1.1",
-        "url": "https://github.com/EstebanPdN/starwing-3ds/releases/tag/v1.1"
-      },
-      "experimental": {
-        "version": "v1.2-E3",
-        "url": "https://github.com/EstebanPdN/starwing-3ds/releases/tag/v1.2-E3"
+        "version": "v2.0",
+        "url": "https://github.com/EstebanPdN/starwing-3ds/releases/tag/v2.0"
       }
     },
     "sm64ds": {

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "catalogKey": "[[\"tp\",\"zeldaret/tp\",null,{\"type\":\"decomp\",\"version\":\"GZ2E01\"}],[\"mk64\",\"n64decomp/mk64\",null,{\"type\":\"svg\",\"url\":\"https://n64decomp.github.io/mk64/total_progress.svg\",\"label\":\"Total progress · repository badge\",\"version\":\"Repository total\"}],[\"sm64\",\"n64decomp/sm64\",null,{\"type\":\"readme\",\"url\":\"https://raw.githubusercontent.com/n64decomp/sm64/master/README.md\",\"label\":\"Full decompilation · repository README\",\"version\":\"JP / US / EU / Shindou / iQue\"}],[\"oot\",\"zeldaret/oot\",null,{\"type\":\"shield\",\"url\":\"https://zelda.deco.mp/assets/csv/progress-oot-shield.json\",\"label\":\"Decompilation · team badge\",\"version\":\"Team aggregate\",\"page\":\"https://zelda.deco.mp/games/oot\"}],[\"tmc\",\"zeldaret/tmc\",null,{\"type\":\"shield\",\"url\":\"https://zelda64.dev/assets/csv/progress-tmc-shield.json\",\"label\":\"Decompilation · team badge\",\"version\":\"Team aggregate\",\"page\":\"https://zelda64.dev/games/tmc\"}],[\"galaxy\",\"SMGCommunity/Petari\",null,{\"type\":\"decomp\",\"version\":\"RMGK01\"}],[\"tww\",\"zeldaret/tww\",null,{\"type\":\"decomp\",\"version\":\"GZLE01\"}],[\"sunshine\",\"doldecomp/sms\",null,{\"type\":\"decomp\",\"version\":\"GMSJ01\"}],[\"mkdd\",\"doldecomp/mkdd\",null,{\"type\":\"decomp\",\"version\":\"MarioClub_us\"}],[\"melee\",\"doldecomp/melee\",null,{\"type\":\"decomp\",\"version\":\"GALE01\"}],[\"galaxy2\",\"SMGCommunity/Garigari\",null,{\"type\":\"decomp\",\"version\":\"SB4E01\"}],[\"mkw\",\"doldecomp/mkw\",null,{\"type\":\"decomp\",\"version\":\"RMCP01\"}],[\"brawl\",\"doldecomp/brawl\",null,{\"type\":\"decomp\",\"version\":\"RSBE01_02\"}],[\"sports\",\"doldecomp/ogws\",null,{\"type\":\"decomp\",\"version\":\"RSPE01_01\"}],[\"sfa\",\"zcanann/SFA-Decomp\",null,{\"type\":\"decomp\",\"version\":\"GSAE01\"}],[\"ss\",\"zeldaret/ss\",null,{\"type\":\"decomp\",\"version\":\"SOUE01\"}],[\"lm\",\"SomeJakeGuy/lm-decomp\",null,{\"type\":\"decomp\",\"version\":\"GLME01\"}],[\"sadx\",\"doldecomp/sadx\",null,{\"type\":\"decomp\",\"version\":\"GXSE8P\"}],[\"advance\",\"SAT-R/sa2\",null,{\"type\":\"shield\",\"url\":\"https://sat-r.github.io/sa2/reports/progress-sa1-shield-matching.json\",\"label\":\"Matching code · team badge\",\"version\":\"Sonic Advance · Europe\"}],[\"mm\",\"zeldaret/mm\",null,{\"type\":\"shield\",\"url\":\"https://zelda.deco.mp/assets/csv/progress-mm-shield.json\",\"label\":\"Decompilation · team badge\",\"version\":\"US 1.0\",\"page\":\"https://zelda.deco.mp/games/mm\"}],[\"worms3d\",null,\"https://worms-3d.estebanpdn.chatgpt.site\",{\"type\":\"tracker\",\"url\":\"https://worms-3d.estebanpdn.chatgpt.site/progress.json\",\"label\":\"Exact instruction bytes · project tracker\",\"version\":\"GameCube PAL · GWMP8P · rev. 0\"}]]",
-  "attemptedAt": "2026-10-23T22:33:59.191Z",
+  "attemptedAt": "2026-12-18T01:18:37.327Z",
   "projects": {
     "tp": {
       "progress": {
@@ -9,26 +9,26 @@
         "version": "GZ2E01",
         "label": "Matching code · decomp.dev",
         "source": "https://decomp.dev/zeldaret/tp/GZ2E01",
-        "reportAt": "2026-06-23T19:52:55Z",
-        "reportCommit": "c8fa8c9e2aab72cf4e5db0e5d1c84a9ea6ee6eb0",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "reportAt": "2026-12-15T05:59:09Z",
+        "reportCommit": "ac4f43fefd12b235eef14dd6d1441063f622fd9c",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
-        "date": "2026-06-23T19:52:55Z",
-        "url": "https://github.com/zeldaret/tp/commit/c8fa8c9e2aab72cf4e5db0e5d1c84a9ea6ee6eb0",
-        "sha": "c8fa8c9",
-        "message": "Link d_cursor_mng for all Wii versions (#3164)",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "date": "2026-12-15T05:59:09Z",
+        "url": "https://github.com/zeldaret/tp/commit/ac4f43fefd12b235eef14dd6d1441063f622fd9c",
+        "sha": "ac4f43f",
+        "message": "d_map debug work / various cleanup (#3185)",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {
         "TwilitRealm/dusklight": {
           "status": "Release",
-          "tag": "v2.0.3",
-          "date": "2026-09-30T07:06:44Z",
-          "url": "https://github.com/TwilitRealm/dusklight/releases/tag/v2.0.3",
-          "checkedAt": "2026-10-23T22:33:59.191Z",
+          "tag": "v2.0.4",
+          "date": "2026-12-18T00:11:13Z",
+          "url": "https://github.com/TwilitRealm/dusklight/releases/tag/v2.0.4",
+          "checkedAt": "2026-12-18T01:18:37.327Z",
           "stale": false
         }
       }
@@ -39,7 +39,7 @@
         "version": "Repository total",
         "label": "Total progress · repository badge",
         "source": "https://n64decomp.github.io/mk64/total_progress.svg",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
@@ -47,7 +47,7 @@
         "url": "https://github.com/n64decomp/mk64/commit/58cfcb022e10f83bc3b889d7e97508cae6837098",
         "sha": "58cfcb0",
         "message": "Clarify vehicle ticking and fix some func spellings (#781)",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {
@@ -56,7 +56,7 @@
           "tag": "1.0.0",
           "date": "2026-02-25T02:26:04Z",
           "url": "https://github.com/HarbourMasters/SpaghettiKart/releases/tag/1.0.0",
-          "checkedAt": "2026-10-23T22:33:59.191Z",
+          "checkedAt": "2026-12-18T01:18:37.327Z",
           "stale": false
         }
       }
@@ -67,7 +67,7 @@
         "version": "JP / US / EU / Shindou / iQue",
         "label": "Full decompilation · repository README",
         "source": "https://github.com/n64decomp/sm64#readme",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
@@ -75,14 +75,14 @@
         "url": "https://github.com/n64decomp/sm64/commit/9921382a68bb0c865e5e45eb594d9c64db59b1af",
         "sha": "9921382",
         "message": "ique hotfix",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {
         "sm64pc/sm64ex": {
           "status": "Source project",
           "url": "https://github.com/sm64pc/sm64ex",
-          "checkedAt": "2026-10-23T22:33:59.191Z",
+          "checkedAt": "2026-12-18T01:18:37.327Z",
           "stale": false
         }
       }
@@ -93,30 +93,30 @@
         "version": "Team aggregate",
         "label": "Decompilation · team badge",
         "source": "https://zelda.deco.mp/games/oot",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
-        "date": "2026-10-18T12:31:57Z",
-        "url": "https://github.com/zeldaret/oot/commit/14759abf9abb4295de142cdc1452998630ea70fb",
-        "sha": "14759ab",
-        "message": "fix z_bg_haka_trap regressions (#2838)",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "date": "2026-12-09T18:47:02Z",
+        "url": "https://github.com/zeldaret/oot/commit/9c488d1fc73b1706eeabaf6cda76798161ca1ede",
+        "sha": "9c488d1",
+        "message": "Rename ique-cn to ique-chs (#2860)",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {
         "HarbourMasters/Shipwright": {
           "status": "Release",
-          "tag": "9.3.1",
-          "date": "2026-10-18T21:06:27Z",
-          "url": "https://github.com/HarbourMasters/Shipwright/releases/tag/9.3.1",
-          "checkedAt": "2026-10-23T22:33:59.191Z",
+          "tag": "9.3.2",
+          "date": "2026-12-07T04:34:05Z",
+          "url": "https://github.com/HarbourMasters/Shipwright/releases/tag/9.3.2",
+          "checkedAt": "2026-12-18T01:18:37.327Z",
           "stale": false
         },
         "Zelda64Recomp/Zelda64Recomp": {
           "status": "Ocarina of Time support in development",
           "url": "https://github.com/Zelda64Recomp/Zelda64Recomp",
-          "checkedAt": "2026-10-23T22:33:59.191Z",
+          "checkedAt": "2026-12-18T01:18:37.327Z",
           "stale": false
         }
       }
@@ -127,15 +127,15 @@
         "version": "Team aggregate",
         "label": "Decompilation · team badge",
         "source": "https://zelda64.dev/games/tmc",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
-        "date": "2026-09-27T17:57:44Z",
-        "url": "https://github.com/zeldaret/tmc/commit/6fb6dfb4a7efbe24d0fd1dda5097af6131faacde",
-        "sha": "6fb6dfb",
-        "message": "Merge pull request #708 from Henny022p/link-fire",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "date": "2026-11-22T15:18:47Z",
+        "url": "https://github.com/zeldaret/tmc/commit/beaf1ade00984b666fd625ba0c76686eae75cc69",
+        "sha": "beaf1ad",
+        "message": "Merge pull request #710 from Henny022p/hearth-chests",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {
@@ -144,7 +144,7 @@
           "tag": "v0.9.6",
           "date": "2026-10-20T00:39:05Z",
           "url": "https://github.com/999sian/tmc/releases/tag/v0.9.6",
-          "checkedAt": "2026-10-23T22:33:59.191Z",
+          "checkedAt": "2026-12-18T01:18:37.327Z",
           "stale": false
         }
       }
@@ -155,66 +155,66 @@
         "version": "RMGK01",
         "label": "Matching code · decomp.dev",
         "source": "https://decomp.dev/SMGCommunity/Petari/RMGK01",
-        "reportAt": "2026-10-23T19:18:26Z",
-        "reportCommit": "dae9c38434ccae1e5b518f3fecdbd01a5f9b3dc4",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "reportAt": "2026-12-11T18:00:44Z",
+        "reportCommit": "84776bd22b65e31280525f4bcbf3331662d20e68",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
-        "date": "2026-10-23T19:18:26Z",
-        "url": "https://github.com/SMGCommunity/Petari/commit/dae9c38434ccae1e5b518f3fecdbd01a5f9b3dc4",
-        "sha": "dae9c38",
-        "message": "Merge pull request #2168 from Gonzalo-kebab/master",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "date": "2026-12-11T18:00:44Z",
+        "url": "https://github.com/SMGCommunity/Petari/commit/84776bd22b65e31280525f4bcbf3331662d20e68",
+        "sha": "84776bd",
+        "message": "ActorStateBase `mIsDead = true` -> `kill()`",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {
         "AstroCore": {
           "status": "Announced · in development",
           "url": "https://github.com/SMGCommunity/Petari#readme",
-          "checkedAt": "2026-10-23T22:33:59.191Z",
+          "checkedAt": "2026-12-18T01:18:37.327Z",
           "stale": false
         }
       }
     },
     "tww": {
       "progress": {
-        "value": 79.7416,
+        "value": 80.22733,
         "version": "GZLE01",
         "label": "Matching code · decomp.dev",
         "source": "https://decomp.dev/zeldaret/tww/GZLE01",
-        "reportAt": "2026-10-23T22:00:35Z",
-        "reportCommit": "98153338b05ed71e7cf36537759cb67895898bf9",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "reportAt": "2026-12-15T00:41:41Z",
+        "reportCommit": "a89a38d00ce9cd841190f34999e392663b97683b",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
-        "date": "2026-10-23T22:00:35Z",
-        "url": "https://github.com/zeldaret/tww/commit/98153338b05ed71e7cf36537759cb67895898bf9",
-        "sha": "9815333",
-        "message": "Tiny Cleanups (#1248)",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "date": "2026-12-15T00:41:41Z",
+        "url": "https://github.com/zeldaret/tww/commit/a89a38d00ce9cd841190f34999e392663b97683b",
+        "sha": "a89a38d",
+        "message": "Dolphin Renames (#1273)",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {}
     },
     "sunshine": {
       "progress": {
-        "value": 50.252254,
+        "value": 54.58429,
         "version": "GMSJ01",
         "label": "Matching code · decomp.dev",
         "source": "https://decomp.dev/doldecomp/sms/GMSJ01",
-        "reportAt": "2026-10-23T21:42:57Z",
-        "reportCommit": "5504e2a671641eb32dd899cadcf78001c54f4308",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "reportAt": "2026-12-17T22:10:07Z",
+        "reportCommit": "021e9126bd9779b215cf6fa776d225057503b704",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
-        "date": "2026-10-23T21:42:57Z",
-        "url": "https://github.com/doldecomp/sms/commit/5504e2a671641eb32dd899cadcf78001c54f4308",
-        "sha": "5504e2a",
-        "message": "beam is closer",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "date": "2026-12-17T22:10:07Z",
+        "url": "https://github.com/doldecomp/sms/commit/021e9126bd9779b215cf6fa776d225057503b704",
+        "sha": "021e912",
+        "message": "Some actor types named",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {
@@ -223,28 +223,28 @@
           "tag": "hd-cutscenes-ai-v1",
           "date": "2026-10-03T07:14:53Z",
           "url": "https://github.com/chasem-dev/sms-pc-port/releases/tag/hd-cutscenes-ai-v1",
-          "checkedAt": "2026-10-23T22:33:59.191Z",
+          "checkedAt": "2026-12-18T01:18:37.327Z",
           "stale": false
         }
       }
     },
     "mkdd": {
       "progress": {
-        "value": 47.091614,
+        "value": 47.90123,
         "version": "MarioClub_us",
         "label": "Matching code · decomp.dev",
         "source": "https://decomp.dev/doldecomp/mkdd/MarioClub_us",
-        "reportAt": "2026-10-05T11:46:59Z",
-        "reportCommit": "1d2918ca577817ba431baddb78dda24831e0e0bb",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "reportAt": "2026-11-15T20:02:24Z",
+        "reportCommit": "0c3baef1ba96867f4ebbcdde02f7a43624224a85",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
-        "date": "2026-10-05T11:46:59Z",
-        "url": "https://github.com/doldecomp/mkdd/commit/1d2918ca577817ba431baddb78dda24831e0e0bb",
-        "sha": "1d2918c",
-        "message": "Merge pull request #83 from cristian64/symbol_order_skip_incomplete",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "date": "2026-11-15T20:02:24Z",
+        "url": "https://github.com/doldecomp/mkdd/commit/0c3baef1ba96867f4ebbcdde02f7a43624224a85",
+        "sha": "0c3baef",
+        "message": "Merge pull request #86 from joakim-d/add_contribution_guide",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {}
@@ -255,38 +255,38 @@
         "version": "GALE01",
         "label": "Matching code · decomp.dev",
         "source": "https://decomp.dev/doldecomp/melee/GALE01",
-        "reportAt": "2026-10-23T16:24:18Z",
-        "reportCommit": "a62c7a3290a06df87e57151b3aa90aea9f9d7c56",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "reportAt": "2026-12-03T23:22:02Z",
+        "reportCommit": "cf1955f4cc84b60289d83509cea5031749318946",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
-        "date": "2026-10-23T16:39:21Z",
-        "url": "https://github.com/doldecomp/melee/commit/24e685d57535c478a2e94802c85b31c2ba54ee67",
-        "sha": "24e685d",
-        "message": "refactor(ftSandbag): replace raw motion state literal with named constant (#3678)",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "date": "2026-12-03T23:22:02Z",
+        "url": "https://github.com/doldecomp/melee/commit/cf1955f4cc84b60289d83509cea5031749318946",
+        "sha": "cf1955f",
+        "message": "refactor(ftCrazyHand): replace raw motion state literals with named constants in squeeze and throw moves (#3689)",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {}
     },
     "galaxy2": {
       "progress": {
-        "value": 18.118374,
+        "value": 21.159372,
         "version": "SB4E01",
         "label": "Matching code · decomp.dev",
         "source": "https://decomp.dev/SMGCommunity/Garigari/SB4E01",
-        "reportAt": "2026-10-23T21:45:20Z",
-        "reportCommit": "e5693bd14db41f837fda20894a2ef0fc0eed1f4b",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "reportAt": "2026-12-15T20:44:23Z",
+        "reportCommit": "0e1340e7bea94932a55033c16573c76692927425",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
-        "date": "2026-10-23T21:45:20Z",
-        "url": "https://github.com/SMGCommunity/Garigari/commit/e5693bd14db41f837fda20894a2ef0fc0eed1f4b",
-        "sha": "e5693bd",
-        "message": "Import `GravityFollower` and `TargetHolder` from Petari",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "date": "2026-12-15T20:44:23Z",
+        "url": "https://github.com/SMGCommunity/Garigari/commit/0e1340e7bea94932a55033c16573c76692927425",
+        "sha": "0e1340e",
+        "message": "RumbleCalculator is Matching (#80)",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {}
@@ -299,7 +299,7 @@
         "source": "https://decomp.dev/doldecomp/mkw/RMCP01",
         "reportAt": "2026-10-16T01:39:58Z",
         "reportCommit": "8b9b5ee653da28663e498039e52f5d19f929a011",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
@@ -307,49 +307,49 @@
         "url": "https://github.com/doldecomp/mkw/commit/8b9b5ee653da28663e498039e52f5d19f929a011",
         "sha": "8b9b5ee",
         "message": "mkw: Match several KartObjectProxy methods",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {}
     },
     "brawl": {
       "progress": {
-        "value": 1.271048,
+        "value": 1.7294418,
         "version": "RSBE01_02",
         "label": "Matching code · decomp.dev",
         "source": "https://decomp.dev/doldecomp/brawl/RSBE01_02",
-        "reportAt": "2026-10-23T20:05:59Z",
-        "reportCommit": "1769bcba8601466cea571a044f93829a52080db4",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "reportAt": "2026-12-17T04:05:28Z",
+        "reportCommit": "ddbf3111df17965521a8fb42912d837c06bc489b",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
-        "date": "2026-10-23T20:05:59Z",
-        "url": "https://github.com/doldecomp/brawl/commit/1769bcba8601466cea571a044f93829a52080db4",
-        "sha": "1769bcb",
-        "message": "Add BrawlHeaders mirror Action, move includes (#150)",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "date": "2026-12-17T04:05:28Z",
+        "url": "https://github.com/doldecomp/brawl/commit/ddbf3111df17965521a8fb42912d837c06bc489b",
+        "sha": "ddbf311",
+        "message": "Add ec_mgr::preSet2dScene (#180)",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {}
     },
     "sports": {
       "progress": {
-        "value": 35.027245,
+        "value": 35.39951,
         "version": "RSPE01_01",
         "label": "Matching code · decomp.dev",
         "source": "https://decomp.dev/doldecomp/ogws/RSPE01_01",
-        "reportAt": "2026-10-15T07:44:15Z",
-        "reportCommit": "f5a1bb5ed7692a9e09e737bc1236f592274dcf73",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "reportAt": "2026-12-14T23:38:28Z",
+        "reportCommit": "61640c9cdf4835bb9b8ac9ac6f43e0b2221e9089",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
-        "date": "2026-10-15T07:44:15Z",
-        "url": "https://github.com/doldecomp/ogws/commit/f5a1bb5ed7692a9e09e737bc1236f592274dcf73",
-        "sha": "f5a1bb5",
-        "message": "RPAudio Rev 0 configuration (#173)",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "date": "2026-12-14T23:38:28Z",
+        "url": "https://github.com/doldecomp/ogws/commit/61640c9cdf4835bb9b8ac9ac6f43e0b2221e9089",
+        "sha": "61640c9",
+        "message": "Refine Bowling splits and attempt some TUs (#170)",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {}
@@ -360,68 +360,68 @@
         "version": "GSAE01",
         "label": "Matching code · decomp.dev",
         "source": "https://decomp.dev/zcanann/SFA-Decomp/GSAE01",
-        "reportAt": "2026-10-07T00:00:05Z",
-        "reportCommit": "9b4063e5c363fca5173a8ef565532287dc1396d0",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "reportAt": "2026-11-12T00:00:03Z",
+        "reportCommit": "ccd4d9aa413fbb4d715aaf5715764012cb4d93c1",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
-        "date": "2026-10-07T00:00:05Z",
-        "url": "https://github.com/zcanann/SFA-Decomp/commit/9b4063e5c363fca5173a8ef565532287dc1396d0",
-        "sha": "9b4063e",
+        "date": "2026-11-12T00:00:03Z",
+        "url": "https://github.com/zcanann/SFA-Decomp/commit/ccd4d9aa413fbb4d715aaf5715764012cb4d93c1",
+        "sha": "ccd4d9a",
         "message": "Integrate staging",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {
         "JackPriceBurns/foxhollow": {
           "status": "Release",
-          "tag": "v1.0.24",
-          "date": "2026-10-20T23:37:28Z",
-          "url": "https://github.com/JackPriceBurns/foxhollow/releases/tag/v1.0.24",
-          "checkedAt": "2026-10-23T22:33:59.191Z",
+          "tag": "v1.0.30",
+          "date": "2026-10-25T02:38:55Z",
+          "url": "https://github.com/JackPriceBurns/foxhollow/releases/tag/v1.0.30",
+          "checkedAt": "2026-12-18T01:18:37.327Z",
           "stale": false
         }
       }
     },
     "ss": {
       "progress": {
-        "value": 28.01935,
+        "value": 28.235092,
         "version": "SOUE01",
         "label": "Matching code · decomp.dev",
         "source": "https://decomp.dev/zeldaret/ss/SOUE01",
-        "reportAt": "2026-10-20T02:56:23Z",
-        "reportCommit": "96f2dd5497c4ceb595de76fd897fbb1542b27323",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "reportAt": "2026-12-09T21:03:54Z",
+        "reportCommit": "e272dd717cbdc1b43b2a2302bad57a6dda8e05d9",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
-        "date": "2026-10-20T02:56:23Z",
-        "url": "https://github.com/zeldaret/ss/commit/96f2dd5497c4ceb595de76fd897fbb1542b27323",
-        "sha": "96f2dd5",
-        "message": "Merge pull request #367 from elijah-thomas774/bases",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "date": "2026-12-09T21:03:54Z",
+        "url": "https://github.com/zeldaret/ss/commit/e272dd717cbdc1b43b2a2302bad57a6dda8e05d9",
+        "sha": "e272dd7",
+        "message": "Merge pull request #375 from NhProGamer/d_a_door_base",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {}
     },
     "lm": {
       "progress": {
-        "value": 18.422207,
+        "value": 20.746155,
         "version": "GLME01",
         "label": "Matching code · decomp.dev",
         "source": "https://decomp.dev/SomeJakeGuy/lm-decomp/GLME01",
-        "reportAt": "2026-10-21T01:03:26Z",
-        "reportCommit": "b0f75e963e9ee6d84220ef0b2222fa46d06c887e",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "reportAt": "2026-12-07T01:45:55Z",
+        "reportCommit": "90ab2337b59ed4bf16859be4de8e1e9b92a5188d",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
-        "date": "2026-10-21T01:03:26Z",
-        "url": "https://github.com/SomeJakeGuy/lm-decomp/commit/b0f75e963e9ee6d84220ef0b2222fa46d06c887e",
-        "sha": "b0f75e9",
-        "message": "Merge pull request #20 from SomeJakeGuy/ArrayChanges",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "date": "2026-12-07T01:45:55Z",
+        "url": "https://github.com/SomeJakeGuy/lm-decomp/commit/90ab2337b59ed4bf16859be4de8e1e9b92a5188d",
+        "sha": "90ab233",
+        "message": "Falling down the Luigi's Mansion rabbit hole part idk 17? (#32)",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {}
@@ -437,14 +437,14 @@
         "url": "https://github.com/doldecomp/sadx/commit/4c2b833be9b4b63d57d761beb647cb8d9acbedb6",
         "sha": "4c2b833",
         "message": "Merge pull request #7 from InputEvelution/exi",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {
         "FraGag/sadx_decomp": {
           "status": "Source project",
           "url": "https://github.com/FraGag/sadx_decomp",
-          "checkedAt": "2026-10-23T22:33:59.191Z",
+          "checkedAt": "2026-12-18T01:18:37.327Z",
           "stale": false
         }
       }
@@ -455,15 +455,16 @@
         "version": "Sonic Advance · Europe",
         "label": "Matching code · team badge",
         "source": "https://sat-r.github.io/sa2/reports/progress-sa1-shield-matching.json",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
-        "date": "2026-07-21T09:23:11Z",
-        "url": "https://github.com/SAT-R/sa2/commit/393357f7c9d46b5c10b6c41a57b80fe3b58f3c8d",
-        "checkedAt": "2026-10-23T22:29:49.264Z",
-        "stale": true,
-        "error": "Source returned 403"
+        "date": "2026-11-17T23:30:54Z",
+        "url": "https://github.com/SAT-R/sa2/commit/2dd3f17d30cd3c156e508aac0017620ae485b9ba",
+        "sha": "2dd3f17",
+        "message": "BriBaSA_ex crash fixes (#267)",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
+        "stale": false
       },
       "related": {}
     },
@@ -473,15 +474,15 @@
         "version": "US 1.0",
         "label": "Decompilation · team badge",
         "source": "https://zelda.deco.mp/games/mm",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {
-        "date": "2026-10-21T01:33:26Z",
-        "url": "https://github.com/zeldaret/mm/commit/710e1a7d50a1f987f5fc55abca37f7fdcc8ee43d",
-        "sha": "710e1a7",
-        "message": "Document `EnInsect` (#1861)",
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "date": "2026-11-27T23:33:56Z",
+        "url": "https://github.com/zeldaret/mm/commit/c632c7afa7c1501e44cff42e5f45f8ef14d40b69",
+        "sha": "c632c7a",
+        "message": "Upgrade to clang-format-19 (#1913)",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "related": {
@@ -490,7 +491,7 @@
           "tag": "5.0.1",
           "date": "2026-08-25T17:54:43Z",
           "url": "https://github.com/2ship2harkinian/2ship2harkinian/releases/tag/5.0.1",
-          "checkedAt": "2026-10-23T22:33:59.191Z",
+          "checkedAt": "2026-12-18T01:18:37.327Z",
           "stale": false
         },
         "Zelda64Recomp/Zelda64Recomp": {
@@ -498,22 +499,21 @@
           "tag": "v1.2.2",
           "date": "2025-08-27T00:58:35Z",
           "url": "https://github.com/Zelda64Recomp/Zelda64Recomp/releases/tag/v1.2.2",
-          "checkedAt": "2026-10-23T22:29:49.264Z",
-          "stale": true,
-          "error": "Source returned 403"
+          "checkedAt": "2026-12-18T01:18:37.327Z",
+          "stale": false
         }
       }
     },
     "worms3d": {
       "progress": {
-        "value": 29.07243671834555,
+        "value": 85.52378227659555,
         "version": "GameCube PAL · GWMP8P · rev. 0",
         "label": "Exact instruction bytes · project tracker",
         "source": "https://worms-3d.estebanpdn.chatgpt.site",
-        "reportAt": "2026-10-23T16:52:28.423159+00:00",
-        "exactBytes": 1024308,
+        "reportAt": "2026-10-31T23:06:46.608321+00:00",
+        "exactBytes": 3013256,
         "totalBytes": 3523296,
-        "checkedAt": "2026-10-23T22:33:59.191Z",
+        "checkedAt": "2026-12-18T01:18:37.327Z",
         "stale": false
       },
       "activity": {

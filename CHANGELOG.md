@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Starwing v2.0: the page, homepage card and release label point to v2.0; it now runs on Old 3DS, Old 3DS XL and 2DS, stereoscopic 3D is no longer experimental, Auto Save is on by default (Y resumes), menus use A/B, forge.store is an install option and the START + SELECT hardware test joins the diagnostics. The superseded v1.2-E3 pre-release is no longer listed.
+- forge.store 1.7: refresh the catalog snapshot (Starwing v2.0, Silent Hill v0.9.5.1, Celeste v1.5.7 and the apps the store lists today), the store QR, the Download mode feature and a question about files already on the SD card.
+- Refresh the community snapshot from the public feeds.
+
 - Move Super Mario 64 DS to Released Ports as v1.0 (homepage card, Forge Store snapshot, page description, FAQ and footer); its progress card notes that development continues.
 - Set Dusklight to 60% in the Forge Store snapshot, call it "in development" rather than "early development", and label the Dusklight and Worms cards with their public betas instead of "Unreleased".
 - Show A Link to the Past v4.1 as stable with v4.2-E2 as the pre-release, and fairies restoring ten hearts; list the Mario Kart 64 v2.1-E2 and Starwing v1.2-E3 pre-releases.
