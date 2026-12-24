@@ -5478,8 +5478,8 @@
     },
     {
       "path": "public/assets/forge-store/sources.json",
-      "bytes": 53573,
-      "sha256": "348cb1751d1df0b678f978b020e2a4062e573b79189830a0a358cd87d275b713",
+      "bytes": 53567,
+      "sha256": "3c168f76124396b9209f17fde6d27c63a8f853d63086bfdf8c1e7969e3f64e12",
       "evidence": [
         {
           "record": "public/assets/forge-store/sources.json",
@@ -5535,8 +5535,8 @@
     },
     {
       "path": "public/assets/forge-store/store-qr.png",
-      "bytes": 1048,
-      "sha256": "4dd3d5cbce8b3350e450d3190c7204d3abd6ccb034696ceb737726a8c5adda9c",
+      "bytes": 896,
+      "sha256": "d227a4d4a15e6f8b7a17d51f26524d68a264a3e3dc9e0825b3ebaa8e51b85cde",
       "evidence": [
         {
           "record": "public/assets/forge-store/sources.json",
@@ -5546,7 +5546,7 @@
             "file": "store-qr.png",
             "title": "QR code for the forge.store CIA",
             "author": "EstebanPdN",
-            "source": "forge.store repository, docs/images/forge-store-qr.png",
+            "source": "forge.store v1.7.1 release, QR-v1.7.1-github.png",
             "source_url": "https://github.com/EstebanPdN/forge.store",
             "notes": "Copied unchanged. Displayed game artwork belongs to its respective owners."
           }

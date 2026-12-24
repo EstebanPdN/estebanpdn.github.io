@@ -57,9 +57,12 @@ class TwilightPrincessTests(unittest.TestCase):
                 self.assertNotIn(DUMP_ENDPOINT, Page(file.read_text()).policy or '', file.name)
 
     def test_downloads_and_install_qr(self):
-        for link in (CIA, REPOSITORY + '/releases/tag/v1.0', 'https://github.com/EstebanPdN/forge-3ds-converter/releases/latest'):
-            self.assertIn(link, self.page.links)
-        self.assertIn('assets/dusklight/v1.0/qr.png', self.source)
+        self.assertIn('https://github.com/EstebanPdN/forge-3ds-converter/releases/latest', self.page.links)
+        # v1.0 is not public yet: nothing may lead to a missing download.
+        for link in (CIA, REPOSITORY + '/releases/tag/v1.0'):
+            self.assertNotIn(link, self.page.links)
+        self.assertNotIn('assets/dusklight/v1.0/qr.png', self.source)
+        self.assertIn('Coming soon', self.source)
         # The releases of the public betas stay online, and so do their extractors.
         for tag in ('beta-01', 'beta-02', 'beta-03'):
             self.assertIn(f'{REPOSITORY}/releases/tag/{tag}', self.page.links)

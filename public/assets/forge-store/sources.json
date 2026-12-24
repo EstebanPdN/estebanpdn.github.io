@@ -860,10 +860,10 @@
       "file": "store-qr.png",
       "title": "QR code for the forge.store CIA",
       "author": "EstebanPdN",
-      "source": "forge.store repository, docs/images/forge-store-qr.png",
+      "source": "forge.store v1.7.1 release, QR-v1.7.1-github.png",
       "source_url": "https://github.com/EstebanPdN/forge.store",
       "notes": "Copied unchanged. Displayed game artwork belongs to its respective owners.",
-      "sha256": "4dd3d5cbce8b3350e450d3190c7204d3abd6ccb034696ceb737726a8c5adda9c"
+      "sha256": "d227a4d4a15e6f8b7a17d51f26524d68a264a3e3dc9e0825b3ebaa8e51b85cde"
     }
   ]
 }
