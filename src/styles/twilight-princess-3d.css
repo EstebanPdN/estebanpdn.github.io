@@ -257,6 +257,23 @@
   background: linear-gradient(180deg, #ebe6d6, #cfc6ab);
   color: #1c211c;
 }
+.tp-discs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 10px;
+  margin: 22px 0 0;
+}
+.tp-discs > div {
+  padding: 16px 18px;
+  border: 1px solid var(--tp-line);
+  background: #0d130f80;
+}
+.tp-discs dt {
+  font-weight: 700;
+}
+.tp-discs dd {
+  margin: 6px 0 0;
+}
 .tp-extras {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "project": "Esteban’s Forge · v1.0.0",
   "generatedBy": "tools/build-provenance.mjs",
-  "assetFileCount": 550,
+  "assetFileCount": 555,
   "counts": {
-    "context-only-permission-not-established": 116,
+    "context-only-permission-not-established": 121,
     "license-named-in-source-record-recheck-rights-holder": 7,
     "source-and-permission-not-documented": 176,
     "source-recorded-permission-not-established": 251
@@ -2309,8 +2309,8 @@
     },
     {
       "path": "public/assets/dusklight/v1.0/converter-choose.webp",
-      "bytes": 94514,
-      "sha256": "45e5eac7aae58cfeb0fb75ff00b283f8793168d365141e4543d065bc040fd1e5",
+      "bytes": 104464,
+      "sha256": "31e1fc934dbf7442f50cf33304439612797fc9b9efa8b27d0d79949af0c62139",
       "evidence": [
         {
           "record": "public/assets/dusklight/font-sources.json",
@@ -2335,8 +2335,8 @@
     },
     {
       "path": "public/assets/dusklight/v1.0/converter-ready.webp",
-      "bytes": 91282,
-      "sha256": "be255dcf00ae0275d29c78d45ba7725b599ba011d8e1cefbd9493ac0966eb5cc",
+      "bytes": 91546,
+      "sha256": "18e5f2aab27873e6a9151d3a2f576ff612bc78e02da4c7cb373555d299a94bdd",
       "evidence": [
         {
           "record": "public/assets/dusklight/font-sources.json",
@@ -2540,6 +2540,121 @@
         }
       ],
       "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/language-de.webp",
+      "bytes": 87874,
+      "sha256": "9143c30d0a2710a5efab0ce7969631526312b8351b7226d6ad6a1e28d14cce03",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "directory",
+          "details": {
+            "license": "Original Nintendo copyrighted promotional artwork and booklet scans. Not public domain and no open redistribution license asserted. Use as attributed editorial game/project reference. Source-gallery availability does not imply an open license."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/language-en.webp",
+      "bytes": 86702,
+      "sha256": "8885ce374ada730c82ba2582ddc9c48252208b77a2eb2cc273d1d5cf7715d8ac",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "directory",
+          "details": {
+            "license": "Original Nintendo copyrighted promotional artwork and booklet scans. Not public domain and no open redistribution license asserted. Use as attributed editorial game/project reference. Source-gallery availability does not imply an open license."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/language-es.webp",
+      "bytes": 88368,
+      "sha256": "aa30a699d09f905b7e163f664f9ec2f3332e3886391fe816be1bb9ab62feaef0",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "directory",
+          "details": {
+            "license": "Original Nintendo copyrighted promotional artwork and booklet scans. Not public domain and no open redistribution license asserted. Use as attributed editorial game/project reference. Source-gallery availability does not imply an open license."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/language-fr.webp",
+      "bytes": 87854,
+      "sha256": "fc2cd473ce197edf9b528de02c392e9832d1a7d913f1c9aee4b8d7234ef751ea",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "directory",
+          "details": {
+            "license": "Original Nintendo copyrighted promotional artwork and booklet scans. Not public domain and no open redistribution license asserted. Use as attributed editorial game/project reference. Source-gallery availability does not imply an open license."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/language-it.webp",
+      "bytes": 87098,
+      "sha256": "e704a9bb04ad73159dea551acbb60e65d032ac42770bff62ff1a2c032b0241ec",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "directory",
+          "details": {
+            "license": "Original Nintendo copyrighted promotional artwork and booklet scans. Not public domain and no open redistribution license asserted. Use as attributed editorial game/project reference. Source-gallery availability does not imply an open license."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/dusklight/v1.0/qr.png",
