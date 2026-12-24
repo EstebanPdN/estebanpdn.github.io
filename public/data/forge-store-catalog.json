@@ -3,10 +3,10 @@
   "catalog_revision": 4,
   "catalog_updated": "2026-11-25",
   "store": {
-    "version": "1.7",
-    "cia_bytes": 11023296,
+    "version": "1.8",
+    "cia_bytes": 11068352,
     "repository": "https://github.com/EstebanPdN/forge.store",
-    "release": "https://github.com/EstebanPdN/forge.store/releases/tag/v1.7"
+    "release": "https://github.com/EstebanPdN/forge.store/releases/tag/v1.8"
   },
   "categories": [
     {
@@ -472,7 +472,7 @@
     },
     {
       "id": "dusklight",
-      "title": "DuskLight",
+      "title": "Twilight Princess 3D",
       "category": "forge",
       "tags": [
         "forge"
@@ -482,13 +482,16 @@
       "status": "released",
       "progress": null,
       "stars": 61,
-      "tagline": "Twilight Princess · Public beta for New Nintendo 3DS.",
+      "tagline": "The full version, at 30 FPS and in 3D, for New Nintendo 3DS.",
       "compat": {
         "o3ds": false,
         "n3ds": true,
-        "stereo": false
+        "stereo": true
       },
-      "release": null,
+      "release": {
+        "tag": "v1.0",
+        "date": "2026-12-24"
+      },
       "repo": "EstebanPdN/twilight-princess-3d",
       "page": "twilight-princess-3d.html",
       "needs": [
@@ -497,12 +500,12 @@
       "icon": "assets/forge-store/icons/dusklight.webp",
       "iconBackground": null,
       "pixelIcon": false,
-      "download_bytes": null,
+      "download_bytes": 16300480,
       "banner": {
         "art": "assets/forge-store/banners/dusklight-art.webp",
         "position": "50% 40%",
         "logo": "assets/forge-store/banners/dusklight-logo.webp",
-        "logo_scale": 1,
+        "logo_scale": 1.1,
         "pixel": false,
         "gradient": null
       }
