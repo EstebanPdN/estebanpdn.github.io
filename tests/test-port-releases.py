@@ -24,12 +24,12 @@ class PortReleaseTests(unittest.TestCase):
             self.assertIn('No public release yet', html)
             self.assertNotIn('<a ', html)
 
-    def test_twilight_princess_links_its_full_release(self):
+    def test_twilight_princess_announces_its_release_without_a_download(self):
         html = render_release_metadata('<!-- port-release: dusklight -->', ROOT)
-        self.assertIn('EstebanPdN/twilight-princess-3d/releases/tag/v1.0', html)
-        self.assertIn('Stable release · v1.0', html)
-        self.assertNotIn('Beta', html)
-        self.assertEqual(render_release_metadata('<!-- port-status: dusklight completed -->', ROOT), 'Completed · v1.0')
+        self.assertIn('v1.0 · Coming soon', html)
+        self.assertNotIn('releases/tag', html)
+        self.assertEqual(render_release_metadata('<!-- port-status: dusklight completed -->', ROOT), 'Completed · v1.0 coming soon')
+        self.assertEqual(render_release_metadata('<!-- port-status: dusklight -->', ROOT), 'Coming soon · v1.0')
 
     def test_public_beta_links_its_local_page_without_claiming_a_release(self):
         html = render_release_metadata('<!-- port-release: worms -->', ROOT)
