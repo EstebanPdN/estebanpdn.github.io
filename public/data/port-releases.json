@@ -58,10 +58,9 @@
     },
     "dusklight": {
       "page": "twilight-princess-3d.html",
-      "stable": null,
-      "upcoming": {
+      "stable": {
         "version": "v1.0",
-        "url": "twilight-princess-3d.html#install"
+        "url": "https://github.com/EstebanPdN/twilight-princess-3d/releases/tag/v1.0"
       }
     },
     "viper": {

@@ -6,8 +6,9 @@
 - Collection: the released ports follow their numbers, 01 to 07, on cards of even proportions with the logo of each game as its title. The styles of the earlier mosaics are gone.
 - Twilight Princess 3D: a performance section with one tab per version (Beta 1, Beta 2, Beta 3 and the full release) for the ten places that struggled the most, a table with all four and the share of rooms under 20 FPS and at 30 FPS. The figures live in `public/data/twilight-princess-3d-fps.json`, and the tests compare the page with them.
 - Homepage: Twilight Princess 3D opens Released Ports and Completed ports, with a new clip of Hyrule Field on both screens and the logo outlined so that it reads on the light theme.
-- forge.store 1.7.1: refresh the version and the QR of the store page; the interactive store shows Twilight Princess 3D under its new name.
-- A port can announce a version before its download exists (`upcoming` in `public/data/port-releases.json`); Twilight Princess 3D v1.0 is shown as coming soon.
+- forge.store 1.7.1: refresh the version and the QR of the store page; Twilight Princess 3D v1.0 replaces DuskLight in the interactive store.
+- Twilight Princess 3D: the page offers the v1.0 CIA, its QR for FBI and the release notes.
+- A port can announce a version before its download exists (`upcoming` in `public/data/port-releases.json`).
 - Tab groups can crossfade their panels with `data-tab-pages`, and the build reads its controller list before Prettier can make the standard input non-blocking.
 
 - Starwing v2.0: the page, homepage card and release label point to v2.0; it now runs on Old 3DS, Old 3DS XL and 2DS, stereoscopic 3D is no longer experimental, Auto Save is on by default (Y resumes), menus use A/B, forge.store is an install option and the START + SELECT hardware test joins the diagnostics. The superseded v1.2-E3 pre-release is no longer listed.

@@ -591,23 +591,6 @@
 .tp-guide .beta-install {
   align-content: start;
 }
-.tp-guide .tp-soon {
-  display: grid;
-  place-items: center;
-  gap: 6px;
-  margin: 0;
-  padding: 52px 40px;
-  border: 1px solid #e0c58166;
-  background: #0f1511;
-  color: var(--tp-muted);
-}
-.tp-soon strong {
-  font:
-    600 72px/1 Twilight Serif,
-    Georgia,
-    serif;
-  color: var(--tp-gold);
-}
 .tp-guide .beta-qr {
   image-rendering: pixelated;
 }
