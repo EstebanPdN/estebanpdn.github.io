@@ -300,30 +300,30 @@
     },
     {
       "file": "icons/dusklight.webp",
-      "title": "DuskLight icon as shown in forge.store",
+      "title": "Twilight Princess 3D icon as shown in forge.store",
       "author": "EstebanPdN",
       "source": "forge.store catalog, assets/ports/dusklight/icon.webp",
-      "source_url": "https://github.com/EstebanPdN/dusklight-3ds",
+      "source_url": "https://github.com/EstebanPdN/twilight-princess-3d",
       "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
-      "sha256": "5df634f8ab03146dae30803c99ca11c31d33c123bfdf91221a7751aab7bfa72f"
+      "sha256": "8cfc21ad4e9a64d0f89dfe8319d8bff175e238bddff6f13a2a651dbab62d59c9"
     },
     {
       "file": "banners/dusklight-art.webp",
-      "title": "DuskLight banner art as shown in forge.store",
+      "title": "Twilight Princess 3D banner art as shown in forge.store",
       "author": "EstebanPdN",
       "source": "forge.store catalog, assets/ports/dusklight/art.webp",
-      "source_url": "https://github.com/EstebanPdN/dusklight-3ds",
+      "source_url": "https://github.com/EstebanPdN/twilight-princess-3d",
       "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
       "sha256": "6cc855c9bb59f827c34e3d367b1eb694dd78c7ecffd7ab5b57eae2bf0106c173"
     },
     {
       "file": "banners/dusklight-logo.webp",
-      "title": "DuskLight banner logo as shown in forge.store",
+      "title": "Twilight Princess 3D banner logo as shown in forge.store",
       "author": "EstebanPdN",
       "source": "forge.store catalog, assets/ports/dusklight/logo.webp",
-      "source_url": "https://github.com/EstebanPdN/dusklight-3ds",
+      "source_url": "https://github.com/EstebanPdN/twilight-princess-3d",
       "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md.",
-      "sha256": "a3f2cc2ce9cfcc3515b157459f6fb6e0161621314c0fd6d2ae2102821dfa1bee"
+      "sha256": "dda7c09c4d2d0cb66e33bb10c52a08e230cc203d259d2081d89a0cfb504d85f7"
     },
     {
       "file": "icons/starhaven.webp",
@@ -863,7 +863,7 @@
       "source": "forge.store repository, docs/images/forge-store-qr.png",
       "source_url": "https://github.com/EstebanPdN/forge.store",
       "notes": "Copied unchanged. Displayed game artwork belongs to its respective owners.",
-      "sha256": "c98ff9f54f6d52d6adb449c751d21f8bbeaf3f7abeafeb288a1fe1b6e25519ba"
+      "sha256": "4dd3d5cbce8b3350e450d3190c7204d3abd6ccb034696ceb737726a8c5adda9c"
     }
   ]
 }

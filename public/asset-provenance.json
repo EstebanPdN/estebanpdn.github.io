@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "project": "Esteban’s Forge · v1.0.0",
   "generatedBy": "tools/build-provenance.mjs",
-  "assetFileCount": 545,
+  "assetFileCount": 568,
   "counts": {
-    "context-only-permission-not-established": 116,
+    "context-only-permission-not-established": 121,
     "license-named-in-source-record-recheck-rights-holder": 7,
-    "source-and-permission-not-documented": 178,
-    "source-recorded-permission-not-established": 244
+    "source-and-permission-not-documented": 176,
+    "source-recorded-permission-not-established": 264
   },
   "reviewScope": "This inventory records bundled evidence and file hashes. It does not independently verify copyright ownership, the continued availability of source pages, or permissions beyond the terms recorded in source manifests.",
   "attributionNotice": "A credit or source link does not by itself grant permission to copy, adapt, or redistribute a work. Unknown permissions remain unknown.",
@@ -1047,79 +1047,72 @@
       "permissionStatus": "source-and-permission-not-documented"
     },
     {
-      "path": "public/assets/captures/dusklight/public-beta-01-ordon.webp",
-      "bytes": 131510,
-      "sha256": "b98e0460d9554f2db5b216e8a7474a422d31d904e3aac43b2cb87133f8dbfc44",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
-    },
-    {
-      "path": "public/assets/captures/dusklight/public-beta-03-death-mountain-bottom.mp4",
-      "bytes": 52535,
-      "sha256": "d056683ce56110eda1521346e0db872607d66ed283cbac1534da716c9652e4c9",
+      "path": "public/assets/captures/dusklight/v1-hyrule-field-bottom.mp4",
+      "bytes": 51788,
+      "sha256": "3e15689a6382c899eca58f9aa0169aa30b0d0eacaac492a72b9dbcec0c4351da",
       "evidence": [
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.28.file",
+          "field": "assets.45.file",
           "details": {
-            "file": "../captures/dusklight/public-beta-03-death-mountain-bottom.mp4",
-            "title": "Dusklight Public Beta 03 homepage clip, lower screen, 320 × 240",
-            "processing": "Cropped from the joined homepage clip for phones; H.264, no audio, square pixels."
+            "file": "../captures/dusklight/v1-hyrule-field-bottom.mp4",
+            "title": "Twilight Princess 3D v1.0 homepage clip, lower screen, 320 × 240",
+            "processing": "Same recording for phones; H.264, no audio, square pixels."
           }
         }
       ],
       "permissionStatus": "source-recorded-permission-not-established"
     },
     {
-      "path": "public/assets/captures/dusklight/public-beta-03-death-mountain-top.mp4",
-      "bytes": 125991,
-      "sha256": "c1bfcfd0e05edcc69b4e2592288fad082bb286bbc53626c1428382b26851f1f4",
+      "path": "public/assets/captures/dusklight/v1-hyrule-field-top.mp4",
+      "bytes": 749679,
+      "sha256": "28814a4c5e0834b3c5f1dfdd2e639aeaf39dc57c962f2965f54cd8ca8b1e5a46",
       "evidence": [
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.27.file",
+          "field": "assets.44.file",
           "details": {
-            "file": "../captures/dusklight/public-beta-03-death-mountain-top.mp4",
-            "title": "Dusklight Public Beta 03 homepage clip, top screen, 400 × 240",
-            "processing": "Cropped from the joined homepage clip for phones; H.264, no audio, square pixels."
+            "file": "../captures/dusklight/v1-hyrule-field-top.mp4",
+            "title": "Twilight Princess 3D v1.0 homepage clip, top screen, 400 × 240",
+            "processing": "Same recording for phones; H.264, no audio, square pixels."
           }
         }
       ],
       "permissionStatus": "source-recorded-permission-not-established"
     },
     {
-      "path": "public/assets/captures/dusklight/public-beta-03-death-mountain.mp4",
-      "bytes": 179632,
-      "sha256": "16e0664ed3f8621e39fb2a74c2f34079d4f10f08af992f6e056c93f24fab0b41",
+      "path": "public/assets/captures/dusklight/v1-hyrule-field.mp4",
+      "bytes": 811321,
+      "sha256": "9232776cf8966e1695857ba502e3e692a12f9d407edfbdfdc12b406a50f0cc76",
       "evidence": [
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.25.file",
+          "field": "assets.42.file",
           "details": {
-            "file": "../captures/dusklight/public-beta-03-death-mountain.mp4",
-            "title": "Dusklight Public Beta 03 homepage clip: Death Mountain, both screens side by side",
-            "processing": "10-second H.264 excerpt of EstebanPdN's Azahar recording of Public Beta 03, chosen where the emulator's lower-screen counter stays at 27-31 FPS; top 400 × 240 and lower 320 × 240 screens joined at native size, no audio."
+            "file": "../captures/dusklight/v1-hyrule-field.mp4",
+            "title": "Twilight Princess 3D v1.0 homepage clip: Link and Epona chased across Hyrule Field, both screens side by side",
+            "processing": "9-second H.264 recording of v1.0 in the Azahar emulator, by EstebanPdN; top 400 × 240 and lower 320 × 240 screens joined at native size, no audio."
           }
         }
       ],
       "permissionStatus": "source-recorded-permission-not-established"
     },
     {
-      "path": "public/assets/captures/dusklight/public-beta-03-death-mountain.webp",
-      "bytes": 26406,
-      "sha256": "4ba06b49187578567022c1c4a32e1440b1c0fe7af8521d6b1217a14fd25d819f",
+      "path": "public/assets/captures/dusklight/v1-hyrule-field.webp",
+      "bytes": 35030,
+      "sha256": "b5d16616ec1cd198c63ad3498bd21c89b2b5bbefaa5e4e2f65844cbeb1f558a5",
       "evidence": [
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.26.file",
+          "field": "assets.43.file",
           "details": {
-            "file": "../captures/dusklight/public-beta-03-death-mountain.webp",
-            "title": "Poster frame for the Dusklight Public Beta 03 homepage clip",
-            "processing": "Frame 1 s into the clip, WebP quality 90."
+            "file": "../captures/dusklight/v1-hyrule-field.webp",
+            "title": "Twilight Princess 3D v1.0 poster frame for the homepage clip",
+            "processing": "Frame 5 s into the clip, WebP quality 90."
           }
         }
       ],
@@ -1743,318 +1736,6 @@
       "permissionStatus": "context-only-permission-not-established"
     },
     {
-      "path": "public/assets/dusklight/beta-03/collection-bottom.webp",
-      "bytes": 48618,
-      "sha256": "95d2953e67990e7ed662c9303e13da49079b11221d290baa11a960886041062e",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.19.file",
-          "details": {
-            "file": "beta-03/collection-bottom.webp",
-            "title": "Dusklight Public Beta 03 — Death Mountain (F_SP110) with the lower-screen Collection tab; lower screen, 320 × 240",
-            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
-      "path": "public/assets/dusklight/beta-03/collection-top.webp",
-      "bytes": 62454,
-      "sha256": "fefc607f26e1696a334846105584c311f7ddae622b4acbce23e8231a3ef7c66a",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.18.file",
-          "details": {
-            "file": "beta-03/collection-top.webp",
-            "title": "Dusklight Public Beta 03 — Death Mountain (F_SP110) with the lower-screen Collection tab; top screen, 400 × 240",
-            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
-      "path": "public/assets/dusklight/beta-03/death-mountain-bottom.webp",
-      "bytes": 51488,
-      "sha256": "74f55b75fbb328c01669f82f2f8a74cbd2c47b6a0b3d04911696ff94513d42cc",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.17.file",
-          "details": {
-            "file": "beta-03/death-mountain-bottom.webp",
-            "title": "Dusklight Public Beta 03 — Death Mountain (F_SP110) with the lower-screen Map tab; lower screen, 320 × 240",
-            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
-      "path": "public/assets/dusklight/beta-03/death-mountain-top.webp",
-      "bytes": 54668,
-      "sha256": "b3c7eff6527ad80bfd281c5226c85739fa00312f18a1d925a0273e0727c828e7",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.16.file",
-          "details": {
-            "file": "beta-03/death-mountain-top.webp",
-            "title": "Dusklight Public Beta 03 — Death Mountain (F_SP110) with the lower-screen Map tab; top screen, 400 × 240",
-            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
-      "path": "public/assets/dusklight/beta-03/hyrule-field-twilight-bottom.webp",
-      "bytes": 42938,
-      "sha256": "5b73aa84443bdbe2b37619991c961d80785ab0bd8c48482478fcfc44590171da",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.21.file",
-          "details": {
-            "file": "beta-03/hyrule-field-twilight-bottom.webp",
-            "title": "Dusklight Public Beta 03 — Twilit Hyrule Field (F_SP121) battle with the lower-screen Items tab; lower screen, 320 × 240",
-            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
-      "path": "public/assets/dusklight/beta-03/hyrule-field-twilight-top.webp",
-      "bytes": 96052,
-      "sha256": "29ef7d9945ef3d84ac9696c1ef65e88cdc30c3f2e45e53c78cd1cff20ab8c5bf",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.20.file",
-          "details": {
-            "file": "beta-03/hyrule-field-twilight-top.webp",
-            "title": "Dusklight Public Beta 03 — Twilit Hyrule Field (F_SP121) battle with the lower-screen Items tab; top screen, 400 × 240",
-            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
-      "path": "public/assets/dusklight/beta-03/snowpeak-bottom.webp",
-      "bytes": 56588,
-      "sha256": "0476aa781c87b88982becb9b847f6f48b6abebecb090aea98c33f05f155c1665",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.23.file",
-          "details": {
-            "file": "beta-03/snowpeak-bottom.webp",
-            "title": "Dusklight Public Beta 03 — Wolf Link on Snowpeak (F_SP114) with the lower-screen Map tab; lower screen, 320 × 240",
-            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
-      "path": "public/assets/dusklight/beta-03/snowpeak-ruins-bottom.webp",
-      "bytes": 51576,
-      "sha256": "a27693531637b79eff812c837aae4c6894a41b04f5b98407874a0e7145609b25",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.15.file",
-          "details": {
-            "file": "beta-03/snowpeak-ruins-bottom.webp",
-            "title": "Dusklight Public Beta 03 — Snowpeak Ruins (D_MN11) with the lower-screen Map tab; lower screen, 320 × 240",
-            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
-      "path": "public/assets/dusklight/beta-03/snowpeak-ruins-top.webp",
-      "bytes": 88662,
-      "sha256": "5c79187a00d355c76997f1278e6c422d3d44935d622b332e96b7f9228c8bae70",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.14.file",
-          "details": {
-            "file": "beta-03/snowpeak-ruins-top.webp",
-            "title": "Dusklight Public Beta 03 — Snowpeak Ruins (D_MN11) with the lower-screen Map tab; top screen, 400 × 240",
-            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
-      "path": "public/assets/dusklight/beta-03/snowpeak-top.webp",
-      "bytes": 58840,
-      "sha256": "fdcfc7e76f8ad7d5dc25fbd99e2747678e8250c83100240e67d8b135afd114e0",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.22.file",
-          "details": {
-            "file": "beta-03/snowpeak-top.webp",
-            "title": "Dusklight Public Beta 03 — Wolf Link on Snowpeak (F_SP114) with the lower-screen Map tab; top screen, 400 × 240",
-            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
-      "path": "public/assets/dusklight/beta-03/title-bottom.webp",
-      "bytes": 75996,
-      "sha256": "24d07a7df9917c04062c937620f2a50c9bbd85a7c71677d6ed76b27c6f950fc5",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.13.file",
-          "details": {
-            "file": "beta-03/title-bottom.webp",
-            "title": "Dusklight Public Beta 03 — Title screen (top) and Press any button screen (bottom); lower screen, 320 × 240",
-            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
-      "path": "public/assets/dusklight/beta-03/title-top.webp",
-      "bytes": 80608,
-      "sha256": "0af9a721d20bd494a8f329dcbb76122f50b73698c8eacaae08f7f57fa1d0afdc",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.12.file",
-          "details": {
-            "file": "beta-03/title-top.webp",
-            "title": "Dusklight Public Beta 03 — Title screen (top) and Press any button screen (bottom); top screen, 400 × 240",
-            "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
       "path": "public/assets/dusklight/collection-amber-twilight.webp",
       "bytes": 473880,
       "sha256": "7a8bb0e70e4784d51a0cac2a40536c1c6edc78866e24740171ec607f974b42f7",
@@ -2070,91 +1751,13 @@
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.8.file",
+          "field": "assets.4.file",
           "details": {
             "file": "collection-amber-twilight.webp",
             "source_page": "https://www.nintendo.co.jp/wiiu/azaj/index.html",
             "provenance": "Official Nintendo Japanese Twilight Princess HD promotional website, published2016. Two transparent artwork layers reassembled exactly as official page at same position0,0; the sites logo is separate and was never included.",
             "processing": "Alpha composite mv2 over mv1 at0,0; convertRGB; WebPquality94; no generative edits",
             "purpose": "Collection card backdrop only; original-game promotional art, not a Dusklight port capture"
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
-      "path": "public/assets/dusklight/converter-choose-iso.webp",
-      "bytes": 90084,
-      "sha256": "67871f1e9db3e93bcafe539d0ba1ecd12f7d686fa152d625120bd95865c9f346",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.9.file",
-          "details": {
-            "file": "converter-choose-iso.webp",
-            "title": "DuskLight port on the Forge 3DS Converter ISO picker",
-            "processing": "WebP from an existing local screenshot of the desktop app."
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
-      "path": "public/assets/dusklight/converter-ready.webp",
-      "bytes": 89968,
-      "sha256": "073d2fa1c1d28109b69e905f8c068c6f4aa6338ba2919da1a29aea4ad7bd3852",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.10.file",
-          "details": {
-            "file": "converter-ready.webp",
-            "title": "Forge 3DS Converter completion screen",
-            "processing": "WebP from a browser capture of the desktop renderer with a sample completion event."
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
-      "path": "public/assets/dusklight/converter-sd-folder.webp",
-      "bytes": 10812,
-      "sha256": "6822f4c95e717e502206fe47dde38c8aa5446475571c642047e38b788859f88e",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.11.file",
-          "details": {
-            "file": "converter-sd-folder.webp",
-            "title": "Example DuskLight folder on an SD card",
-            "processing": "WebP screenshot of a sample folder view showing the exact installation path."
           }
         }
       ],
@@ -2230,34 +1833,6 @@
       "permissionStatus": "context-only-permission-not-established"
     },
     {
-      "path": "public/assets/dusklight/hyrule.webp",
-      "bytes": 114994,
-      "sha256": "cc4d91b8cadfe75eccd6ed83d06898e658f0fdace3dc5ac81dd5cacc2a94f455",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.4.file",
-          "details": {
-            "file": "hyrule.webp",
-            "title": "Hyrule in peace landscape from public original-game gallery",
-            "source_url": "https://zelda-temple.net/images/igallery/original/1201-1300/HyruleInPeace-1227.jpg",
-            "source_page": "https://zelda-temple.net/media-and-downloads/official-artwork/the-legend-of-zelda-twilight-princess",
-            "processing": "WebP delivery encoding, original dimensions and transparency preserved; no generative alterations"
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
       "path": "public/assets/dusklight/link-epona.webp",
       "bytes": 375156,
       "sha256": "37ab8b5e1a65cac0067c95203f3830a4e2a7e736c59752323c50902a41cb9451",
@@ -2273,7 +1848,7 @@
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.3.file",
+          "field": "assets.1.file",
           "details": {
             "file": "link-epona.webp",
             "title": "Link riding Epona original promotional artwork",
@@ -2301,7 +1876,7 @@
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.6.file",
+          "field": "assets.2.file",
           "details": {
             "file": "manual-cover.webp",
             "title": "Original GameCube Twilight Princess booklet cover",
@@ -2329,7 +1904,7 @@
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.7.file",
+          "field": "assets.3.file",
           "details": {
             "file": "manual-moss-texture.webp",
             "title": "Blank dark moss paper from original GameCube manual controller spread",
@@ -2342,90 +1917,9 @@
       "permissionStatus": "source-recorded-permission-not-established"
     },
     {
-      "path": "public/assets/dusklight/public-beta-01-qr.png",
-      "bytes": 415,
-      "sha256": "71ef5c3c7a511ae5f6b806b7eb6bc2f0f077973fdf4b2d480ed2eb16e05c1c3d",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.0.file",
-          "details": {
-            "file": "public-beta-01-qr.png",
-            "title": "DuskLight Public Beta 01 installer QR",
-            "source_url": "https://files.catbox.moe/q7h4fu.cia",
-            "processing": "Generated locally with qrencode from the direct CIA download URL."
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
-      "path": "public/assets/dusklight/public-beta-02-qr.png",
-      "bytes": 543,
-      "sha256": "3dd678744d30708c418979cae1486537b003df119804b803d2c3ca738d7bf18c",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.1.file",
-          "details": {
-            "file": "public-beta-02-qr.png",
-            "title": "DuskLight Public Beta 02 installer QR",
-            "source_url": "https://github.com/EstebanPdN/dusklight-3ds/releases/download/beta-02/DuskLight-Public-Beta-02.cia",
-            "processing": "Supplied by EstebanPdN with the Public Beta 02 build. Encodes the direct CIA download URL; verified pixel-identical to qrencode output for that URL (level L, 8 px modules, 2-module margin)."
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
-      "path": "public/assets/dusklight/public-beta-03-qr.png",
-      "bytes": 558,
-      "sha256": "23024f6d2185a0571f50c96631dd1b19ff790fb145ae3222596dc3d0274ef7fe",
-      "evidence": [
-        {
-          "record": "public/assets/dusklight/font-sources.json",
-          "match": "directory",
-          "details": {
-            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-            "license": "SIL Open Font License 1.1"
-          }
-        },
-        {
-          "record": "public/assets/dusklight/sources.json",
-          "match": "path",
-          "field": "assets.24.file",
-          "details": {
-            "file": "public-beta-03-qr.png",
-            "title": "FBI installation QR for the Dusklight Public Beta 03 CIA",
-            "source_url": "https://github.com/EstebanPdN/dusklight-3ds/releases/download/beta-03/QR-beta-03-github.png",
-            "processing": "Downloaded unchanged from the beta-03 GitHub release; encodes the release CIA URL."
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
       "path": "public/assets/dusklight/sources.json",
-      "bytes": 15665,
-      "sha256": "f8b4c1cfcb4e6c039ef4935dcae28e2d80c7994cff0c420e01aa4ab70a97cc8f",
+      "bytes": 19901,
+      "sha256": "6c055550bf8b24eff66198e10c124aafa2e81feb4cda439cdee3aca409dc9e66",
       "evidence": [
         {
           "record": "public/assets/dusklight/font-sources.json",
@@ -2446,9 +1940,9 @@
       "permissionStatus": "context-only-permission-not-established"
     },
     {
-      "path": "public/assets/dusklight/twilight-story.webp",
-      "bytes": 221862,
-      "sha256": "82cc4f9214cc7b1dd22a595f053153a5cc060913d79e81d6a0104e991e73727f",
+      "path": "public/assets/dusklight/v1.0/3d-forest-temple-left-eye.webp",
+      "bytes": 93958,
+      "sha256": "3860327882d1335fc28d498bde78b74c5b239be9191fd842e753d50865a89b38",
       "evidence": [
         {
           "record": "public/assets/dusklight/font-sources.json",
@@ -2463,11 +1957,1061 @@
           "match": "path",
           "field": "assets.5.file",
           "details": {
-            "file": "twilight-story.webp",
-            "title": "Link and cloaked Zelda original illustration",
-            "source_url": "https://zelda-temple.net/images/igallery/original/1301-1400/Twilight_Princess_Artwork-1326.jpg",
-            "source_page": "https://zelda-temple.net/media-and-downloads/official-artwork/the-legend-of-zelda-twilight-princess",
-            "processing": "WebP delivery encoding, original dimensions and transparency preserved; no generative alterations"
+            "file": "v1.0/3d-forest-temple-left-eye.webp",
+            "title": "Twilight Princess 3D v1.0: Forest Temple, picture for the left eye",
+            "processing": "One eye of a stereoscopic picture from the tests of the 3D, by EstebanPdN. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/3d-forest-temple-right-eye.webp",
+      "bytes": 94044,
+      "sha256": "2dc5fa59d6e1e2ce85f4a311c900c9e4f0892f4f15cf18178fe312b90073cd4b",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.6.file",
+          "details": {
+            "file": "v1.0/3d-forest-temple-right-eye.webp",
+            "title": "Twilight Princess 3D v1.0: Forest Temple, picture for the right eye",
+            "processing": "One eye of a stereoscopic picture from the tests of the 3D, by EstebanPdN. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/bow-aiming-top.webp",
+      "bytes": 87892,
+      "sha256": "1aa04f688f99dd14c93718c83405de9e87c5563ce66bcf4bba4d50e0f93c1cab",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.7.file",
+          "details": {
+            "file": "v1.0/bow-aiming-top.webp",
+            "title": "Twilight Princess 3D v1.0: Aiming the bow in first person; top screen, 400 × 240",
+            "processing": "Native-resolution capture of v1.0 in the Azahar emulator, by EstebanPdN. Lossless WebP; no scaling or retouching. The FPS counter on the lower screen is the emulator's."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-arbiters-grounds.webp",
+      "bytes": 116218,
+      "sha256": "179a358c4da2148d2d845fa4e13bd9535d15c27f2f3b42fb605bfc2d5e800ba8",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.11.file",
+          "details": {
+            "file": "v1.0/console-arbiters-grounds.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: arbiters grounds",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-bridge-of-hylia.webp",
+      "bytes": 96878,
+      "sha256": "5948e712663233cc12b32c62d2b83021789372d31e9df1da15a8047cda9b68ca",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.12.file",
+          "details": {
+            "file": "v1.0/console-bridge-of-hylia.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: bridge of hylia",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-castle-in-twilight.webp",
+      "bytes": 52714,
+      "sha256": "788d44cbf17256221b0f8b72b748f6fe6be05a958f0fa848c9236d162bbb4e2e",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.13.file",
+          "details": {
+            "file": "v1.0/console-castle-in-twilight.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: castle in twilight",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-castle-town.webp",
+      "bytes": 118308,
+      "sha256": "9e5a644bd35b19a2373db06b06743d908592a834eb1b77054a09ea6f36b8bfa2",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.8.file",
+          "details": {
+            "file": "v1.0/console-castle-town.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: castle town",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-city-in-the-sky.webp",
+      "bytes": 65098,
+      "sha256": "bdce0b8b157a1bad651ba639e934dff433698a0010bdbdb25a59dac6af7be980",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.14.file",
+          "details": {
+            "file": "v1.0/console-city-in-the-sky.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: city in the sky",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-eldin-bridge.webp",
+      "bytes": 67174,
+      "sha256": "eef1b50eb102fa4615bc3a06971f780d7cac05c4bbdc1264f3d185694fbf98a0",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.15.file",
+          "details": {
+            "file": "v1.0/console-eldin-bridge.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: eldin bridge",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-epona.webp",
+      "bytes": 93904,
+      "sha256": "570408dfef6abd27f7bc839a3194d43ea214f7882eae1ace26a0fb8190533ee9",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.16.file",
+          "details": {
+            "file": "v1.0/console-epona.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: epona",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-faron-woods.webp",
+      "bytes": 130536,
+      "sha256": "61925ab5529c18e3feeaad844f3c0aeffced1eb1b87fd6568b662c80110be90d",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.17.file",
+          "details": {
+            "file": "v1.0/console-faron-woods.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: faron woods",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-goron-mines.webp",
+      "bytes": 92966,
+      "sha256": "cdff5139691d6f107c553c2fb23ebd838b1cb915055fed34b3297e0a9a5d2edc",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.18.file",
+          "details": {
+            "file": "v1.0/console-goron-mines.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: goron mines",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-hidden-village.webp",
+      "bytes": 84224,
+      "sha256": "0b38c14ee12ca25b78b2184d172f3df89b3e63d9d85b5d3184a93c7d2ed5dfc6",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.19.file",
+          "details": {
+            "file": "v1.0/console-hidden-village.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: hidden village",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-hyrule-field.webp",
+      "bytes": 100580,
+      "sha256": "0fa6a8686c3da2e6127aef83fdcbde3747e46fc035d693bc4ff6bcfd4089a4ec",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.20.file",
+          "details": {
+            "file": "v1.0/console-hyrule-field.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: hyrule field",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-lake-hylia.webp",
+      "bytes": 118652,
+      "sha256": "ad5521063b11d7fa15ea68c59fa40ff98868e6255acf5ed07f2b20f76a70e0ab",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.9.file",
+          "details": {
+            "file": "v1.0/console-lake-hylia.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: lake hylia",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-link.webp",
+      "bytes": 75296,
+      "sha256": "27731fd9232d0e5986c084c162428a0fc67dd6dc09cdb219dc843358fe1ae3ca",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.21.file",
+          "details": {
+            "file": "v1.0/console-link.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: link",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-midna.webp",
+      "bytes": 83662,
+      "sha256": "d35d1e19d46890ffb46d3270414550b993b18176f35dac4ffbaa3976b8fb1cdd",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.22.file",
+          "details": {
+            "file": "v1.0/console-midna.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: midna",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-mirror-chamber.webp",
+      "bytes": 97778,
+      "sha256": "69cab254e39a6844735fd26f6371b3896ef8458e0daf4705f1edd11ddc7fd261",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.23.file",
+          "details": {
+            "file": "v1.0/console-mirror-chamber.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: mirror chamber",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-moonlight-howl.webp",
+      "bytes": 88922,
+      "sha256": "ca7896c29147c96501d89873eff2c7343462896f1f35134c18ff9aabf2c07ae1",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.24.file",
+          "details": {
+            "file": "v1.0/console-moonlight-howl.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: moonlight howl",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-ordon-ranch.webp",
+      "bytes": 97466,
+      "sha256": "094a1cb0b7c1ef286cbd517af25337ea7b8c8a5158086a400940a739b5099ff2",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.25.file",
+          "details": {
+            "file": "v1.0/console-ordon-ranch.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: ordon ranch",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-ordon-spring.webp",
+      "bytes": 84966,
+      "sha256": "d1b56bd875050ab5f1e72b6177cd9fc293cf9ceade09d5890ba3ebad13728cfd",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.26.file",
+          "details": {
+            "file": "v1.0/console-ordon-spring.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: ordon spring",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-ordon-village.webp",
+      "bytes": 127952,
+      "sha256": "d225c1b1fe6873672b6b29ec19b9f246f796bb044b12e80e3ebc2e00a23e51b2",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.27.file",
+          "details": {
+            "file": "v1.0/console-ordon-village.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: ordon village",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-palace-of-twilight.webp",
+      "bytes": 71616,
+      "sha256": "4a2187bc62f2afb565770dfcd7b89ccb0c4ad89922ef412b789ddfc9d0c3cefe",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.10.file",
+          "details": {
+            "file": "v1.0/console-palace-of-twilight.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: palace of twilight",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-sacred-grove.webp",
+      "bytes": 97784,
+      "sha256": "476283d283b31cab5a6bfb444e22e55f2246b6aec133d370aed3c8da3d54a1c3",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.28.file",
+          "details": {
+            "file": "v1.0/console-sacred-grove.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: sacred grove",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-snowpeak-ruins.webp",
+      "bytes": 67088,
+      "sha256": "6424d2ee66aef4f15d556a14caa6bfe374b215080f39a9b3774b36ca2f6735f2",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.29.file",
+          "details": {
+            "file": "v1.0/console-snowpeak-ruins.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: snowpeak ruins",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-spring-at-night.webp",
+      "bytes": 76870,
+      "sha256": "eaca3ff9a138c5fee32e237a6e11318fc3797370e0505f08a43ac5c608ce01d2",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.30.file",
+          "details": {
+            "file": "v1.0/console-spring-at-night.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: spring at night",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/console-zoras-river.webp",
+      "bytes": 90364,
+      "sha256": "a42c3e06f81995643d55c9a9b4c6b3c8eb02405873e8581c98582da45111d449",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.31.file",
+          "details": {
+            "file": "v1.0/console-zoras-river.webp",
+            "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: zoras river",
+            "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/converter-choose.webp",
+      "bytes": 104464,
+      "sha256": "31e1fc934dbf7442f50cf33304439612797fc9b9efa8b27d0d79949af0c62139",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.32.file",
+          "details": {
+            "file": "v1.0/converter-choose.webp",
+            "title": "Forge 3DS Converter 2.0, ISO picker",
+            "processing": "WebP from a browser capture of the interface of the desktop app."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/converter-ready.webp",
+      "bytes": 91546,
+      "sha256": "18e5f2aab27873e6a9151d3a2f576ff612bc78e02da4c7cb373555d299a94bdd",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.33.file",
+          "details": {
+            "file": "v1.0/converter-ready.webp",
+            "title": "Forge 3DS Converter 2.0, finished conversion",
+            "processing": "WebP from a browser capture of the interface of the desktop app with a sample completion event."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/converter-sd-folder.webp",
+      "bytes": 12416,
+      "sha256": "0ee110f9261d3be8532f4fe13290532e33f08f15cd2cfce0f1416368a26207e2",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.34.file",
+          "details": {
+            "file": "v1.0/converter-sd-folder.webp",
+            "title": "Example zeldatp folder on an SD card",
+            "processing": "Drawn for the guide in a browser; shows the exact installation path."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/hyrule-field-collection-bottom.webp",
+      "bytes": 32822,
+      "sha256": "7dfd1be6d4431658ae4954b6e94141deff8d97af0bf801577c7a67fd06530e01",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.35.file",
+          "details": {
+            "file": "v1.0/hyrule-field-collection-bottom.webp",
+            "title": "Twilight Princess 3D v1.0: Hyrule Field on Epona, Collection page; lower screen, 320 × 240",
+            "processing": "Native-resolution capture of v1.0 in the Azahar emulator, by EstebanPdN. Lossless WebP; no scaling or retouching. The FPS counter on the lower screen is the emulator's."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/hyrule-field-collection-top.webp",
+      "bytes": 111754,
+      "sha256": "fc014b13701b434122ca2947ca5547ff54977cb4385ef7578a0932feb3dae97a",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.36.file",
+          "details": {
+            "file": "v1.0/hyrule-field-collection-top.webp",
+            "title": "Twilight Princess 3D v1.0: Hyrule Field on Epona, Collection page; top screen, 400 × 240",
+            "processing": "Native-resolution capture of v1.0 in the Azahar emulator, by EstebanPdN. Lossless WebP; no scaling or retouching. The FPS counter on the lower screen is the emulator's."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/hyrule-field-items-bottom.webp",
+      "bytes": 33134,
+      "sha256": "7921dbc537cd54fcc5f7cb0a24bbf6259d3599f86a324fbb55828d1259681531",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.37.file",
+          "details": {
+            "file": "v1.0/hyrule-field-items-bottom.webp",
+            "title": "Twilight Princess 3D v1.0: Hyrule Field on Epona, Items page; lower screen, 320 × 240",
+            "processing": "Native-resolution capture of v1.0 in the Azahar emulator, by EstebanPdN. Lossless WebP; no scaling or retouching. The FPS counter on the lower screen is the emulator's."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/hyrule-field-items-top.webp",
+      "bytes": 127516,
+      "sha256": "d82eecde7c8e14a401d313ed5681e3ecf685bc5dead503c20cf1f1f462d93c9e",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.38.file",
+          "details": {
+            "file": "v1.0/hyrule-field-items-top.webp",
+            "title": "Twilight Princess 3D v1.0: Hyrule Field on Epona, Items page; top screen, 400 × 240",
+            "processing": "Native-resolution capture of v1.0 in the Azahar emulator, by EstebanPdN. Lossless WebP; no scaling or retouching. The FPS counter on the lower screen is the emulator's."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/hyrule-field-map-bottom.webp",
+      "bytes": 38948,
+      "sha256": "79fb342a177aaf9695f13863f2025a8d35f750db9516923bf2d677c5b5a7f9ee",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.39.file",
+          "details": {
+            "file": "v1.0/hyrule-field-map-bottom.webp",
+            "title": "Twilight Princess 3D v1.0: Hyrule Field on Epona, Map page; lower screen, 320 × 240",
+            "processing": "Native-resolution capture of v1.0 in the Azahar emulator, by EstebanPdN. Lossless WebP; no scaling or retouching. The FPS counter on the lower screen is the emulator's."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/hyrule-field-map-top.webp",
+      "bytes": 107222,
+      "sha256": "0402cd983fa45e5d7d7f2587ca3663412db0372c8fe41d09db5f7d57ffe8b851",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.40.file",
+          "details": {
+            "file": "v1.0/hyrule-field-map-top.webp",
+            "title": "Twilight Princess 3D v1.0: Hyrule Field on Epona, Map page; top screen, 400 × 240",
+            "processing": "Native-resolution capture of v1.0 in the Azahar emulator, by EstebanPdN. Lossless WebP; no scaling or retouching. The FPS counter on the lower screen is the emulator's."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/language-de.webp",
+      "bytes": 87874,
+      "sha256": "9143c30d0a2710a5efab0ce7969631526312b8351b7226d6ad6a1e28d14cce03",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "directory",
+          "details": {
+            "license": "Original Nintendo copyrighted promotional artwork and booklet scans. Not public domain and no open redistribution license asserted. Use as attributed editorial game/project reference. Source-gallery availability does not imply an open license."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/language-en.webp",
+      "bytes": 86702,
+      "sha256": "8885ce374ada730c82ba2582ddc9c48252208b77a2eb2cc273d1d5cf7715d8ac",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "directory",
+          "details": {
+            "license": "Original Nintendo copyrighted promotional artwork and booklet scans. Not public domain and no open redistribution license asserted. Use as attributed editorial game/project reference. Source-gallery availability does not imply an open license."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/language-es.webp",
+      "bytes": 88368,
+      "sha256": "aa30a699d09f905b7e163f664f9ec2f3332e3886391fe816be1bb9ab62feaef0",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "directory",
+          "details": {
+            "license": "Original Nintendo copyrighted promotional artwork and booklet scans. Not public domain and no open redistribution license asserted. Use as attributed editorial game/project reference. Source-gallery availability does not imply an open license."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/language-fr.webp",
+      "bytes": 87854,
+      "sha256": "fc2cd473ce197edf9b528de02c392e9832d1a7d913f1c9aee4b8d7234ef751ea",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "directory",
+          "details": {
+            "license": "Original Nintendo copyrighted promotional artwork and booklet scans. Not public domain and no open redistribution license asserted. Use as attributed editorial game/project reference. Source-gallery availability does not imply an open license."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/language-it.webp",
+      "bytes": 87098,
+      "sha256": "e704a9bb04ad73159dea551acbb60e65d032ac42770bff62ff1a2c032b0241ec",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "directory",
+          "details": {
+            "license": "Original Nintendo copyrighted promotional artwork and booklet scans. Not public domain and no open redistribution license asserted. Use as attributed editorial game/project reference. Source-gallery availability does not imply an open license."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
+    },
+    {
+      "path": "public/assets/dusklight/v1.0/qr.png",
+      "bytes": 4170,
+      "sha256": "562d5e3395f68ae3cce780d47e9d57c7659fc76c42b5b1e84762c0b8209fce27",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.41.file",
+          "details": {
+            "file": "v1.0/qr.png",
+            "title": "FBI installation QR for the Twilight Princess 3D v1.0 CIA",
+            "source_url": "https://github.com/EstebanPdN/twilight-princess-3d/releases/download/v1.0/Twilight-Princess-3D-v1.0.cia",
+            "processing": "Generated locally; the same picture as QR-v1.0-github.png of the v1.0 GitHub release. Encodes the direct CIA download URL."
           }
         }
       ],
@@ -2489,7 +3033,7 @@
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
-          "field": "assets.2.file",
+          "field": "assets.0.file",
           "details": {
             "file": "wolf-midna.webp",
             "title": "Wolf Link and Midna original promotional artwork",
@@ -3368,10 +3912,10 @@
           "field": "files.34.file",
           "details": {
             "file": "banners/dusklight-art.webp",
-            "title": "DuskLight banner art as shown in forge.store",
+            "title": "Twilight Princess 3D banner art as shown in forge.store",
             "author": "EstebanPdN",
             "source": "forge.store catalog, assets/ports/dusklight/art.webp",
-            "source_url": "https://github.com/EstebanPdN/dusklight-3ds",
+            "source_url": "https://github.com/EstebanPdN/twilight-princess-3d",
             "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md."
           }
         }
@@ -3380,8 +3924,8 @@
     },
     {
       "path": "public/assets/forge-store/banners/dusklight-logo.webp",
-      "bytes": 36244,
-      "sha256": "a3f2cc2ce9cfcc3515b157459f6fb6e0161621314c0fd6d2ae2102821dfa1bee",
+      "bytes": 136866,
+      "sha256": "dda7c09c4d2d0cb66e33bb10c52a08e230cc203d259d2081d89a0cfb504d85f7",
       "evidence": [
         {
           "record": "public/assets/forge-store/sources.json",
@@ -3389,10 +3933,10 @@
           "field": "files.35.file",
           "details": {
             "file": "banners/dusklight-logo.webp",
-            "title": "DuskLight banner logo as shown in forge.store",
+            "title": "Twilight Princess 3D banner logo as shown in forge.store",
             "author": "EstebanPdN",
             "source": "forge.store catalog, assets/ports/dusklight/logo.webp",
-            "source_url": "https://github.com/EstebanPdN/dusklight-3ds",
+            "source_url": "https://github.com/EstebanPdN/twilight-princess-3d",
             "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md."
           }
         }
@@ -4409,8 +4953,8 @@
     },
     {
       "path": "public/assets/forge-store/icons/dusklight.webp",
-      "bytes": 8442,
-      "sha256": "5df634f8ab03146dae30803c99ca11c31d33c123bfdf91221a7751aab7bfa72f",
+      "bytes": 21944,
+      "sha256": "8cfc21ad4e9a64d0f89dfe8319d8bff175e238bddff6f13a2a651dbab62d59c9",
       "evidence": [
         {
           "record": "public/assets/forge-store/sources.json",
@@ -4418,10 +4962,10 @@
           "field": "files.33.file",
           "details": {
             "file": "icons/dusklight.webp",
-            "title": "DuskLight icon as shown in forge.store",
+            "title": "Twilight Princess 3D icon as shown in forge.store",
             "author": "EstebanPdN",
             "source": "forge.store catalog, assets/ports/dusklight/icon.webp",
-            "source_url": "https://github.com/EstebanPdN/dusklight-3ds",
+            "source_url": "https://github.com/EstebanPdN/twilight-princess-3d",
             "notes": "Copied unchanged from the forge.store repository. Rights remain with the original project and game owners; see forge.store docs/ASSET-CREDITS.md and docs/ART-DIRECTION.md."
           }
         }
@@ -4934,8 +5478,8 @@
     },
     {
       "path": "public/assets/forge-store/sources.json",
-      "bytes": 53519,
-      "sha256": "dda85da4b19a463be831c517f0f3d883c7d47782b64a55e522754004d86345d1",
+      "bytes": 53573,
+      "sha256": "348cb1751d1df0b678f978b020e2a4062e573b79189830a0a358cd87d275b713",
       "evidence": [
         {
           "record": "public/assets/forge-store/sources.json",
@@ -4991,8 +5535,8 @@
     },
     {
       "path": "public/assets/forge-store/store-qr.png",
-      "bytes": 911,
-      "sha256": "c98ff9f54f6d52d6adb449c751d21f8bbeaf3f7abeafeb288a1fe1b6e25519ba",
+      "bytes": 1048,
+      "sha256": "4dd3d5cbce8b3350e450d3190c7204d3abd6ccb034696ceb737726a8c5adda9c",
       "evidence": [
         {
           "record": "public/assets/forge-store/sources.json",
@@ -5931,13 +6475,6 @@
       "permissionStatus": "source-and-permission-not-documented"
     },
     {
-      "path": "public/assets/logos/dusklight.png",
-      "bytes": 657652,
-      "sha256": "4f68a903ec8bd88c5582a42d099a68150c4d3ee31a7a1b7a339311bda5ab4b5f",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
-    },
-    {
       "path": "public/assets/logos/legend-of-doom.png",
       "bytes": 1032510,
       "sha256": "e46dbd20c0e075748eec91e23adda57c2dcca425678022f14108fcc85f78b032",
@@ -5978,6 +6515,60 @@
       "sha256": "8b33dd495884ffd5eb437f2c1c871de87dfb06ccf9dc56881ef0719fc1659995",
       "evidence": [],
       "permissionStatus": "source-and-permission-not-documented"
+    },
+    {
+      "path": "public/assets/logos/twilight-princess-3d-icon.png",
+      "bytes": 5608,
+      "sha256": "7a8e7782a15a9b3634690f41ca7538725b22fa10778401b67e1dd81c82773a4b",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.48.file",
+          "details": {
+            "file": "../logos/twilight-princess-3d-icon.png",
+            "title": "Twilight Princess 3D HOME Menu icon, 48 × 48",
+            "processing": "Supplied by EstebanPdN with the v1.0 build. Unchanged."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/logos/twilight-princess-3d-outline.webp",
+      "bytes": 326950,
+      "sha256": "b044e52f0ed7d9e6f59e9b55f1a55810fe2b494b315d52b49856393f18d237ad",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.47.file",
+          "details": {
+            "file": "../logos/twilight-princess-3d-outline.webp",
+            "title": "Twilight Princess 3D logo for light backgrounds",
+            "processing": "The same logo with a thin dark outline behind the white lettering, so that it reads on the light theme of the homepage."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/logos/twilight-princess-3d.webp",
+      "bytes": 323838,
+      "sha256": "03aff5c8bdbf977ba2f4e409ff40a4acd5d6dab1b0722febc2a055777f28fa5f",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.46.file",
+          "details": {
+            "file": "../logos/twilight-princess-3d.webp",
+            "title": "Twilight Princess 3D logo",
+            "processing": "Supplied by EstebanPdN; the official logo of this port, laid out like the Twilight Princess HD logo with \"3D\" in its place. 1200 px wide, WebP quality 92, transparency kept."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
     },
     {
       "path": "public/assets/mario-ds/OFL.txt",

@@ -81,24 +81,24 @@ const consoleMedia = {
     ],
   },
   dusklight: {
-    name: 'Dusklight',
+    name: 'Twilight Princess 3D',
     platform: 'GAMECUBE → NEW NINTENDO 3DS',
-    description: 'Between light and shadow.\nPublic Beta 03 is out now.',
-    logo: ['logos/dusklight.png', 2310, 495, '0 0 2310 495'],
-    // Azahar recording of Public Beta 03: Death Mountain on top, the new lower-screen map below.
+    description: 'Hyrule in 3D,\nin your hands.',
+    logo: ['logos/twilight-princess-3d-outline.webp', 1200, 828, '0 0 1200 828'],
+    // Azahar recording of v1.0: Hyrule Field on top, the lower-screen map below.
     top: [
-      'captures/dusklight/public-beta-03-death-mountain.mp4',
+      'captures/dusklight/v1-hyrule-field.mp4',
       720,
       240,
       '0 0 400 240',
-      'captures/dusklight/public-beta-03-death-mountain.webp',
+      'captures/dusklight/v1-hyrule-field.webp',
     ],
     bottom: [
-      'captures/dusklight/public-beta-03-death-mountain.mp4',
+      'captures/dusklight/v1-hyrule-field.mp4',
       720,
       240,
       '400 0 320 240',
-      'captures/dusklight/public-beta-03-death-mountain.webp',
+      'captures/dusklight/v1-hyrule-field.webp',
     ],
   },
   doom: {
@@ -142,7 +142,7 @@ const mobileLogoBounds = {
   alttp: '0 0 1200 1066',
   starwing: '0 22 254 82',
   doom: '518 125 1310 1005',
-  dusklight: '0 0 2310 495',
+  dusklight: '0 0 1200 828',
 };
 let currentGame = 'kart';
 let requestedGame = currentGame,

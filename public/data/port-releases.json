@@ -1,5 +1,5 @@
 {
-  "verified_at": "2026-12-17",
+  "verified_at": "2026-12-24",
   "scope": "Public releases of EstebanPdN ports; local candidates and upstream versions are excluded.",
   "ports": {
     "minish": {
@@ -57,11 +57,10 @@
       }
     },
     "dusklight": {
-      "page": "dusklight.html",
-      "stable": null,
-      "beta": {
-        "version": "Public Beta 03",
-        "url": "dusklight-beta-03.html"
+      "page": "twilight-princess-3d.html",
+      "stable": {
+        "version": "v1.0",
+        "url": "https://github.com/EstebanPdN/twilight-princess-3d/releases/tag/v1.0"
       }
     },
     "viper": {

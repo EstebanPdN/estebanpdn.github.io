@@ -10,8 +10,8 @@ const server = await serve(dist);
 const routes = (await readdir(dist)).filter((file) => file.endsWith('.html')).sort();
 assert.equal(
   routes.length,
-  18,
-  'The published route set includes the Dusklight beta page and its Public Beta 01 and 02 addresses',
+  19,
+  'The published route set includes Twilight Princess 3D and the four DuskLight addresses that open it',
 );
 
 for (const [engineName, browserType] of [

@@ -23,13 +23,9 @@
           document.getElementById(t.getAttribute('aria-controls')).hidden = !active;
         });
       };
-      if (group.classList.contains('cube-layout'))
-        window.ForgeMotion.crossfadePanels(
-          group.querySelector('.cube-pages'),
-          previous,
-          commit,
-          next,
-        );
+      // Tabs with their own page area keep it still while the pages dissolve.
+      const pages = group.querySelector('[data-tab-pages]');
+      if (pages) window.ForgeMotion.crossfadePanels(pages, previous, commit, next);
       else window.ForgeMotion.change(group, [group], commit, () => [group]);
     };
     tabs.forEach((tab, i) => {
