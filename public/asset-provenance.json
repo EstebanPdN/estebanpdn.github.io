@@ -2643,8 +2643,8 @@
     },
     {
       "path": "public/assets/dusklight/v1.0/converter-choose.webp",
-      "bytes": 104464,
-      "sha256": "31e1fc934dbf7442f50cf33304439612797fc9b9efa8b27d0d79949af0c62139",
+      "bytes": 116386,
+      "sha256": "906792cad461f55c0b7e768b4188161c309a1b9954e122ec82fdd875b585f66d",
       "evidence": [
         {
           "record": "public/assets/dusklight/font-sources.json",
@@ -2669,8 +2669,8 @@
     },
     {
       "path": "public/assets/dusklight/v1.0/converter-ready.webp",
-      "bytes": 91546,
-      "sha256": "18e5f2aab27873e6a9151d3a2f576ff612bc78e02da4c7cb373555d299a94bdd",
+      "bytes": 102968,
+      "sha256": "530c335aa1164a2b8c09781febe587dad9a5f9ba2ec209cc5a51081dfe018b48",
       "evidence": [
         {
           "record": "public/assets/dusklight/font-sources.json",
