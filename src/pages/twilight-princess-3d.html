@@ -11,7 +11,7 @@
       name="theme-color"
       content="#1c211c" /><meta
       name="description"
-      content="Twilight Princess 3D, a native port for New Nintendo 3DS: 30 FPS in every room, stereoscopic 3D, gyroscope aiming and a touch interface on the lower screen. Download v1.0, installation guide and performance by version." /><title
+      content="Twilight Princess 3D, a native port for New Nintendo 3DS: 30 FPS, stereoscopic 3D, gyroscope aiming and a touch interface on the lower screen. Download, installation guide and gallery." /><title
       >Twilight Princess 3D · Esteban’s Forge</title
     ><link rel="stylesheet" href="forge-header.css" /><link
       rel="stylesheet"
@@ -23,6 +23,8 @@
     ><script src="page-transitions.js"></script
     ><script src="workshop-pages.js" defer></script
     ><script src="twilight-guide.js" defer></script
+    ><script src="twilight-speed.js" defer></script
+    ><script src="twilight-gallery.js" defer></script
     ><script src="twilight-anchor-scroll.js" defer></script
     ><link
       rel="stylesheet"
@@ -52,8 +54,12 @@
     ><!-- forge-header --><a class="skip-link" href="#project-main">Skip to project</a>
     <main class="twilight-page" id="project-main">
       <nav class="twilight-nav" aria-label="Page sections"
-        ><a href="index.html#collection">← The collection</a
-        ><span>THE WORKSHOP JOURNAL / No. 006</span><a href="#install">Install v1.0 ↓</a></nav
+        ><a href="index.html#collection">← The collection</a>
+        <div class="twilight-nav-sections"
+          ><a href="#install">Install</a><a href="#performance">Performance</a
+          ><a href="#whats-new">Features</a><a href="#project-captures">Gallery</a
+          ><a href="#original-hardware">Origins</a><a href="#questions">Questions</a></div
+        ></nav
       >
       <section class="twilight-cover" aria-labelledby="project-title"
         ><span class="twilight-embers" aria-hidden="true"
@@ -188,13 +194,13 @@
           /></h1>
           <!-- port-release: dusklight -->
           <p class="twilight-intro"
-            >Twilight Princess on New Nintendo 3DS: 30 FPS in every room, stereoscopic 3D, gyroscope
-            aiming and Hyrule on the lower screen.</p
+            >The GameCube adventure, native on New Nintendo 3DS. 30 FPS, stereoscopic 3D and
+            gyroscope aiming.</p
           ><div class="twilight-actions"
             ><a class="twilight-button is-primary is-down" href="#install"
               >Download v1.0 <span aria-hidden="true">↓</span></a
-            ><a class="twilight-button is-down" href="#performance"
-              >See the performance <span aria-hidden="true">↓</span></a
+            ><a class="twilight-button is-down" href="#whats-new"
+              >See what’s new <span aria-hidden="true">↓</span></a
             ></div
           ><p class="twilight-small-status"
             ><i aria-hidden="true"></i> For New 3DS, New 3DS XL and New 2DS XL</p
@@ -216,106 +222,303 @@
         ></section
       >
 
-      <section
-        class="gamecube-interface"
-        id="gamecube-menu"
-        aria-labelledby="cube-title"
-        data-reveal
-        ><header class="cube-heading"
-          ><p class="twilight-eyebrow">ANOTHER FAMILIAR BEGINNING</p
-          ><h2 id="cube-title">Choose a path.</h2><span>THE GAMECUBE MENU, REVISITED</span></header
-        >
-        <div class="cube-layout" data-tabs data-selection="project"
-          ><div class="cube-stage"
-            ><nav class="cube-menu" role="tablist" aria-label="Twilight Princess 3D menu"
-              ><span class="cube-glass" aria-hidden="true"></span
-              ><span class="cube-reflection" aria-hidden="true"></span>
-              <button
-                class="cube-top"
-                type="button"
-                role="tab"
-                id="cube-tab-project"
-                aria-controls="cube-project"
-                aria-selected="true"
-                data-selection="project"
-                >What’s new</button
-              ><button
-                class="cube-right"
-                type="button"
-                role="tab"
-                id="cube-tab-progress"
-                aria-controls="cube-progress"
-                aria-selected="false"
-                tabindex="-1"
-                data-selection="progress"
-                >Performance</button
-              ><button
-                class="cube-bottom"
-                type="button"
-                role="tab"
-                id="cube-tab-install"
-                aria-controls="cube-install"
-                aria-selected="false"
-                tabindex="-1"
-                data-selection="install"
-                >Install</button
-              ><button
-                class="cube-left"
-                type="button"
-                role="tab"
-                id="cube-tab-origins"
-                aria-controls="cube-origins"
-                aria-selected="false"
-                tabindex="-1"
-                data-selection="origins"
-                >Origins</button
-              >
-              <div class="cube-center" aria-hidden="true"
-                ><svg viewBox="0 0 120 100">
-                  <path d="m60 5 26 45H34Z M34 50l26 45H8Z M86 50l26 45H60Z" /></svg
-                ><span>v1.0</span></div
-              ></nav
-            ><p class="cube-selector-hint"
-              ><kbd>A</kbd> SELECT A PATH <span>↔ CHANGE SELECTION</span></p
+      <div class="beta-page tp-guide">
+        <section class="beta-card beta-install" id="install" aria-labelledby="install-title"
+          ><div class="beta-install-copy"
+            ><p class="beta-section-mark"><span>1</span>Installation</p
+            ><h2 id="install-title">Install the game</h2
+            ><p
+              >In FBI on your New Nintendo 3DS, choose <strong>Remote Install</strong>, then
+              <strong>Scan QR Code</strong>. You can also download the CIA and install it from your
+              SD card.</p
+            ><div class="beta-install-actions"
+              ><a
+                class="twilight-button is-primary beta-download"
+                href="https://github.com/EstebanPdN/twilight-princess-3d/releases/download/v1.0/Twilight-Princess-3D-v1.0.cia"
+                >Download CIA <span aria-hidden="true">↓</span></a
+              ><a
+                class="twilight-button"
+                href="https://github.com/EstebanPdN/twilight-princess-3d/releases/tag/v1.0"
+                target="_blank"
+                rel="noreferrer"
+                >Release notes on GitHub <span aria-hidden="true">↗</span></a
+              ></div
             ></div
           >
-          <div class="cube-pages" data-tab-pages>
-            <div id="cube-project" role="tabpanel" aria-labelledby="cube-tab-project"
-              ><p class="cube-file-label">JOURNAL / 01</p
-              ><h3>Two screens,<br />one of them in 3D.</h3
-              ><p
-                >Stereoscopic 3D, aiming with the gyroscope, and a lower screen with the map, the
-                items and the collection.</p
-              ><a href="#whats-new" class="cube-link">See what’s new <span></span></a
-            ></div>
-            <div id="cube-progress" role="tabpanel" aria-labelledby="cube-tab-progress" hidden
-              ><p class="cube-file-label">JOURNAL / 02</p><h3>From 23<br />to 30 FPS.</h3
-              ><p
-                >How each version ran on a real New Nintendo 3DS, room by room, from the first beta
-                to the full release.</p
-              ><a href="#performance" class="cube-link">Compare the versions <span></span></a
-            ></div>
-            <div id="cube-install" role="tabpanel" aria-labelledby="cube-tab-install" hidden
-              ><p class="cube-file-label">JOURNAL / 03</p><h3>One game file,<br />one data file.</h3
-              ><p
-                >Install the CIA, prepare <code>data.twilight</code> from your own disc and copy it
-                to the SD card.</p
-              ><a href="#install" class="cube-link">Open the guide <span></span></a
-            ></div>
-            <div id="cube-origins" role="tabpanel" aria-labelledby="cube-tab-origins" hidden
-              ><p class="cube-file-label">JOURNAL / 04</p
-              ><h3>Return to<br />the original chapter.</h3
-              ><p
-                >The indigo of GameCube, its glass menu, and a booklet written on dark, weathered
-                pages.</p
-              ><a href="#original-hardware" class="cube-link"
-                >Visit the origin archive <span></span></a
-            ></div> </div></div
-        ><footer class="cube-menu-foot"
-          ><span>ESTEBAN’S FORGE</span><span>SELECT A CHAPTER TO CONTINUE</span
-          ><span>FILE / 006</span></footer
-        ></section
+          <figure class="beta-qr-frame"
+            ><img
+              class="beta-qr"
+              src="assets/dusklight/v1.0/qr.png"
+              width="490"
+              height="490"
+              alt="FBI installation QR for the Twilight Princess 3D v1.0 CIA"
+            /><figcaption>Scan with FBI</figcaption></figure
+          ></section
+        >
+        <section class="beta-card beta-extractor" id="extractor" aria-labelledby="extractor-title"
+          ><p class="beta-section-mark"><span>2</span>Game data</p
+          ><h2 id="extractor-title">Prepare the game data</h2
+          ><p
+            >Forge 3DS Converter 2.0 turns your own GameCube disc image, ISO or RVZ, into one file,
+            <code>data.twilight</code> (1.28 GB). For now this version of the converter needs a Mac
+            with Apple silicon.</p
+          >
+          <dl class="tp-discs"
+            ><div
+              ><dt>European disc <code>GZ2P01</code></dt
+              ><dd>English, German, French, Spanish and Italian</dd></div
+            ><div
+              ><dt>USA disc <code>GZ2E01</code></dt
+              ><dd>English</dd></div
+            ></dl
+          >
+          <p class="tp-small">Both need to be revision 0.</p>
+          <section class="beta-guide" aria-label="Forge 3DS Converter guide"
+            ><div class="guide-top"
+              ><h3 class="guide-heading">Forge 3DS Converter</h3
+              ><a
+                class="twilight-button is-primary"
+                href="https://github.com/EstebanPdN/forge-3ds-converter/releases/latest"
+                >Download Forge 3DS Converter <span aria-hidden="true">↓</span></a
+              ></div
+            >
+            <ol class="guide-steps" id="extractor-steps">
+              <li class="guide-step"
+                ><div
+                  ><p class="guide-step-number" aria-hidden="true">Step 1</p
+                  ><h4>Choose your disc image</h4
+                  ><p
+                    >Open Forge 3DS Converter and select <strong>Twilight Princess 3D</strong>. Drop
+                    your ISO or RVZ on the window or click <strong>Choose ISO or RVZ</strong>.</p
+                  ></div
+                ><img
+                  src="assets/dusklight/v1.0/converter-choose.webp"
+                  width="1060"
+                  height="960"
+                  alt="Forge 3DS Converter on Twilight Princess 3D, with the area to drop the disc image and the Choose ISO or RVZ button"
+              /></li>
+              <li class="guide-step"
+                ><div
+                  ><p class="guide-step-number" aria-hidden="true">Step 2</p><h4>Let it work</h4
+                  ><p
+                    >It takes 10 to 40 minutes. When it says <strong>Game data verified</strong>,
+                    click <strong>Show in folder</strong> to find <code>data.twilight</code> beside
+                    your disc image.</p
+                  ></div
+                ><img
+                  src="assets/dusklight/v1.0/converter-ready.webp"
+                  width="1060"
+                  height="960"
+                  alt="Finished conversion at 100% with Game data verified and the Show in folder button"
+              /></li>
+              <li class="guide-step"
+                ><div
+                  ><p class="guide-step-number" aria-hidden="true">Step 3</p
+                  ><h4>Copy it to your SD card</h4
+                  ><div id="sd-files"
+                    ><p
+                      >On your 3DS SD card, open <code>3ds</code> and create a
+                      <code>zeldatp</code> folder. Copy the file to
+                      <code>/3ds/zeldatp/data.twilight</code>, put the card back and start the
+                      game.</p
+                    ></div
+                  ></div
+                ><img
+                  src="assets/dusklight/v1.0/converter-sd-folder.webp"
+                  width="1110"
+                  height="594"
+                  alt="SD card folder open at 3ds/zeldatp with data.twilight inside" /></li
+            ></ol>
+            <nav class="guide-controls" aria-label="Extractor steps" hidden>
+              <button
+                type="button"
+                class="guide-previous"
+                aria-label="Previous step"
+                aria-controls="extractor-steps"
+                >←</button
+              >
+              <span class="guide-dots"
+                ><button
+                  type="button"
+                  data-guide-step="0"
+                  aria-label="Step 1: Choose your disc image"
+                  aria-controls="extractor-steps"
+                  >1</button
+                ><button
+                  type="button"
+                  data-guide-step="1"
+                  aria-label="Step 2: Let it work"
+                  aria-controls="extractor-steps"
+                  >2</button
+                ><button
+                  type="button"
+                  data-guide-step="2"
+                  aria-label="Step 3: Copy it to your SD card"
+                  aria-controls="extractor-steps"
+                  >3</button
+                ><span class="guide-rail" aria-hidden="true"><span></span></span
+              ></span>
+              <button
+                type="button"
+                class="guide-next"
+                aria-label="Next step"
+                aria-controls="extractor-steps"
+                >→</button
+              >
+              <span class="sr-only guide-count" role="status"></span> </nav></section
+        ></section>
+        <aside class="beta-card tp-upgrade" aria-labelledby="upgrade-title"
+          ><p class="beta-section-mark"><span>3</span>Coming from a beta</p
+          ><h2 id="upgrade-title">Your save comes with you</h2
+          ><p
+            >The first start finds it, converts it and keeps the old file. The game data is new:
+            v1.0 does not read <code>zelda.twilight</code> or <code>zelda.lod</code>. To stay on a
+            beta, make them with
+            <a
+              href="https://github.com/EstebanPdN/forge-3ds-converter/releases/tag/v1.6"
+              target="_blank"
+              rel="noreferrer"
+              >converter 1.6</a
+            >.</p
+          ></aside
+        ></div
       >
+
+      <section
+        class="tp-section tp-performance"
+        id="performance"
+        aria-labelledby="performance-title"
+        data-reveal
+      >
+        <header class="art-heading" id="fps-report"
+          ><div
+            ><p class="twilight-eyebrow">MEASURED ON A NEW NINTENDO 3DS</p
+            ><h2 id="performance-title">The road to 30 FPS.</h2></div
+          ></header
+        >
+        <div class="speed" data-speed>
+          <div class="speed-tabs" role="tablist" aria-label="Performance by version"
+            ><button
+              type="button"
+              role="tab"
+              id="speed-tab-beta-1"
+              aria-controls="speed-panel"
+              aria-selected="false"
+              tabindex="-1"
+              ><span class="speed-tab-name">Beta 1</span><span class="speed-tab-value">23.4</span
+              ><span class="speed-tab-unit">FPS on average</span></button
+            ><button
+              type="button"
+              role="tab"
+              id="speed-tab-beta-2"
+              aria-controls="speed-panel"
+              aria-selected="false"
+              tabindex="-1"
+              ><span class="speed-tab-name">Beta 2</span><span class="speed-tab-value">25.4</span
+              ><span class="speed-tab-unit">FPS on average</span></button
+            ><button
+              type="button"
+              role="tab"
+              id="speed-tab-beta-3"
+              aria-controls="speed-panel"
+              aria-selected="false"
+              tabindex="-1"
+              ><span class="speed-tab-name">Beta 3</span><span class="speed-tab-value">28.0</span
+              ><span class="speed-tab-unit">FPS on average</span></button
+            ><button
+              type="button"
+              role="tab"
+              id="speed-tab-full-release"
+              aria-controls="speed-panel"
+              aria-selected="true"
+              ><span class="speed-tab-name">Full release</span
+              ><span class="speed-tab-value">30</span
+              ><span class="speed-tab-unit">FPS on average</span></button
+            ></div
+          >
+          <div
+            class="speed-panel"
+            id="speed-panel"
+            role="tabpanel"
+            aria-labelledby="speed-tab-full-release"
+          >
+            <div class="speed-share"
+              ><h3>All the rooms</h3
+              ><div class="speed-share-bar" aria-hidden="true"
+                ><span class="is-red" style="--share: 0"></span
+                ><span class="is-yellow" style="--share: 0"></span
+                ><span class="is-green" style="--share: 100"></span></div
+              ><ul
+                ><li class="is-red" data-values="26 13 1 0"><b>0%</b> under 20 FPS</li
+                ><li class="is-yellow" data-values="60 63 60 0"><b>0%</b> from 20 to 29</li
+                ><li class="is-green" data-values="14 24 39 100"><b>100%</b> at 30</li></ul
+              ></div
+            >
+            <div class="speed-chart"
+              ><h3>Ten demanding places</h3
+              ><ol
+                ><li class="is-green" style="--fps: 30" data-values="18.0 19.1 22.8 30"
+                  ><span class="speed-room">Ordon Village</span
+                  ><span class="speed-track" aria-hidden="true"
+                    ><span class="speed-bar"></span></span
+                  ><b>30</b></li
+                ><li class="is-green" style="--fps: 30" data-values="14.8 18.5 25.5 30"
+                  ><span class="speed-room">Forest Temple</span
+                  ><span class="speed-track" aria-hidden="true"
+                    ><span class="speed-bar"></span></span
+                  ><b>30</b></li
+                ><li class="is-green" style="--fps: 30" data-values="18.3 18.8 24.3 30"
+                  ><span class="speed-room">Hyrule Field</span
+                  ><span class="speed-track" aria-hidden="true"
+                    ><span class="speed-bar"></span></span
+                  ><b>30</b></li
+                ><li class="is-green" style="--fps: 30" data-values="20.7 21.8 27.9 30"
+                  ><span class="speed-room">Kakariko Village</span
+                  ><span class="speed-track" aria-hidden="true"
+                    ><span class="speed-bar"></span></span
+                  ><b>30</b></li
+                ><li class="is-green" style="--fps: 30" data-values="15.5 20.9 23.8 30"
+                  ><span class="speed-room">Goron Mines</span
+                  ><span class="speed-track" aria-hidden="true"
+                    ><span class="speed-bar"></span></span
+                  ><b>30</b></li
+                ><li class="is-green" style="--fps: 30" data-values="18.6 23.3 26.9 30"
+                  ><span class="speed-room">Zora’s Domain</span
+                  ><span class="speed-track" aria-hidden="true"
+                    ><span class="speed-bar"></span></span
+                  ><b>30</b></li
+                ><li class="is-green" style="--fps: 30" data-values="16.7 19.4 21.7 30"
+                  ><span class="speed-room">Lakebed Temple</span
+                  ><span class="speed-track" aria-hidden="true"
+                    ><span class="speed-bar"></span></span
+                  ><b>30</b></li
+                ><li class="is-green" style="--fps: 30" data-values="12.5 17.3 22.8 30"
+                  ><span class="speed-room">Mirror Chamber</span
+                  ><span class="speed-track" aria-hidden="true"
+                    ><span class="speed-bar"></span></span
+                  ><b>30</b></li
+                ><li class="is-green" style="--fps: 30" data-values="18.4 17.4 20.2 30"
+                  ><span class="speed-room">City in the Sky</span
+                  ><span class="speed-track" aria-hidden="true"
+                    ><span class="speed-bar"></span></span
+                  ><b>30</b></li
+                ><li class="is-green" style="--fps: 30" data-values="17.2 19.2 17.9 30"
+                  ><span class="speed-room">Palace of Twilight</span
+                  ><span class="speed-track" aria-hidden="true"
+                    ><span class="speed-bar"></span></span
+                  ><b>30</b></li
+                ></ol
+              ><div class="speed-axis" aria-hidden="true"
+                ><span>0</span><span>10</span><span>20</span><span>30 FPS</span></div
+              ></div
+            >
+          </div>
+        </div>
+        <p class="tp-small"
+          >Average of each room, with the 3D off. Beta 3 in 80 rooms, the other versions in 277 to
+          303.</p
+        >
+      </section>
 
       <section
         class="tp-section tp-features"
@@ -335,62 +538,52 @@
             >All the changes <span aria-hidden="true">↗</span></a
           ></header
         >
-        <article class="tp-feature" id="stereoscopic-3d"
-          ><figure class="tp-eyes"
-            ><div class="tp-eyes-stage"
-              ><img
-                src="assets/dusklight/v1.0/3d-forest-temple-left-eye.webp"
-                width="400"
-                height="240"
-                loading="lazy"
-                alt="Link and a monkey in the Forest Temple, as the left eye sees them" /><img
-                class="tp-right-eye"
-                src="assets/dusklight/v1.0/3d-forest-temple-right-eye.webp"
-                width="400"
-                height="240"
-                loading="lazy"
-                alt="" /></div
-            ><figcaption
+        <div class="tp-duo">
+          <article class="tp-card" id="stereoscopic-3d">
+            <figure class="tp-eyes"
+              ><div class="tp-eyes-stage"
+                ><img
+                  src="assets/dusklight/v1.0/3d-forest-temple-left-eye.webp"
+                  width="400"
+                  height="240"
+                  loading="lazy"
+                  alt="Link and a monkey in the Forest Temple, as the left eye sees them" /><img
+                  class="tp-right-eye"
+                  src="assets/dusklight/v1.0/3d-forest-temple-right-eye.webp"
+                  width="400"
+                  height="240"
+                  loading="lazy"
+                  alt="" /></div
+            ></figure>
+            <div class="tp-feature-copy"
+              ><p class="folio-kicker">STEREOSCOPIC 3D</p><h3>The 3D works.</h3
+              ><p
+                >Hyrule in depth, with its own picture for each eye. The 3D slider sets how much.</p
               ><label class="tp-switch"
                 ><input type="checkbox" /><span aria-hidden="true"></span>Swap between both
                 eyes</label
-              ></figcaption
-            ></figure
-          >
-          <div class="tp-feature-copy"
-            ><p class="folio-kicker">STEREOSCOPIC 3D</p><h3>The 3D works.</h3
-            ><p
-              >The top screen shows Hyrule in depth, with its own picture for each eye. Move the 3D
-              slider to choose how much, or turn it down for a flat picture.</p
-            ></div
-          ></article
-        >
-        <article class="tp-feature is-flipped" id="gyro-aiming"
-          ><figure class="tp-pair"
-            ><span class="tp-screens"
-              ><img
-                src="assets/dusklight/v1.0/bow-aiming-top.webp"
-                width="400"
-                height="240"
-                loading="lazy"
-                alt="Top screen: aiming the bow over Hyrule Field in first person" /><img
-                class="is-lower"
-                src="assets/dusklight/v1.0/bow-aiming-bottom.webp"
-                width="320"
-                height="240"
-                loading="lazy"
-                alt="Lower screen: the Items page while Link aims" /></span
-          ></figure>
-          <div class="tp-feature-copy"
-            ><p class="folio-kicker">GYROSCOPE AIMING</p
-            ><h3>Move the console,<br />aim the arrow.</h3
-            ><p
-              >In first person, the bow follows your hands, also from Epona’s back. So do the
-              slingshot, the clawshot, the Gale Boomerang, the Ball and Chain, the Dominion Rod and
-              the hawk.</p
-            ><p>The Circle Pad still works.</p></div
-          ></article
-        >
+              ></div
+            >
+          </article>
+          <article class="tp-card" id="gyro-aiming">
+            <figure class="tp-eyes"
+              ><div class="tp-eyes-stage"
+                ><img
+                  src="assets/dusklight/v1.0/bow-aiming-top.webp"
+                  width="400"
+                  height="240"
+                  loading="lazy"
+                  alt="Aiming the bow over Hyrule Field in first person" /></div
+            ></figure>
+            <div class="tp-feature-copy"
+              ><p class="folio-kicker">GYROSCOPE AIMING</p><h3>Move the console, aim the arrow.</h3
+              ><p
+                >The bow follows your hands, also from Epona’s back. So do the slingshot, the
+                clawshot, the Gale Boomerang, the Ball and Chain, the Dominion Rod and the hawk.</p
+              ></div
+            >
+          </article>
+        </div>
         <article class="tp-feature" id="lower-screen" data-tabs data-selection="map"
           ><div class="tp-pair tp-pages" data-tab-pages
             ><figure role="tabpanel" id="lower-map" aria-labelledby="lower-tab-map"
@@ -457,8 +650,8 @@
             ><p class="folio-kicker">THE LOWER SCREEN</p
             ><h3>The map stays open<br />while you play.</h3
             ><p
-              >Three pages under your finger. Rupees, the time of day, Midna and your items stay in
-              sight on every one of them.</p
+              >Three pages under your finger, with your rupees, the time of day, Midna and your
+              items always in sight.</p
             ><div class="tp-tabs" role="tablist" aria-label="Pages of the lower screen"
               ><button
                 type="button"
@@ -613,644 +806,276 @@
                 lang="it"
                 >Italiano</button
               ></div
-            ><p class="tp-small">The USA disc is in English only.</p></div
+            ></div
           ></article
         >
-        <ul class="tp-extras"
-          ><li
+        <ul class="tp-extras">
+          <li
             ><strong>Closer to the original</strong
             ><p
-              >Glow, heat haze, light shafts, water, fur and the particles of the Twilight, compared
-              with the Mac version room by room.</p
+              >The glow, the heat haze, the light shafts, the water and the particles of the
+              Twilight.</p
             ></li
-          ><li
+          >
+          <li
             ><strong>Shorter waits</strong
-            ><p
-              >Entering a room takes 3.9 seconds on average. It took 5.3 with the earlier data
-              files.</p
-            ></li
-          ><li
+            ><p>Entering a room takes 3.9 seconds on average, down from 5.3.</p></li
+          >
+          <li
             ><strong>One save everywhere</strong
-            ><p
-              >The same save file as Dusklight on a computer or a phone. Copy it from one to the
-              other.</p
-            ></li
-          ></ul
-        ></section
-      >
-
-      <section
-        class="tp-section tp-performance"
-        id="performance"
-        aria-labelledby="performance-title"
-        data-reveal
-      >
-        <header class="art-heading" id="fps-report"
-          ><div
-            ><p class="twilight-eyebrow">MEASURED ON A NEW NINTENDO 3DS</p
-            ><h2 id="performance-title">The road to 30 FPS.</h2></div
-          ></header
-        >
-        <div class="speed-tabs-group" data-tabs data-selection="full-release"
-          ><div class="speed-tabs" role="tablist" aria-label="Performance by version"
-            ><button
-              type="button"
-              role="tab"
-              id="speed-tab-beta-1"
-              aria-controls="speed-beta-1"
-              aria-selected="false"
-              tabindex="-1"
-              data-selection="beta-1"
-              ><span class="speed-tab-name">Beta 1</span><span class="speed-tab-value">23.4</span
-              ><span class="speed-tab-unit">FPS on average</span></button
-            ><button
-              type="button"
-              role="tab"
-              id="speed-tab-beta-2"
-              aria-controls="speed-beta-2"
-              aria-selected="false"
-              tabindex="-1"
-              data-selection="beta-2"
-              ><span class="speed-tab-name">Beta 2</span><span class="speed-tab-value">25.4</span
-              ><span class="speed-tab-unit">FPS on average</span></button
-            ><button
-              type="button"
-              role="tab"
-              id="speed-tab-beta-3"
-              aria-controls="speed-beta-3"
-              aria-selected="false"
-              tabindex="-1"
-              data-selection="beta-3"
-              ><span class="speed-tab-name">Beta 3</span><span class="speed-tab-value">28.0</span
-              ><span class="speed-tab-unit">FPS on average</span></button
-            ><button
-              type="button"
-              role="tab"
-              id="speed-tab-full-release"
-              aria-controls="speed-full-release"
-              aria-selected="true"
-              data-selection="full-release"
-              ><span class="speed-tab-name">Full release</span
-              ><span class="speed-tab-value">30</span
-              ><span class="speed-tab-unit">FPS on average</span></button
-            ></div
-          ><div class="speed-panels" data-tab-pages
-            ><div
-              class="speed-panel"
-              role="tabpanel"
-              id="speed-beta-1"
-              aria-labelledby="speed-tab-beta-1"
-              hidden
-            >
-              <div class="speed-copy"
-                ><p class="folio-kicker">Beta 1 · November 2026</p
-                ><h3>Playable, with a lot of drops.</h3
-                ><p
-                  >The first public beta averaged 23 FPS. One room in four ran under 20, and nine of
-                  these ten places did too. The Mirror Chamber was the slowest, at 12.5.</p
-                ><p>In the full release, every one of them runs at 30.</p>
-                <dl class="speed-facts"
-                  ><div><dt>Slowest room</dt><dd>12.5 FPS</dd></div
-                  ><div><dt>Rooms under 20 FPS</dt><dd>26%</dd></div
-                  ><div><dt>Rooms at 30 FPS</dt><dd>14%</dd></div></dl
-                ></div
-              >
-              <figure class="speed-chart"
-                ><figcaption>Ten places that struggled<span>Frames per second</span></figcaption>
-                <ol aria-hidden="true"
-                  ><li class="is-slow" style="--v: 18.0"
-                    ><span class="speed-room">Ordon Village</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>18.0</b></li
-                  ><li class="is-slow" style="--v: 14.8"
-                    ><span class="speed-room">Forest Temple</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>14.8</b></li
-                  ><li class="is-slow" style="--v: 18.3"
-                    ><span class="speed-room">Hyrule Field</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>18.3</b></li
-                  ><li style="--v: 20.7"
-                    ><span class="speed-room">Kakariko Village</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>20.7</b></li
-                  ><li class="is-slow" style="--v: 15.5"
-                    ><span class="speed-room">Goron Mines</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>15.5</b></li
-                  ><li class="is-slow" style="--v: 18.6"
-                    ><span class="speed-room">Zora’s Domain</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>18.6</b></li
-                  ><li class="is-slow" style="--v: 16.7"
-                    ><span class="speed-room">Lakebed Temple</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>16.7</b></li
-                  ><li class="is-slow" style="--v: 12.5"
-                    ><span class="speed-room">Mirror Chamber</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>12.5</b></li
-                  ><li class="is-slow" style="--v: 18.4"
-                    ><span class="speed-room">City in the Sky</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>18.4</b></li
-                  ><li class="is-slow" style="--v: 17.2"
-                    ><span class="speed-room">Palace of Twilight</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>17.2</b></li
-                  ></ol
-                ><ul class="speed-legend" aria-hidden="true"
-                  ><li class="is-slow">Under 20 FPS</li
-                  ><li>20 FPS or more</li
-                  ><li class="is-goal">30 FPS, the speed of the original</li></ul
-                ></figure
-              ></div
-            ><div
-              class="speed-panel"
-              role="tabpanel"
-              id="speed-beta-2"
-              aria-labelledby="speed-tab-beta-2"
-              hidden
-            >
-              <div class="speed-copy"
-                ><p class="folio-kicker">Beta 2 · December 3, 2026</p
-                ><h3>Smoother, but not where it mattered.</h3
-                ><p
-                  >Lighter distant models and faster loading took the average to 25 FPS. Seven of
-                  these ten places were still under 20, with the Mirror Chamber and the City in the
-                  Sky at the bottom.</p
-                ><p>In the full release, every one of them runs at 30.</p>
-                <dl class="speed-facts"
-                  ><div><dt>Slowest room</dt><dd>15.1 FPS</dd></div
-                  ><div><dt>Rooms under 20 FPS</dt><dd>13%</dd></div
-                  ><div><dt>Rooms at 30 FPS</dt><dd>24%</dd></div></dl
-                ></div
-              >
-              <figure class="speed-chart"
-                ><figcaption>Ten places that struggled<span>Frames per second</span></figcaption>
-                <ol aria-hidden="true"
-                  ><li class="is-slow" style="--v: 19.1"
-                    ><span class="speed-room">Ordon Village</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>19.1</b></li
-                  ><li class="is-slow" style="--v: 18.5"
-                    ><span class="speed-room">Forest Temple</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>18.5</b></li
-                  ><li class="is-slow" style="--v: 18.8"
-                    ><span class="speed-room">Hyrule Field</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>18.8</b></li
-                  ><li style="--v: 21.8"
-                    ><span class="speed-room">Kakariko Village</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>21.8</b></li
-                  ><li style="--v: 20.9"
-                    ><span class="speed-room">Goron Mines</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>20.9</b></li
-                  ><li style="--v: 23.3"
-                    ><span class="speed-room">Zora’s Domain</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>23.3</b></li
-                  ><li class="is-slow" style="--v: 19.4"
-                    ><span class="speed-room">Lakebed Temple</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>19.4</b></li
-                  ><li class="is-slow" style="--v: 17.3"
-                    ><span class="speed-room">Mirror Chamber</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>17.3</b></li
-                  ><li class="is-slow" style="--v: 17.4"
-                    ><span class="speed-room">City in the Sky</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>17.4</b></li
-                  ><li class="is-slow" style="--v: 19.2"
-                    ><span class="speed-room">Palace of Twilight</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>19.2</b></li
-                  ></ol
-                ><ul class="speed-legend" aria-hidden="true"
-                  ><li class="is-slow">Under 20 FPS</li
-                  ><li>20 FPS or more</li
-                  ><li class="is-goal">30 FPS, the speed of the original</li></ul
-                ></figure
-              ></div
-            ><div
-              class="speed-panel"
-              role="tabpanel"
-              id="speed-beta-3"
-              aria-labelledby="speed-tab-beta-3"
-              hidden
-            >
-              <div class="speed-copy"
-                ><p class="folio-kicker">Beta 3 · December 13, 2026</p><h3>Close to the goal.</h3
-                ><p
-                  >Link was the first thing drawn directly by the 3DS GPU, and the average rose to
-                  28 FPS. Open fields and the largest dungeons stayed between 20 and 25, and the
-                  Palace of Twilight was still under 20.</p
-                ><p>In the full release, every one of them runs at 30.</p>
-                <dl class="speed-facts"
-                  ><div><dt>Slowest room</dt><dd>17.9 FPS</dd></div
-                  ><div><dt>Rooms under 20 FPS</dt><dd>1%</dd></div
-                  ><div><dt>Rooms at 30 FPS</dt><dd>39%</dd></div></dl
-                ></div
-              >
-              <figure class="speed-chart"
-                ><figcaption>Ten places that struggled<span>Frames per second</span></figcaption>
-                <ol aria-hidden="true"
-                  ><li style="--v: 22.8"
-                    ><span class="speed-room">Ordon Village</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>22.8</b></li
-                  ><li style="--v: 25.5"
-                    ><span class="speed-room">Forest Temple</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>25.5</b></li
-                  ><li style="--v: 24.3"
-                    ><span class="speed-room">Hyrule Field</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>24.3</b></li
-                  ><li style="--v: 27.9"
-                    ><span class="speed-room">Kakariko Village</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>27.9</b></li
-                  ><li style="--v: 23.8"
-                    ><span class="speed-room">Goron Mines</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>23.8</b></li
-                  ><li style="--v: 26.9"
-                    ><span class="speed-room">Zora’s Domain</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>26.9</b></li
-                  ><li style="--v: 21.7"
-                    ><span class="speed-room">Lakebed Temple</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>21.7</b></li
-                  ><li style="--v: 22.8"
-                    ><span class="speed-room">Mirror Chamber</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>22.8</b></li
-                  ><li style="--v: 20.2"
-                    ><span class="speed-room">City in the Sky</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>20.2</b></li
-                  ><li class="is-slow" style="--v: 17.9"
-                    ><span class="speed-room">Palace of Twilight</span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>17.9</b></li
-                  ></ol
-                ><ul class="speed-legend" aria-hidden="true"
-                  ><li class="is-slow">Under 20 FPS</li
-                  ><li>20 FPS or more</li
-                  ><li class="is-goal">30 FPS, the speed of the original</li></ul
-                ></figure
-              ></div
-            ><div
-              class="speed-panel"
-              role="tabpanel"
-              id="speed-full-release"
-              aria-labelledby="speed-tab-full-release"
-            >
-              <div class="speed-copy"
-                ><p class="folio-kicker">Full release · v1.0</p><h3>30 FPS in every room.</h3
-                ><p
-                  >The renderer was written again for the 3DS GPU, and then every room was measured
-                  again: 303 rooms and 282 scenes of the story, and none of them runs under 30
-                  FPS.</p
-                ><p
-                  >The ten places that gave the betas the most trouble are here too. The slow rooms
-                  are gone.</p
-                >
-                <dl class="speed-facts"
-                  ><div><dt>Slowest room</dt><dd>30 FPS</dd></div
-                  ><div><dt>Rooms under 20 FPS</dt><dd>0%</dd></div
-                  ><div><dt>Rooms at 30 FPS</dt><dd>100%</dd></div></dl
-                ></div
-              >
-              <figure class="speed-chart"
-                ><figcaption>The same ten places, now<span>Frames per second</span></figcaption>
-                <ol aria-hidden="true"
-                  ><li style="--v: 30"
-                    ><span class="speed-room">Ordon Village<small>18.0 in Beta 1</small></span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>30</b></li
-                  ><li style="--v: 30"
-                    ><span class="speed-room">Forest Temple<small>14.8 in Beta 1</small></span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>30</b></li
-                  ><li style="--v: 30"
-                    ><span class="speed-room">Hyrule Field<small>18.3 in Beta 1</small></span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>30</b></li
-                  ><li style="--v: 30"
-                    ><span class="speed-room">Kakariko Village<small>20.7 in Beta 1</small></span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>30</b></li
-                  ><li style="--v: 30"
-                    ><span class="speed-room">Goron Mines<small>15.5 in Beta 1</small></span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>30</b></li
-                  ><li style="--v: 30"
-                    ><span class="speed-room">Zora’s Domain<small>18.6 in Beta 1</small></span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>30</b></li
-                  ><li style="--v: 30"
-                    ><span class="speed-room">Lakebed Temple<small>16.7 in Beta 1</small></span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>30</b></li
-                  ><li style="--v: 30"
-                    ><span class="speed-room">Mirror Chamber<small>12.5 in Beta 1</small></span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>30</b></li
-                  ><li style="--v: 30"
-                    ><span class="speed-room">City in the Sky<small>18.4 in Beta 1</small></span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>30</b></li
-                  ><li style="--v: 30"
-                    ><span class="speed-room">Palace of Twilight<small>17.2 in Beta 1</small></span
-                    ><span class="speed-track"><span class="speed-bar"></span></span><b>30</b></li
-                  ></ol
-                ><ul class="speed-legend" aria-hidden="true"
-                  ><li class="is-goal">30 FPS, the speed of the original</li></ul
-                ></figure
-              ></div
-            ></div
-          ></div
-        >
-        <details class="speed-table" data-disclosure
-          ><summary
-            ><span>Compare the four versions in one table</span><b aria-hidden="true">+</b></summary
-          ><div class="speed-table-scroll" tabindex="0" role="region" aria-label="Performance table"
-            ><table
-              ><caption class="sr-only">Average frames per second in ten places, by version</caption
-              ><thead
-                ><tr
-                  ><th scope="col">Place</th><th scope="col">Beta 1</th><th scope="col">Beta 2</th
-                  ><th scope="col">Beta 3</th><th scope="col">Full release</th></tr
-                ></thead
-              ><tbody
-                ><tr
-                  ><th scope="row">Ordon Village</th><td>18.0</td><td>19.1</td><td>22.8</td
-                  ><td>30</td></tr
-                ><tr
-                  ><th scope="row">Forest Temple</th><td>14.8</td><td>18.5</td><td>25.5</td
-                  ><td>30</td></tr
-                ><tr
-                  ><th scope="row">Hyrule Field</th><td>18.3</td><td>18.8</td><td>24.3</td
-                  ><td>30</td></tr
-                ><tr
-                  ><th scope="row">Kakariko Village</th><td>20.7</td><td>21.8</td><td>27.9</td
-                  ><td>30</td></tr
-                ><tr
-                  ><th scope="row">Goron Mines</th><td>15.5</td><td>20.9</td><td>23.8</td
-                  ><td>30</td></tr
-                ><tr
-                  ><th scope="row">Zora’s Domain</th><td>18.6</td><td>23.3</td><td>26.9</td
-                  ><td>30</td></tr
-                ><tr
-                  ><th scope="row">Lakebed Temple</th><td>16.7</td><td>19.4</td><td>21.7</td
-                  ><td>30</td></tr
-                ><tr
-                  ><th scope="row">Mirror Chamber</th><td>12.5</td><td>17.3</td><td>22.8</td
-                  ><td>30</td></tr
-                ><tr
-                  ><th scope="row">City in the Sky</th><td>18.4</td><td>17.4</td><td>20.2</td
-                  ><td>30</td></tr
-                ><tr
-                  ><th scope="row">Palace of Twilight</th><td>17.2</td><td>19.2</td><td>17.9</td
-                  ><td>30</td></tr
-                ><tr class="is-average"
-                  ><th scope="row">All rooms measured</th><td>23.4</td><td>25.4</td><td>28.0</td
-                  ><td>30</td></tr
-                ></tbody
-              ></table
-            ></div
-          ></details
-        >
-        <p class="tp-small"
-          >Averages of each room on a real New Nintendo 3DS, with the 3D off. The game never runs
-          above 30. Beta 1 was measured a few days after its release, and Beta 3 in 80 rooms.</p
-        ></section
-      >
-
-      <div class="beta-page tp-guide">
-        <section class="beta-card beta-install" id="install" aria-labelledby="install-title"
-          ><div class="beta-install-copy"
-            ><p class="beta-section-mark"><span>1</span>Installation</p
-            ><h2 id="install-title">Install the game</h2
-            ><p
-              >In FBI on your New Nintendo 3DS, choose <strong>Remote Install</strong>, then
-              <strong>Scan QR Code</strong>. You can also download the CIA and install it from your
-              SD card.</p
-            ><p class="beta-install-note">You also need the game data of step 2.</p
-            ><div class="beta-install-actions"
-              ><a
-                class="twilight-button is-primary beta-download"
-                href="https://github.com/EstebanPdN/twilight-princess-3d/releases/download/v1.0/Twilight-Princess-3D-v1.0.cia"
-                >Download CIA <span aria-hidden="true">↓</span></a
-              ><a
-                class="twilight-button"
-                href="https://github.com/EstebanPdN/twilight-princess-3d/releases/tag/v1.0"
-                target="_blank"
-                rel="noreferrer"
-                >Release notes on GitHub <span aria-hidden="true">↗</span></a
-              ></div
-            ></div
+            ><p>The same save file as Dusklight on a computer or a phone.</p></li
           >
-          <figure class="beta-qr-frame"
-            ><img
-              class="beta-qr"
-              src="assets/dusklight/v1.0/qr.png"
-              width="490"
-              height="490"
-              alt="FBI installation QR for the Twilight Princess 3D v1.0 CIA"
-            /><figcaption>Scan with FBI</figcaption></figure
-          ></section
-        >
-        <section class="beta-card beta-extractor" id="extractor" aria-labelledby="extractor-title"
-          ><p class="beta-section-mark"><span>2</span>Game data</p
-          ><h2 id="extractor-title">Prepare the game data</h2
-          ><p
-            >Forge 3DS Converter 2.0 turns your own GameCube disc image, ISO or RVZ, into one file,
-            <code>data.twilight</code> (1.28 GB). For now this version of the converter needs a Mac
-            with Apple silicon.</p
-          >
-          <dl class="tp-discs"
-            ><div
-              ><dt>European disc <code>GZ2P01</code></dt
-              ><dd>English, German, French, Spanish and Italian</dd></div
-            ><div
-              ><dt>USA disc <code>GZ2E01</code></dt
-              ><dd>English</dd></div
-            ></dl
-          >
-          <p class="tp-small"
-            >Revision 0 of either disc. The game follows the language of your console.</p
-          >
-          <section class="beta-guide" aria-label="Forge 3DS Converter guide"
-            ><div class="guide-top"
-              ><h3 class="guide-heading">Forge 3DS Converter</h3
-              ><a
-                class="twilight-button is-primary"
-                href="https://github.com/EstebanPdN/forge-3ds-converter/releases/latest"
-                >Download Forge 3DS Converter <span aria-hidden="true">↓</span></a
-              ></div
-            >
-            <ol class="guide-steps" id="extractor-steps">
-              <li class="guide-step"
-                ><div
-                  ><p class="guide-step-number" aria-hidden="true">Step 1</p
-                  ><h4>Choose your disc image</h4
-                  ><p
-                    >Open Forge 3DS Converter and select <strong>Twilight Princess 3D</strong>. Drop
-                    your ISO or RVZ on the window or click <strong>Choose ISO or RVZ</strong>.</p
-                  ></div
-                ><img
-                  src="assets/dusklight/v1.0/converter-choose.webp"
-                  width="1060"
-                  height="960"
-                  alt="Forge 3DS Converter on Twilight Princess 3D, with the area to drop the disc image and the Choose ISO or RVZ button"
-              /></li>
-              <li class="guide-step"
-                ><div
-                  ><p class="guide-step-number" aria-hidden="true">Step 2</p><h4>Let it work</h4
-                  ><p
-                    >It takes 10 to 40 minutes. When it says <strong>Game data verified</strong>,
-                    click <strong>Show in folder</strong> to find <code>data.twilight</code> beside
-                    your disc image.</p
-                  ></div
-                ><img
-                  src="assets/dusklight/v1.0/converter-ready.webp"
-                  width="1060"
-                  height="960"
-                  alt="Finished conversion at 100% with Game data verified and the Show in folder button"
-              /></li>
-              <li class="guide-step"
-                ><div
-                  ><p class="guide-step-number" aria-hidden="true">Step 3</p
-                  ><h4>Copy it to your SD card</h4
-                  ><div id="sd-files"
-                    ><p
-                      >On your 3DS SD card, open <code>3ds</code> and create a
-                      <code>zeldatp</code> folder. Copy the file to
-                      <code>/3ds/zeldatp/data.twilight</code>, put the card back and start the
-                      game.</p
-                    ></div
-                  ></div
-                ><img
-                  src="assets/dusklight/v1.0/converter-sd-folder.webp"
-                  width="1110"
-                  height="594"
-                  alt="SD card folder open at 3ds/zeldatp with data.twilight inside" /></li
-            ></ol>
-            <nav class="guide-controls" aria-label="Extractor steps" hidden>
-              <button
-                type="button"
-                class="guide-previous"
-                aria-label="Previous step"
-                aria-controls="extractor-steps"
-                >←</button
-              >
-              <span class="guide-dots"
-                ><button
-                  type="button"
-                  data-guide-step="0"
-                  aria-label="Step 1: Choose your disc image"
-                  aria-controls="extractor-steps"
-                  >1</button
-                ><button
-                  type="button"
-                  data-guide-step="1"
-                  aria-label="Step 2: Let it work"
-                  aria-controls="extractor-steps"
-                  >2</button
-                ><button
-                  type="button"
-                  data-guide-step="2"
-                  aria-label="Step 3: Copy it to your SD card"
-                  aria-controls="extractor-steps"
-                  >3</button
-                ><span class="guide-rail" aria-hidden="true"><span></span></span
-              ></span>
-              <button
-                type="button"
-                class="guide-next"
-                aria-label="Next step"
-                aria-controls="extractor-steps"
-                >→</button
-              >
-              <span class="sr-only guide-count" role="status"></span> </nav></section
-        ></section>
-        <aside class="beta-card tp-upgrade" aria-labelledby="upgrade-title"
-          ><p class="beta-section-mark"><span>3</span>Coming from a beta</p
-          ><h2 id="upgrade-title">Your save comes with you</h2
-          ><p
-            >The first start finds the save of your beta, converts it and keeps the old file. The
-            game data is new: <code>zelda.twilight</code> and <code>zelda.lod</code> do not work
-            with v1.0, and you can delete them once the game runs.</p
-          ></aside
-        ></div
-      >
+        </ul>
+      </section>
 
       <section
         class="tp-section tp-gallery"
-        id="port-captures"
-        aria-labelledby="captures-title"
+        id="project-captures"
+        aria-labelledby="art-title"
         data-reveal
-        ><header class="art-heading"
-          ><div
-            ><p class="twilight-eyebrow">CAPTURED ON THE CONSOLE</p
-            ><h2 id="captures-title">From a real New 3DS.</h2></div
-          ></header
-        ><ul class="tp-shots"
-          ><li
-            ><figure class="tp-shot"
-              ><img
-                src="assets/dusklight/v1.0/console-faron-field.webp"
-                width="400"
-                height="240"
-                loading="lazy"
-                alt="Link runs across Faron Field"
-              /><figcaption>Faron Field</figcaption></figure
-            ></li
-          ><li
-            ><figure class="tp-shot"
-              ><img
-                src="assets/dusklight/v1.0/console-ordon-pumpkins.webp"
-                width="400"
-                height="240"
-                loading="lazy"
-                alt="Link among the pumpkins of Ordon Village"
-              /><figcaption>Ordon Village</figcaption></figure
-            ></li
-          ><li
-            ><figure class="tp-shot"
-              ><img
-                src="assets/dusklight/v1.0/console-hyrule-field-grass.webp"
-                width="400"
-                height="240"
-                loading="lazy"
-                alt="Link stands in tall grass in Hyrule Field"
-              /><figcaption>Hyrule Field</figcaption></figure
-            ></li
-          ><li
-            ><figure class="tp-shot"
-              ><img
-                src="assets/dusklight/v1.0/console-castle-town.webp"
-                width="400"
-                height="240"
-                loading="lazy"
-                alt="The crowd of Castle Town Central Square"
-              /><figcaption>Castle Town</figcaption></figure
-            ></li
-          ><li
-            ><figure class="tp-shot"
-              ><img
-                src="assets/dusklight/v1.0/console-lake-hylia.webp"
-                width="400"
-                height="240"
-                loading="lazy"
-                alt="Link in the Zora armor by the water of Lake Hylia"
-              /><figcaption>Lake Hylia</figcaption></figure
-            ></li
-          ><li
-            ><figure class="tp-shot"
-              ><img
-                src="assets/dusklight/v1.0/console-snowpeak.webp"
-                width="400"
-                height="240"
-                loading="lazy"
-                alt="Wolf Link and Midna run over the ice of Snowpeak"
-              /><figcaption>Snowpeak</figcaption></figure
-            ></li
-          ><li
-            ><figure class="tp-shot"
-              ><img
-                src="assets/dusklight/v1.0/console-palace-of-twilight.webp"
-                width="400"
-                height="240"
-                loading="lazy"
-                alt="Green and red Twili patterns on the walls of the Palace of Twilight"
-              /><figcaption>Palace of Twilight</figcaption></figure
-            ></li
-          ><li
-            ><figure class="tp-shot"
-              ><img
-                src="assets/dusklight/v1.0/console-final-duel.webp"
-                width="400"
-                height="240"
-                loading="lazy"
-                alt="Link raises his shield in the final duel"
-              /><figcaption>The final duel</figcaption></figure
-            ></li
-          ></ul
-        ><p class="tp-small"
-          >Pictures of the top screen at its own size, 400 × 240, saved by the console during the
-          tests of v1.0.</p
-        ></section
       >
+        <header class="art-heading"
+          ><div
+            ><p class="twilight-eyebrow">SAVED BY A REAL NEW 3DS</p
+            ><h2 id="art-title">A little of Hyrule.</h2></div
+          ></header
+        >
+        <div class="tp-gallery-layout" id="port-captures" data-gallery>
+          <figure class="tp-gallery-stage"
+            ><div class="tp-gallery-picture"
+              ><img
+                src="assets/dusklight/v1.0/console-hyrule-field.webp"
+                width="400"
+                height="202"
+                alt="Link walks into Hyrule Field under a stormy sky" /></div
+            ><figcaption
+              ><button type="button" data-gallery-step="-1" aria-label="Previous picture">←</button
+              ><span role="status">Hyrule Field</span
+              ><button type="button" data-gallery-step="1" aria-label="Next picture"
+                >→</button
+              ></figcaption
+            ></figure
+          >
+          <ul class="tp-gallery-thumbs" aria-label="Pictures"
+            ><li
+              ><button type="button" aria-pressed="true" aria-label="Hyrule Field"
+                ><img
+                  src="assets/dusklight/v1.0/console-hyrule-field.webp"
+                  width="400"
+                  height="202"
+                  loading="lazy"
+                  alt="Link walks into Hyrule Field under a stormy sky"
+                  data-place="Hyrule Field" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Bridge of Eldin"
+                ><img
+                  src="assets/dusklight/v1.0/console-eldin-bridge.webp"
+                  width="400"
+                  height="170"
+                  loading="lazy"
+                  alt="Link raises his sword on a rearing Epona at sunset"
+                  data-place="Bridge of Eldin" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Ordon Village"
+                ><img
+                  src="assets/dusklight/v1.0/console-ordon-village.webp"
+                  width="400"
+                  height="202"
+                  loading="lazy"
+                  alt="The roofs, the pond and the paths of Ordon Village from above"
+                  data-place="Ordon Village" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Faron Woods"
+                ><img
+                  src="assets/dusklight/v1.0/console-faron-woods.webp"
+                  width="400"
+                  height="202"
+                  loading="lazy"
+                  alt="Link follows the path through Faron Woods"
+                  data-place="Faron Woods" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Ordon Ranch"
+                ><img
+                  src="assets/dusklight/v1.0/console-ordon-ranch.webp"
+                  width="400"
+                  height="202"
+                  loading="lazy"
+                  alt="Link walks towards the barn of Ordon Ranch in the evening"
+                  data-place="Ordon Ranch" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Ordon Spring"
+                ><img
+                  src="assets/dusklight/v1.0/console-ordon-spring.webp"
+                  width="400"
+                  height="170"
+                  loading="lazy"
+                  alt="Link’s hand on Epona’s muzzle by the water of Ordon Spring"
+                  data-place="Ordon Spring" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Link"
+                ><img
+                  src="assets/dusklight/v1.0/console-link.webp"
+                  width="400"
+                  height="170"
+                  loading="lazy"
+                  alt="Link’s face in the light of the spring"
+                  data-place="Link" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Ordon Spring at night"
+                ><img
+                  src="assets/dusklight/v1.0/console-spring-at-night.webp"
+                  width="400"
+                  height="170"
+                  loading="lazy"
+                  alt="A wolf crosses the glowing water of the spring"
+                  data-place="Ordon Spring at night" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Midna"
+                ><img
+                  src="assets/dusklight/v1.0/console-midna.webp"
+                  width="400"
+                  height="170"
+                  loading="lazy"
+                  alt="Midna smiles in the Sacred Grove"
+                  data-place="Midna" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Hyrule Castle"
+                ><img
+                  src="assets/dusklight/v1.0/console-castle-in-twilight.webp"
+                  width="400"
+                  height="170"
+                  loading="lazy"
+                  alt="Hyrule Castle behind the golden haze of the Twilight"
+                  data-place="Hyrule Castle" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Great Bridge of Hylia"
+                ><img
+                  src="assets/dusklight/v1.0/console-bridge-of-hylia.webp"
+                  width="400"
+                  height="202"
+                  loading="lazy"
+                  alt="The Great Bridge of Hylia crosses the canyon in the Twilight"
+                  data-place="Great Bridge of Hylia" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Upper Zora’s River"
+                ><img
+                  src="assets/dusklight/v1.0/console-zoras-river.webp"
+                  width="400"
+                  height="170"
+                  loading="lazy"
+                  alt="A hut among the roots by Upper Zora’s River"
+                  data-place="Upper Zora’s River" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Kakariko Village"
+                ><img
+                  src="assets/dusklight/v1.0/console-epona.webp"
+                  width="400"
+                  height="170"
+                  loading="lazy"
+                  alt="Epona rears in the main street of Kakariko Village"
+                  data-place="Kakariko Village" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Goron Mines"
+                ><img
+                  src="assets/dusklight/v1.0/console-goron-mines.webp"
+                  width="400"
+                  height="202"
+                  loading="lazy"
+                  alt="Link in front of the lava of the Goron Mines"
+                  data-place="Goron Mines" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Castle Town"
+                ><img
+                  src="assets/dusklight/v1.0/console-castle-town.webp"
+                  width="400"
+                  height="240"
+                  loading="lazy"
+                  alt="The crowd of Castle Town Central Square"
+                  data-place="Castle Town" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Lake Hylia"
+                ><img
+                  src="assets/dusklight/v1.0/console-lake-hylia.webp"
+                  width="400"
+                  height="240"
+                  loading="lazy"
+                  alt="Link in the Zora armor by the water of Lake Hylia"
+                  data-place="Lake Hylia" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="A howl in the moonlight"
+                ><img
+                  src="assets/dusklight/v1.0/console-moonlight-howl.webp"
+                  width="400"
+                  height="202"
+                  loading="lazy"
+                  alt="Wolf Link on a hill in front of a full moon"
+                  data-place="A howl in the moonlight" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Sacred Grove"
+                ><img
+                  src="assets/dusklight/v1.0/console-sacred-grove.webp"
+                  width="400"
+                  height="202"
+                  loading="lazy"
+                  alt="Wolf Link and Midna enter the Sacred Grove"
+                  data-place="Sacred Grove" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Arbiter’s Grounds"
+                ><img
+                  src="assets/dusklight/v1.0/console-arbiters-grounds.webp"
+                  width="400"
+                  height="202"
+                  loading="lazy"
+                  alt="The stairs and the round tower of Arbiter’s Grounds"
+                  data-place="Arbiter’s Grounds" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Mirror Chamber"
+                ><img
+                  src="assets/dusklight/v1.0/console-mirror-chamber.webp"
+                  width="400"
+                  height="202"
+                  loading="lazy"
+                  alt="The chained statue in the middle of the Mirror Chamber"
+                  data-place="Mirror Chamber" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Snowpeak Ruins"
+                ><img
+                  src="assets/dusklight/v1.0/console-snowpeak-ruins.webp"
+                  width="400"
+                  height="202"
+                  loading="lazy"
+                  alt="Link on the red carpet of the Snowpeak Ruins"
+                  data-place="Snowpeak Ruins" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Hidden Village"
+                ><img
+                  src="assets/dusklight/v1.0/console-hidden-village.webp"
+                  width="400"
+                  height="170"
+                  loading="lazy"
+                  alt="Link in the abandoned street of the Hidden Village"
+                  data-place="Hidden Village" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="City in the Sky"
+                ><img
+                  src="assets/dusklight/v1.0/console-city-in-the-sky.webp"
+                  width="400"
+                  height="202"
+                  loading="lazy"
+                  alt="The City in the Sky floats among the clouds"
+                  data-place="City in the Sky" /></button></li
+            ><li
+              ><button type="button" aria-pressed="false" aria-label="Palace of Twilight"
+                ><img
+                  src="assets/dusklight/v1.0/console-palace-of-twilight.webp"
+                  width="400"
+                  height="170"
+                  loading="lazy"
+                  alt="Green and red Twili patterns on the walls of the Palace of Twilight"
+                  data-place="Palace of Twilight" /></button></li
+          ></ul>
+        </div>
+      </section>
 
       <section
         class="twilight-folio twilight-prologue"
@@ -1338,91 +1163,6 @@
       </section>
 
       <section
-        class="twilight-artwork"
-        id="project-captures"
-        aria-labelledby="art-title"
-        data-tabs
-        data-selection="hyrule"
-        data-reveal
-        ><header class="art-heading"
-          ><div
-            ><p class="twilight-eyebrow">THE ORIGINAL WORLD</p
-            ><h2 id="art-title">A little of Hyrule.</h2></div
-          ><div role="tablist" aria-label="Original Twilight Princess artwork"
-            ><button
-              type="button"
-              role="tab"
-              id="art-tab-hyrule"
-              aria-controls="art-hyrule"
-              aria-selected="true"
-              data-selection="hyrule"
-              >Hyrule</button
-            ><button
-              type="button"
-              role="tab"
-              id="art-tab-shadow"
-              aria-controls="art-shadow"
-              aria-selected="false"
-              tabindex="-1"
-              data-selection="shadow"
-              >Twilight</button
-            ><button
-              type="button"
-              role="tab"
-              id="art-tab-rider"
-              aria-controls="art-rider"
-              aria-selected="false"
-              tabindex="-1"
-              data-selection="rider"
-              >The rider</button
-            ></div
-          ></header
-        ><div class="twilight-art-stage"
-          ><figure role="tabpanel" id="art-hyrule" aria-labelledby="art-tab-hyrule"
-            ><img
-              src="assets/dusklight/hyrule.webp"
-              alt="Hyrule landscape from the original Twilight Princess promotional gallery"
-              width="1024"
-              height="576"
-              loading="lazy"
-            /><figcaption
-              ><span>HYRULE, IN THE LIGHT</span><span>ORIGINAL GAME IMAGE</span></figcaption
-            ></figure
-          ><figure
-            role="tabpanel"
-            id="art-shadow"
-            aria-labelledby="art-tab-shadow"
-            class="story-figure"
-            hidden
-            ><img
-              src="assets/dusklight/twilight-story.webp"
-              alt="Original Twilight Princess illustration of Link with a cloaked Princess Zelda"
-              width="1088"
-              height="1500"
-              loading="lazy"
-            /><figcaption
-              ><span>AT THE EDGE OF TWILIGHT</span><span>ORIGINAL GAME ARTWORK</span></figcaption
-            ></figure
-          ><figure
-            role="tabpanel"
-            id="art-rider"
-            aria-labelledby="art-tab-rider"
-            class="rider-figure"
-            hidden
-            ><img
-              src="assets/dusklight/link-epona.webp"
-              alt="Link and Epona, original Twilight Princess promotional artwork"
-              width="1565"
-              height="1500"
-              loading="lazy"
-            /><figcaption
-              ><span>A PATH ACROSS HYRULE</span><span>ORIGINAL GAME ARTWORK</span></figcaption
-            ></figure
-          ></div
-        ><p class="art-caption">From the artwork archive of the original game.</p></section
-      >
-
-      <section
         class="twilight-folio tp-road"
         id="project-status"
         aria-labelledby="status-title"
@@ -1462,7 +1202,7 @@
             ></li
           ><li class="is-current"
             ><strong>v1.0</strong><time>December 2026</time
-            ><p>A new renderer, 30 FPS in every room, stereoscopic 3D and gyroscope aiming.</p
+            ><p>A new renderer, stereoscopic 3D and gyroscope aiming.</p
             ><a
               class="folio-link"
               href="https://github.com/EstebanPdN/twilight-princess-3d/releases/tag/v1.0"
@@ -1498,12 +1238,11 @@
         ><div class="twilight-questions"
           ><details data-disclosure
             ><summary
-              ><span>01</span><span>Which consoles does it run on?</span
+              ><span>01</span><span>Does it run on the original 3DS?</span
               ><b aria-hidden="true">+</b></summary
             ><div class="answer"
               ><p
-                >New Nintendo 3DS, New Nintendo 3DS XL and New Nintendo 2DS XL, which has no 3D
-                screen. The original 3DS, 3DS XL and 2DS are not supported.</p
+                >No. It needs a New Nintendo 3DS, a New Nintendo 3DS XL or a New Nintendo 2DS XL.</p
               ></div
             ></details
           ><details data-disclosure
@@ -1511,9 +1250,7 @@
               ><span>02</span><span>Which disc do I need?</span><b aria-hidden="true">+</b></summary
             ><div class="answer"
               ><p
-                >Your own GameCube copy of Twilight Princess, revision 0. With the European disc,
-                <code>GZ2P01</code>, the game has five languages: English, German, French, Spanish
-                and Italian. With the USA disc, <code>GZ2E01</code>, it has English only. No game
+                >Your own GameCube copy of Twilight Princess, European or USA, revision 0. No game
                 data is offered here.</p
               ></div
             ></details
@@ -1523,39 +1260,13 @@
               ><b aria-hidden="true">+</b></summary
             ><div class="answer"
               ><p
-                >Every room was measured with the 3D off. With the 3D slider at the top, three
-                places have been tested so far, Ordon Village, Kakariko Village and the Forest
-                Temple, and all three run at 30 FPS.</p
+                >In the three places tested so far, yes: Ordon Village, Kakariko Village and the
+                Forest Temple, with the 3D slider at the top.</p
               ></div
             ></details
           ><details data-disclosure
             ><summary
-              ><span>04</span><span>Does my save from a beta still work?</span
-              ><b aria-hidden="true">+</b></summary
-            ><div class="answer"
-              ><p
-                >Yes. The first start finds it in <code>/3ds/DuskLight/saves/</code>, converts it
-                and keeps the old file as <code>old_native-card0.bin</code>. The game data does
-                change: <code>zelda.twilight</code> and <code>zelda.lod</code> do not work with
-                v1.0. If you stay on a beta, make them with
-                <a
-                  href="https://github.com/EstebanPdN/forge-3ds-converter/releases/tag/v1.6"
-                  target="_blank"
-                  rel="noreferrer"
-                  >converter 1.6</a
-                >.</p
-              ></div
-            ></details
-          ><details data-disclosure
-            ><summary
-              ><span>05</span><span>Can I bring a save from Dusklight on a computer?</span
-              ><b aria-hidden="true">+</b></summary
-            ><div class="answer"
-              ><p>Yes. It is the same save file, so you can copy it from one to the other.</p></div
-            ></details
-          ><details data-disclosure
-            ><summary
-              ><span>06</span><span>Can I turn the gyroscope or the 3D off?</span
+              ><span>04</span><span>Can I turn the gyroscope or the 3D off?</span
               ><b aria-hidden="true">+</b></summary
             ><div class="answer"
               ><p

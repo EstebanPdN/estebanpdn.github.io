@@ -146,7 +146,7 @@ def check_site(directory):
     require(index is not None, "Missing index.html")
     if index:
         tiles = [node for node in index.nodes if node.has_class("game-channel")]
-        expected_tiles = ["dusklight", "minish", "doom", "alttp", "kart", "starwing", "sm64ds", "viper", "worms"]
+        expected_tiles = ["alttp", "minish", "kart", "doom", "starwing", "dusklight", "sm64ds", "viper", "worms"]
         require(len(tiles) == 9, f"Collection must contain exactly nine tiles, found {len(tiles)}")
         for group_class, keys, title_id, title in (
             ("released-mosaic", expected_tiles[:7], "library-title", "Released Ports"),
@@ -261,8 +261,8 @@ def check_site(directory):
             require("20–25 fps" in text and "lower screen" in text and "ultimate mayhem" in text, "Worms 3D must state its frame rate, lower-screen status and Ultimate Mayhem plans")
         elif key == "dusklight":
             captures = page.with_id("port-captures")
-            require(captures is not None and len([node for node in captures.all() if node.tag == "img" and "v1.0/console-" in node.attrs.get("src", "")]) == 8,
-                    "Twilight Princess 3D needs its eight pictures from the console")
+            require(captures is not None and len([node for node in captures.all() if node.tag == "img" and "v1.0/console-" in node.attrs.get("src", "")]) == 25,
+                    "Twilight Princess 3D needs its 24 pictures from the console and the large one")
             speed = page.with_id("performance")
             require(speed is not None and "new nintendo 3ds" in speed.text().casefold(), "Twilight Princess 3D must name the console of its measurements")
         else:

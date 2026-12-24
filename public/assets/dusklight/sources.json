@@ -54,42 +54,6 @@
       "sha256": "37ab8b5e1a65cac0067c95203f3830a4e2a7e736c59752323c50902a41cb9451"
     },
     {
-      "file": "hyrule.webp",
-      "title": "Hyrule in peace landscape from public original-game gallery",
-      "type": "original-game promotional landscape; not a Dusklight port capture",
-      "source_url": "https://zelda-temple.net/images/igallery/original/1201-1300/HyruleInPeace-1227.jpg",
-      "source_page": "https://zelda-temple.net/media-and-downloads/official-artwork/the-legend-of-zelda-twilight-princess",
-      "dimensions": [
-        1024,
-        576
-      ],
-      "original_dimensions": [
-        1024,
-        576
-      ],
-      "processing": "WebP delivery encoding, original dimensions and transparency preserved; no generative alterations",
-      "bytes": 114994,
-      "sha256": "cc4d91b8cadfe75eccd6ed83d06898e658f0fdace3dc5ac81dd5cacc2a94f455"
-    },
-    {
-      "file": "twilight-story.webp",
-      "title": "Link and cloaked Zelda original illustration",
-      "type": "original promotional illustration; optional alternative to landscape",
-      "source_url": "https://zelda-temple.net/images/igallery/original/1301-1400/Twilight_Princess_Artwork-1326.jpg",
-      "source_page": "https://zelda-temple.net/media-and-downloads/official-artwork/the-legend-of-zelda-twilight-princess",
-      "dimensions": [
-        1088,
-        1500
-      ],
-      "original_dimensions": [
-        1088,
-        1500
-      ],
-      "processing": "WebP delivery encoding, original dimensions and transparency preserved; no generative alterations",
-      "bytes": 221862,
-      "sha256": "82cc4f9214cc7b1dd22a595f053153a5cc060913d79e81d6a0104e991e73727f"
-    },
-    {
       "file": "manual-cover.webp",
       "title": "Original GameCube Twilight Princess booklet cover",
       "type": "unaltered scan including EmuMovies scan watermark",
@@ -163,11 +127,6 @@
       "processing": "One eye of a stereoscopic picture from the tests of the 3D, by EstebanPdN. Lossless WebP; no scaling or retouching."
     },
     {
-      "file": "v1.0/bow-aiming-bottom.webp",
-      "title": "Twilight Princess 3D v1.0: Aiming the bow in first person; lower screen, 320 × 240",
-      "processing": "Native-resolution capture of v1.0 in the Azahar emulator, by EstebanPdN. Lossless WebP; no scaling or retouching. The FPS counter on the lower screen is the emulator's."
-    },
-    {
       "file": "v1.0/bow-aiming-top.webp",
       "title": "Twilight Princess 3D v1.0: Aiming the bow in first person; top screen, 400 × 240",
       "processing": "Native-resolution capture of v1.0 in the Azahar emulator, by EstebanPdN. Lossless WebP; no scaling or retouching. The FPS counter on the lower screen is the emulator's."
@@ -178,39 +137,119 @@
       "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. Lossless WebP; no scaling or retouching."
     },
     {
-      "file": "v1.0/console-faron-field.webp",
-      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: faron field",
-      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. Lossless WebP; no scaling or retouching."
-    },
-    {
-      "file": "v1.0/console-final-duel.webp",
-      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: final duel",
-      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. Lossless WebP; no scaling or retouching."
-    },
-    {
-      "file": "v1.0/console-hyrule-field-grass.webp",
-      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: hyrule field grass",
-      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. Lossless WebP; no scaling or retouching."
-    },
-    {
       "file": "v1.0/console-lake-hylia.webp",
       "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: lake hylia",
       "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. Lossless WebP; no scaling or retouching."
     },
     {
-      "file": "v1.0/console-ordon-pumpkins.webp",
-      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: ordon pumpkins",
-      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. Lossless WebP; no scaling or retouching."
-    },
-    {
       "file": "v1.0/console-palace-of-twilight.webp",
       "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: palace of twilight",
-      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. Lossless WebP; no scaling or retouching."
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
     },
     {
-      "file": "v1.0/console-snowpeak.webp",
-      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: snowpeak",
-      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. Lossless WebP; no scaling or retouching."
+      "file": "v1.0/console-arbiters-grounds.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: arbiters grounds",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-bridge-of-hylia.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: bridge of hylia",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-castle-in-twilight.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: castle in twilight",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-city-in-the-sky.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: city in the sky",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-eldin-bridge.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: eldin bridge",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-epona.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: epona",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-faron-woods.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: faron woods",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-goron-mines.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: goron mines",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-hidden-village.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: hidden village",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-hyrule-field.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: hyrule field",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-link.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: link",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-midna.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: midna",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-mirror-chamber.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: mirror chamber",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-moonlight-howl.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: moonlight howl",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-ordon-ranch.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: ordon ranch",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-ordon-spring.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: ordon spring",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-ordon-village.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: ordon village",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-sacred-grove.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: sacred grove",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-snowpeak-ruins.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: snowpeak ruins",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-spring-at-night.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: spring at night",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
+    },
+    {
+      "file": "v1.0/console-zoras-river.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: zoras river",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. The black bars of the scene are cropped. Lossless WebP; no scaling or retouching."
     },
     {
       "file": "v1.0/converter-choose.webp",

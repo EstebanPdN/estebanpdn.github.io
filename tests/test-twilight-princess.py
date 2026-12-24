@@ -15,13 +15,12 @@ OLD_ADDRESSES = ('dusklight.html', 'dusklight-beta-01.html', 'dusklight-beta-02.
 
 
 class Page(HTMLParser):
-    """Collect ids, links, the policy and the text inside every table cell."""
+    """Collect ids, links, attributes and the policy."""
 
     def __init__(self, source):
         super().__init__()
-        self.ids, self.links, self.cells, self.attributes = set(), [], [], []
+        self.ids, self.links, self.attributes = set(), [], []
         self.policy = self.refresh = None
-        self.cell = None
         self.feed(source)
 
     def handle_starttag(self, tag, attrs):
@@ -35,17 +34,6 @@ class Page(HTMLParser):
             self.policy = attrs['content']
         if tag == 'meta' and attrs.get('http-equiv') == 'refresh':
             self.refresh = attrs['content']
-        if tag in ('th', 'td'):
-            self.cell = []
-
-    def handle_endtag(self, tag):
-        if tag in ('th', 'td') and self.cell is not None:
-            self.cells.append(''.join(self.cell).strip())
-            self.cell = None
-
-    def handle_data(self, data):
-        if self.cell is not None:
-            self.cell.append(data)
 
 
 def built(name):
@@ -89,34 +77,47 @@ class TwilightPrincessTests(unittest.TestCase):
         self.assertIn('L+R+SELECT', self.source)
         self.assertIn('https://github.com/igawa6/dusklight', self.page.links)
 
-    def test_every_version_has_a_tab_with_the_measured_rooms(self):
-        versions = [version['id'] for version in self.data['versions']]
-        self.assertEqual(versions, ['beta-1', 'beta-2', 'beta-3', 'full-release'])
+    def test_every_version_has_a_tab_and_shares_the_measured_bars(self):
+        versions = self.data['versions']
+        self.assertEqual([version['id'] for version in versions], ['beta-1', 'beta-2', 'beta-3', 'full-release'])
         self.assertEqual(len(self.data['rooms']), 10)
         figure = lambda value: '30' if value == 30 else f'{value:.1f}'
-        for version in self.data['versions']:
+        for version in versions:
             tab = re.search(rf'id="speed-tab-{version["id"]}".*?</button', self.source, re.S)[0]
             self.assertIn(f'>{figure(version["average"])}<', tab)
-            start = self.source.index(f'id="speed-{version["id"]}"')
-            panel = self.source[start:self.source.index('</figure', start)]
-            self.assertEqual([float(value) for value in re.findall(r'--v: ([\d.]+)', panel)], [room[version['id']] for room in self.data['rooms']])
-            self.assertEqual(re.findall(r'<b>([\d.]+)</b', panel), [figure(room[version['id']]) for room in self.data['rooms']])
-            self.assertEqual(panel.count('class="is-slow" style'), sum(room[version['id']] < 20 for room in self.data['rooms']))
-            self.assertIn(f'>{version["slowest_room"]}<', panel)
-            for label, count in (('Rooms under 20 FPS', 'rooms_under_20'), ('Rooms at 30 FPS', 'rooms_at_30')):
-                self.assertIn(f'{label}</dt><dd>{round(100 * version[count] / version["rooms_measured"])}%</dd>', panel)
-
-    def test_table_repeats_the_same_figures(self):
+        panel = self.source[self.source.index('id="speed-panel"'):self.source.index('</section', self.source.index('id="speed-panel"'))]
+        bars = [values.split() for values in re.findall(r'data-values="([^"]+)"', panel)]
+        rooms = [[figure(room[version['id']]) for version in versions] for room in self.data['rooms']]
+        percent = lambda version, count: round(100 * version[count] / version['rooms_measured'])
+        slow = [percent(version, 'rooms_under_20') for version in versions]
+        full = [percent(version, 'rooms_at_30') for version in versions]
+        middle = [100 - low - high for low, high in zip(slow, full)]
+        self.assertEqual(bars, [[str(value) for value in row] for row in (slow, middle, full)] + rooms)
         for room in self.data['rooms']:
-            row = self.page.cells.index(room['room'])
-            self.assertEqual([float(cell) for cell in self.page.cells[row + 1:row + 5]], [room[version['id']] for version in self.data['versions']])
+            self.assertIn(f'>{room["room"]}<', panel)
+        # Without scripts the page shows the full release: every bar at 30, in green.
+        self.assertEqual(re.findall(r'--fps: ([\d.]+)', panel), ['30'] * 10)
+        self.assertEqual(panel.count('class="is-green" style="--fps'), 10)
+
+    def test_sections_follow_the_order_of_the_page(self):
+        order = ['install', 'extractor', 'performance', 'whats-new', 'project-captures', 'project-journal', 'original-hardware', 'project-status', 'questions', 'report']
+        positions = [self.source.index(f'id="{name}"') for name in order]
+        self.assertEqual(positions, sorted(positions))
 
     def test_captures_exist_at_native_size(self):
         pictures = [attrs for tag, attrs in self.page.attributes if tag == 'img' and re.search(r'v1\.0/(?:.*-(?:top|bottom|eye)|console-.*)\.webp', attrs.get('src', ''))]
-        self.assertEqual(len(pictures), 18)
+        console = {attrs['src'] for attrs in pictures if 'console-' in attrs['src']}
+        self.assertEqual(len(console), 24)
         for picture in pictures:
-            self.assertTrue((ROOT / 'public' / picture['src']).is_file(), picture['src'])
-            self.assertEqual((picture['width'], picture['height']), ('320' if '-bottom' in picture['src'] else '400', '240'))
+            file = ROOT / 'public' / picture['src']
+            self.assertTrue(file.is_file(), picture['src'])
+            # Lossless WebP: both sizes minus one, 14 bits each, after the signature.
+            header = file.read_bytes()[:25]
+            self.assertEqual(header[12:16], b'VP8L', picture['src'])
+            bits = int.from_bytes(header[21:25], 'little')
+            size = ((bits & 0x3FFF) + 1, (bits >> 14 & 0x3FFF) + 1)
+            self.assertEqual(size, (int(picture['width']), int(picture['height'])), picture['src'])
+            self.assertEqual(size[0], 320 if '-bottom' in picture['src'] else 400)
 
     def test_old_addresses_open_the_game_page(self):
         for name in OLD_ADDRESSES:

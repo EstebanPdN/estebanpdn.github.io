@@ -83,7 +83,7 @@ const consoleMedia = {
   dusklight: {
     name: 'Twilight Princess 3D',
     platform: 'GAMECUBE → NEW NINTENDO 3DS',
-    description: '30 FPS in every room.\nHyrule in 3D, in your hands.',
+    description: 'Hyrule in 3D,\nin your hands.',
     logo: ['logos/twilight-princess-3d-outline.webp', 1200, 828, '0 0 1200 828'],
     // Azahar recording of v1.0: Hyrule Field on top, the lower-screen map below.
     top: [

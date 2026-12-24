@@ -2,7 +2,8 @@
 
 ## Unreleased
 
-- Twilight Princess 3D v1.0: the DuskLight page is written again under its new name and address (`twilight-princess-3d.html`), with the official logo, stereoscopic 3D with an eye-swap switch, gyroscope aiming, the three pages of the lower screen, captures from a real console, the v1.0 installation with Forge 3DS Converter 2.0 and the road from Beta 01. The old DuskLight addresses lead to it and keep their section anchors.
+- Twilight Princess 3D v1.0: the DuskLight page is written again under its new name and address (`twilight-princess-3d.html`), with the official logo, stereoscopic 3D with an eye-swap switch, gyroscope aiming, the three pages of the lower screen, a gallery of 24 captures from a real console, one performance chart that moves from version to version, the v1.0 installation with Forge 3DS Converter 2.0 and the road from Beta 01. The old DuskLight addresses lead to it and keep their section anchors.
+- Collection: the released ports follow their numbers, 01 to 07, on cards of even proportions with the logo of each game as its title. The styles of the earlier mosaics are gone.
 - Twilight Princess 3D: a performance section with one tab per version (Beta 1, Beta 2, Beta 3 and the full release) for the ten places that struggled the most, a table with all four and the share of rooms under 20 FPS and at 30 FPS. The figures live in `public/data/twilight-princess-3d-fps.json`, and the tests compare the page with them.
 - Homepage: Twilight Princess 3D opens Released Ports and Completed ports, with a new clip of Hyrule Field on both screens and the logo outlined so that it reads on the light theme.
 - forge.store 1.8: refresh the catalog snapshot and the store QR; Twilight Princess 3D v1.0 replaces DuskLight in the interactive store.
