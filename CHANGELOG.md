@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Twilight Princess 3D v1.0: the DuskLight page is written again under its new name and address (`twilight-princess-3d.html`), with the official logo, stereoscopic 3D with an eye-swap switch, gyroscope aiming, the three pages of the lower screen, captures from a real console, the v1.0 installation with Forge 3DS Converter 2.0 and the road from Beta 01. The old DuskLight addresses lead to it and keep their section anchors.
+- Twilight Princess 3D: a performance section with one tab per version (Beta 1, Beta 2, Beta 3 and the full release) for the ten places that struggled the most, a table with all four and the share of rooms under 20 FPS and at 30 FPS. The figures live in `public/data/twilight-princess-3d-fps.json`, and the tests compare the page with them.
+- Homepage: Twilight Princess 3D opens Released Ports and Completed ports, with a new clip of Hyrule Field on both screens and the logo outlined so that it reads on the light theme.
+- Tab groups can crossfade their panels with `data-tab-pages`, and the build reads its controller list before Prettier can make the standard input non-blocking.
+
 - Starwing v2.0: the page, homepage card and release label point to v2.0; it now runs on Old 3DS, Old 3DS XL and 2DS, stereoscopic 3D is no longer experimental, Auto Save is on by default (Y resumes), menus use A/B, forge.store is an install option and the START + SELECT hardware test joins the diagnostics. The superseded v1.2-E3 pre-release is no longer listed.
 - forge.store 1.7: refresh the catalog snapshot (Starwing v2.0, Silent Hill v0.9.5.1, Celeste v1.5.7 and the apps the store lists today), the store QR, the Download mode feature and a question about files already on the SD card.
 - Refresh the community snapshot from the public feeds.

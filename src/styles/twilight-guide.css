@@ -1,0 +1,577 @@
+.beta-page {
+  --beta-gold: #e0c581;
+  --beta-cream: #f2e6bf;
+  --beta-text: #d5d1bb;
+  --beta-muted: #a69f85;
+  --beta-ember: #f0a35a;
+  --beta-teal: #79d0bf;
+  --beta-line: #ad9c5e59;
+  --beta-ease: cubic-bezier(0.22, 0.68, 0.24, 1);
+  max-width: 1480px;
+  margin: auto;
+  font-variant-numeric: lining-nums;
+  padding: 0 clamp(14px, 4vw, 46px) 72px;
+  color: #e9e5d2;
+}
+
+/* Sections */
+.beta-card {
+  position: relative;
+  margin-top: 22px;
+  padding: clamp(22px, 4vw, 44px);
+  background:
+    radial-gradient(90% 60% at 100% 0%, #e0c5810d, transparent 60%),
+    linear-gradient(140deg, #273127, #182019);
+  border: 1px solid #555944;
+  border-top: 2px solid #a58b52;
+  border-radius: 3px;
+  box-shadow: 0 10px 30px #0004;
+}
+.beta-section-mark {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  font:
+    bold 11px/1.5 'DM Sans',
+    Arial,
+    sans-serif;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--beta-gold);
+}
+.beta-section-mark span {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  margin-right: 4px;
+  font:
+    700 13px/1 'DM Sans',
+    Arial,
+    sans-serif;
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: 0;
+}
+.beta-section-mark span::before {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border: 1px solid #e0c58199;
+  background: #e0c58112;
+  transform: rotate(45deg);
+}
+.beta-card h2 {
+  color: var(--beta-cream);
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 600;
+  line-height: 1.1;
+  margin-bottom: 13px;
+}
+.beta-card p,
+.beta-guide,
+.beta-card form {
+  font:
+    16px/1.55 'DM Sans',
+    Arial,
+    sans-serif;
+}
+.beta-card p,
+.guide-steps {
+  color: var(--beta-text);
+}
+.beta-card .twilight-button {
+  margin-top: 0;
+  font-size: 14px;
+  gap: 16px;
+}
+.beta-card code {
+  color: var(--beta-cream);
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+/* Installation */
+.beta-install {
+  display: grid;
+  gap: clamp(22px, 4vw, 48px);
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+}
+.beta-install-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+.beta-qr-frame {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 16px 16px 12px;
+  border: 1px solid #e0c58166;
+  background: #0f1511;
+}
+.beta-qr-frame::before,
+.beta-qr-frame::after {
+  content: '';
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border: 2px solid var(--beta-gold);
+  pointer-events: none;
+}
+.beta-qr-frame::before {
+  top: -5px;
+  left: -5px;
+  border-right: 0;
+  border-bottom: 0;
+}
+.beta-qr-frame::after {
+  right: -5px;
+  bottom: -5px;
+  border-left: 0;
+  border-top: 0;
+}
+.beta-qr {
+  width: min(100%, 236px);
+  image-rendering: pixelated;
+  background: #fff;
+}
+.beta-qr-frame figcaption {
+  font:
+    bold 10px/1.5 'DM Sans',
+    Arial,
+    sans-serif;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--beta-muted);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .beta-qr-frame {
+    animation: qr-glow 3.6s ease-in-out infinite alternate;
+  }
+}
+@keyframes qr-glow {
+  from {
+    box-shadow: 0 0 0 #e0c58100;
+  }
+  to {
+    box-shadow: 0 0 28px #e0c58133;
+  }
+}
+
+/* Extractor guide */
+.beta-guide {
+  border-top: 1px solid #ad9c5e65;
+  margin-top: 22px;
+}
+.guide-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding-block: 18px;
+}
+.guide-heading,
+.guide-step h4 {
+  font:
+    600 27px/1.15 Twilight Serif,
+    Georgia,
+    serif;
+  color: #fff0c9;
+  margin: 0;
+}
+.guide-step h4 {
+  margin-bottom: 10px;
+}
+.beta-card .guide-step-number {
+  margin-bottom: 4px;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--beta-gold);
+}
+.guide-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.guide-step {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: clamp(16px, 3vw, 32px);
+  align-items: center;
+  padding: clamp(14px, 3vw, 28px);
+  border: 1px solid #80806380;
+  background: linear-gradient(160deg, #18201a, #121813);
+}
+.guide-step:not([hidden]) + .guide-step:not([hidden]) {
+  margin-top: 12px;
+}
+.guide-step img {
+  width: 100%;
+  aspect-ratio: 1060 / 960;
+  object-fit: contain;
+  border: 1px solid #ad9c5e65;
+  border-radius: 6px;
+  background: #151b17;
+  box-shadow: 0 12px 30px #0006;
+}
+.guide-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 16px;
+}
+.guide-dots {
+  position: relative;
+  display: flex;
+  gap: 34px;
+}
+.guide-rail {
+  position: absolute;
+  z-index: 0;
+  top: 50%;
+  left: 22px;
+  right: 22px;
+  height: 2px;
+  translate: 0 -50%;
+  background: #ad9c5e40;
+}
+.guide-rail span {
+  display: block;
+  height: 100%;
+  width: calc(var(--guide-progress, 0) * 100%);
+  background: linear-gradient(90deg, #bdae70, var(--beta-gold));
+  box-shadow: 0 0 10px #e0c58166;
+  transition: width 0.45s var(--beta-ease);
+}
+.guide-controls button {
+  position: relative;
+  z-index: 1;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #151c16;
+  border: 1px solid #ad9c5e85;
+  color: #ffe6ad;
+  font-size: 17px;
+  transition:
+    background-color 180ms,
+    border-color 180ms,
+    color 180ms,
+    opacity 180ms,
+    box-shadow 240ms,
+    transform 200ms var(--beta-ease);
+}
+.guide-controls button[aria-current='step'] {
+  background: var(--beta-gold);
+  border-color: var(--beta-gold);
+  color: #151c16;
+  box-shadow: 0 0 0 4px #e0c58126;
+  transform: scale(1.08);
+}
+.guide-controls button:not([aria-disabled='true'], [aria-current]):hover {
+  background: #2a2a1c;
+  border-color: var(--beta-gold);
+  transform: translateY(-2px);
+}
+.guide-controls button:not([aria-disabled='true']):active {
+  transform: scale(0.94);
+}
+.guide-controls button[aria-disabled='true'] {
+  opacity: 0.45;
+  cursor: default;
+}
+
+/* Send a dump */
+.beta-report {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  gap: clamp(20px, 4vw, 56px);
+}
+.beta-report form {
+  margin: 0;
+}
+.beta-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.beta-report label {
+  display: grid;
+  gap: 7px;
+  margin-bottom: 16px;
+  color: var(--beta-cream);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.beta-report :is(input:not([type='checkbox']), select, textarea) {
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: 10px 13px;
+  border: 1px solid #ad9c5e66;
+  border-radius: 3px;
+  background: #101611;
+  color: var(--beta-cream);
+  font:
+    400 16px/1.45 'DM Sans',
+    Arial,
+    sans-serif;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.25s,
+    background 0.2s;
+}
+.beta-report :is(input:not([type='checkbox']), select, textarea):hover {
+  border-color: #ad9c5ea6;
+}
+.beta-report :is(input:not([type='checkbox']), select, textarea):focus {
+  border-color: var(--beta-gold);
+  background: #131b15;
+  box-shadow: 0 0 0 3px #e0c58129;
+}
+.beta-report :is(input, select, textarea):focus-visible {
+  outline: 2px solid #b5d5bb;
+  outline-offset: 2px;
+}
+.beta-report ::placeholder {
+  color: #8d8a78;
+}
+.beta-file input {
+  border-style: dashed !important;
+  cursor: pointer;
+}
+.beta-file input::file-selector-button {
+  margin-right: 14px;
+  padding: 7px 14px;
+  border: 1px solid #d3c17c;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #d8c784, #bdae70);
+  color: #1c211c;
+  font:
+    700 13px/1.3 'DM Sans',
+    Arial,
+    sans-serif;
+  cursor: pointer;
+  transition: filter 0.2s;
+}
+.beta-file input:hover::file-selector-button {
+  filter: brightness(1.08);
+}
+.beta-report .beta-hint {
+  margin: -8px 0 16px;
+  font-size: 14px;
+  color: var(--beta-muted);
+}
+.beta-report .beta-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0 0 20px;
+  font-weight: 400;
+  color: var(--beta-text);
+}
+.beta-consent input {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin-top: 3px;
+  accent-color: #dfc887;
+}
+.beta-report button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+.beta-report form[data-state='sending'] button {
+  background-image: repeating-linear-gradient(-45deg, #bdae70 0 12px, #d3c17c 12px 24px);
+  background-size: 34px 34px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .beta-report form[data-state='sending'] button {
+    animation: dump-stripes 0.8s linear infinite;
+  }
+}
+@keyframes dump-stripes {
+  to {
+    background-position: 34px 0;
+  }
+}
+.beta-report progress {
+  appearance: none;
+  -webkit-appearance: none;
+  display: block;
+  width: 100%;
+  height: 8px;
+  margin-top: 16px;
+  border: 0;
+  border-radius: 99px;
+  overflow: hidden;
+  background: #0d120f;
+  box-shadow: inset 0 0 0 1px #ad9c5e40;
+}
+.beta-report progress::-webkit-progress-bar {
+  background: transparent;
+}
+.beta-report progress::-webkit-progress-value {
+  border-radius: 99px;
+  background: linear-gradient(90deg, #bdae70, var(--beta-gold), #b5d5bb);
+  transition: width 0.2s;
+}
+.beta-report progress::-moz-progress-bar {
+  border-radius: 99px;
+  background: linear-gradient(90deg, #bdae70, var(--beta-gold), #b5d5bb);
+}
+.beta-report .beta-status:not(:empty) {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 14px;
+  padding: 10px 14px;
+  border-left: 3px solid var(--beta-gold);
+  background: #e0c5810f;
+  overflow-wrap: anywhere;
+}
+.beta-report .beta-status:not(:empty)::before {
+  content: '…';
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #e0c58133;
+  color: var(--beta-gold);
+  font-weight: 700;
+  line-height: 1;
+}
+.beta-report form[data-state='done'] .beta-status {
+  border-left-color: #b5d5bb;
+  background: #b5d5bb14;
+  color: #dbeedd;
+}
+.beta-report form[data-state='done'] .beta-status::before {
+  content: '✓';
+  background: #b5d5bb33;
+  color: #b5d5bb;
+}
+.beta-report .beta-status[data-error] {
+  border-left-color: #f0a35a;
+  background: #f0a35a14;
+  color: #ffd3b2;
+}
+.beta-report .beta-status[data-error]::before {
+  content: '!';
+  background: #f0a35a33;
+  color: #ffd3b2;
+}
+
+.fps-report {
+  --fps-scale: 30;
+}
+
+.fps-report li:nth-child(5) {
+  --i: 4;
+}
+.fps-report li:nth-child(6) {
+  --i: 5;
+}
+.fps-report li:nth-child(7) {
+  --i: 6;
+}
+.fps-report li:nth-child(8) {
+  --i: 7;
+}
+.fps-report li:nth-child(9) {
+  --i: 8;
+}
+.fps-report li:nth-child(10) {
+  --i: 9;
+}
+
+/* The old DuskLight and public beta addresses */
+.beta-moved {
+  display: grid;
+  min-height: 60vh;
+  align-content: center;
+}
+.beta-moved h1 {
+  margin-bottom: 12px;
+  font-size: clamp(34px, 5vw, 52px);
+  font-weight: 500;
+  line-height: 1.1;
+  color: #fff2cf;
+}
+.beta-moved .twilight-button {
+  margin-top: 22px;
+}
+
+@media (max-width: 760px) {
+  .guide-step,
+  .beta-report {
+    grid-template-columns: 1fr;
+  }
+  .beta-install {
+    grid-template-columns: 1fr;
+  }
+  .beta-qr-frame {
+    justify-self: center;
+  }
+}
+@media (max-width: 700px) {
+  .beta-fields {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+@media (max-width: 600px) {
+  .beta-qr {
+    width: min(100%, 210px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .guide-controls button,
+  .guide-rail span {
+    transition: none;
+  }
+}
+
+.beta-install-note {
+  margin-top: 12px;
+  font-size: 15px !important;
+  color: var(--beta-muted) !important;
+}
+
+/* Wide screens: use the width instead of one long column. Installation sits
+   beside the guide for the game data. */
+@media (min-width: 1200px) {
+  .beta-page {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    column-gap: 22px;
+    align-items: stretch;
+  }
+  .beta-page > * {
+    grid-column: 1 / -1;
+  }
+  .beta-page > .beta-install {
+    grid-column: 1;
+    grid-template-columns: 1fr;
+    align-content: space-evenly;
+  }
+  .beta-page > .beta-extractor {
+    grid-column: 2;
+  }
+  .beta-install .beta-qr-frame {
+    justify-self: center;
+  }
+}

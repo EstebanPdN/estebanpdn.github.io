@@ -5,7 +5,10 @@ import { join } from 'node:path';
 import { parse } from 'acorn';
 import { format, resolveConfig } from 'prettier';
 
-const specification = JSON.parse(readFileSync(0, 'utf8'));
+// Prettier can leave stdin in non-blocking mode, where a synchronous read fails with EAGAIN.
+let input = '';
+for await (const chunk of process.stdin.setEncoding('utf8')) input += chunk;
+const specification = JSON.parse(input);
 const options = await resolveConfig(fileURLToPath(new URL('../.prettierrc.json', import.meta.url)));
 const controllers = join(specification.directory, 'page-controllers');
 mkdirSync(controllers, { recursive: true });

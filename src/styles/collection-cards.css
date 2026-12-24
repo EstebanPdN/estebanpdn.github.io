@@ -29,7 +29,8 @@
 }
 #dual .development-mosaic {
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-template-rows: repeat(2, 320px);
+  grid-template-rows: none;
+  grid-auto-rows: 320px;
   gap: 20px;
 }
 #dual .game-channel {
@@ -368,12 +369,6 @@
     padding: 14px 17px;
   }
 }
-@media (min-width: 1001px) and (max-width: 1200px) {
-  #dual .development-mosaic {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: repeat(2, 320px);
-  }
-}
 @media (min-width: 681px) and (max-width: 820px) {
   #dual .released-mosaic,
   #dual .development-mosaic {
@@ -671,7 +666,7 @@
   }
 }
 
-/* Six released ports fill three even rows; the three in development lead with Dusklight. */
-#dual .development-mosaic .game-dusklight {
+/* Twilight Princess 3D leads the released ports; the other six fill three even rows. */
+#dual .released-mosaic .game-dusklight {
   grid-column: 1 / -1;
 }

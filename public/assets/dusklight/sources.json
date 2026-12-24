@@ -1,6 +1,6 @@
 {
-  "project": "Dusklight page visual references",
-  "status": "Integrated into the Dusklight page and Forge collection card",
+  "project": "Twilight Princess 3D page visual references",
+  "status": "Integrated into the Twilight Princess 3D page and Forge collection card",
   "license": "Original Nintendo copyrighted promotional artwork and booklet scans. Not public domain and no open redistribution license asserted. Use as attributed editorial game/project reference. Source-gallery availability does not imply an open license.",
   "manual": {
     "title": "The Legend of Zelda: Twilight Princess - Nintendo GameCube instruction booklet",
@@ -17,18 +17,6 @@
     "local_library_correction": "dusklight-twilight-princess-35.pdf is GameCube console manual; -36.pdf is Wii U Twilight Princess HD manual, not original GameCube TP booklet."
   },
   "assets": [
-    {
-      "file": "public-beta-01-qr.png",
-      "title": "DuskLight Public Beta 01 installer QR",
-      "source_url": "https://files.catbox.moe/q7h4fu.cia",
-      "processing": "Generated locally with qrencode from the direct CIA download URL."
-    },
-    {
-      "file": "public-beta-02-qr.png",
-      "title": "DuskLight Public Beta 02 installer QR",
-      "source_url": "https://github.com/EstebanPdN/dusklight-3ds/releases/download/beta-02/DuskLight-Public-Beta-02.cia",
-      "processing": "Supplied by EstebanPdN with the Public Beta 02 build. Encodes the direct CIA download URL; verified pixel-identical to qrencode output for that URL (level L, 8 px modules, 2-module margin)."
-    },
     {
       "file": "wolf-midna.webp",
       "title": "Wolf Link and Midna original promotional artwork",
@@ -165,105 +153,150 @@
       "purpose": "Collection card backdrop only; original-game promotional art, not a Dusklight port capture"
     },
     {
-      "file": "converter-choose-iso.webp",
-      "title": "DuskLight port on the Forge 3DS Converter ISO picker",
-      "processing": "WebP from an existing local screenshot of the desktop app."
+      "file": "v1.0/3d-forest-temple-left-eye.webp",
+      "title": "Twilight Princess 3D v1.0: Forest Temple, picture for the left eye",
+      "processing": "One eye of a stereoscopic picture from the tests of the 3D, by EstebanPdN. Lossless WebP; no scaling or retouching."
     },
     {
-      "file": "converter-ready.webp",
-      "title": "Forge 3DS Converter completion screen",
-      "processing": "WebP from a browser capture of the desktop renderer with a sample completion event."
+      "file": "v1.0/3d-forest-temple-right-eye.webp",
+      "title": "Twilight Princess 3D v1.0: Forest Temple, picture for the right eye",
+      "processing": "One eye of a stereoscopic picture from the tests of the 3D, by EstebanPdN. Lossless WebP; no scaling or retouching."
     },
     {
-      "file": "converter-sd-folder.webp",
-      "title": "Example DuskLight folder on an SD card",
-      "processing": "WebP screenshot of a sample folder view showing the exact installation path."
+      "file": "v1.0/bow-aiming-bottom.webp",
+      "title": "Twilight Princess 3D v1.0: Aiming the bow in first person; lower screen, 320 × 240",
+      "processing": "Native-resolution capture of v1.0 in the Azahar emulator, by EstebanPdN. Lossless WebP; no scaling or retouching. The FPS counter on the lower screen is the emulator's."
     },
     {
-      "file": "beta-03/title-top.webp",
-      "title": "Dusklight Public Beta 03 — Title screen (top) and Press any button screen (bottom); top screen, 400 × 240",
-      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+      "file": "v1.0/bow-aiming-top.webp",
+      "title": "Twilight Princess 3D v1.0: Aiming the bow in first person; top screen, 400 × 240",
+      "processing": "Native-resolution capture of v1.0 in the Azahar emulator, by EstebanPdN. Lossless WebP; no scaling or retouching. The FPS counter on the lower screen is the emulator's."
     },
     {
-      "file": "beta-03/title-bottom.webp",
-      "title": "Dusklight Public Beta 03 — Title screen (top) and Press any button screen (bottom); lower screen, 320 × 240",
-      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+      "file": "v1.0/console-castle-town.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: castle town",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. Lossless WebP; no scaling or retouching."
     },
     {
-      "file": "beta-03/snowpeak-ruins-top.webp",
-      "title": "Dusklight Public Beta 03 — Snowpeak Ruins (D_MN11) with the lower-screen Map tab; top screen, 400 × 240",
-      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+      "file": "v1.0/console-faron-field.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: faron field",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. Lossless WebP; no scaling or retouching."
     },
     {
-      "file": "beta-03/snowpeak-ruins-bottom.webp",
-      "title": "Dusklight Public Beta 03 — Snowpeak Ruins (D_MN11) with the lower-screen Map tab; lower screen, 320 × 240",
-      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+      "file": "v1.0/console-final-duel.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: final duel",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. Lossless WebP; no scaling or retouching."
     },
     {
-      "file": "beta-03/death-mountain-top.webp",
-      "title": "Dusklight Public Beta 03 — Death Mountain (F_SP110) with the lower-screen Map tab; top screen, 400 × 240",
-      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+      "file": "v1.0/console-hyrule-field-grass.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: hyrule field grass",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. Lossless WebP; no scaling or retouching."
     },
     {
-      "file": "beta-03/death-mountain-bottom.webp",
-      "title": "Dusklight Public Beta 03 — Death Mountain (F_SP110) with the lower-screen Map tab; lower screen, 320 × 240",
-      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+      "file": "v1.0/console-lake-hylia.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: lake hylia",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. Lossless WebP; no scaling or retouching."
     },
     {
-      "file": "beta-03/collection-top.webp",
-      "title": "Dusklight Public Beta 03 — Death Mountain (F_SP110) with the lower-screen Collection tab; top screen, 400 × 240",
-      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+      "file": "v1.0/console-ordon-pumpkins.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: ordon pumpkins",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. Lossless WebP; no scaling or retouching."
     },
     {
-      "file": "beta-03/collection-bottom.webp",
-      "title": "Dusklight Public Beta 03 — Death Mountain (F_SP110) with the lower-screen Collection tab; lower screen, 320 × 240",
-      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+      "file": "v1.0/console-palace-of-twilight.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: palace of twilight",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. Lossless WebP; no scaling or retouching."
     },
     {
-      "file": "beta-03/hyrule-field-twilight-top.webp",
-      "title": "Dusklight Public Beta 03 — Twilit Hyrule Field (F_SP121) battle with the lower-screen Items tab; top screen, 400 × 240",
-      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+      "file": "v1.0/console-snowpeak.webp",
+      "title": "Twilight Princess 3D v1.0 on a New Nintendo 3DS: snowpeak",
+      "processing": "Frame buffer of the top screen saved by a real New Nintendo 3DS during the tests of v1.0, by EstebanPdN. Lossless WebP; no scaling or retouching."
     },
     {
-      "file": "beta-03/hyrule-field-twilight-bottom.webp",
-      "title": "Dusklight Public Beta 03 — Twilit Hyrule Field (F_SP121) battle with the lower-screen Items tab; lower screen, 320 × 240",
-      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+      "file": "v1.0/converter-choose.webp",
+      "title": "Forge 3DS Converter 2.0, ISO picker",
+      "processing": "WebP from a browser capture of the interface of the desktop app."
     },
     {
-      "file": "beta-03/snowpeak-top.webp",
-      "title": "Dusklight Public Beta 03 — Wolf Link on Snowpeak (F_SP114) with the lower-screen Map tab; top screen, 400 × 240",
-      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+      "file": "v1.0/converter-ready.webp",
+      "title": "Forge 3DS Converter 2.0, finished conversion",
+      "processing": "WebP from a browser capture of the interface of the desktop app with a sample completion event."
     },
     {
-      "file": "beta-03/snowpeak-bottom.webp",
-      "title": "Dusklight Public Beta 03 — Wolf Link on Snowpeak (F_SP114) with the lower-screen Map tab; lower screen, 320 × 240",
-      "processing": "Native-resolution frame from a Dusklight Public Beta 03 recording in the Azahar emulator (EstebanPdN's own build and save). Exported losslessly to WebP; no scaling or retouching. The lower-screen FPS counter reflects the emulator, not a New Nintendo 3DS."
+      "file": "v1.0/converter-sd-folder.webp",
+      "title": "Example zeldatp folder on an SD card",
+      "processing": "Drawn for the guide in a browser; shows the exact installation path."
     },
     {
-      "file": "public-beta-03-qr.png",
-      "title": "FBI installation QR for the Dusklight Public Beta 03 CIA",
-      "source_url": "https://github.com/EstebanPdN/dusklight-3ds/releases/download/beta-03/QR-beta-03-github.png",
-      "processing": "Downloaded unchanged from the beta-03 GitHub release; encodes the release CIA URL."
+      "file": "v1.0/hyrule-field-collection-bottom.webp",
+      "title": "Twilight Princess 3D v1.0: Hyrule Field on Epona, Collection page; lower screen, 320 × 240",
+      "processing": "Native-resolution capture of v1.0 in the Azahar emulator, by EstebanPdN. Lossless WebP; no scaling or retouching. The FPS counter on the lower screen is the emulator's."
     },
     {
-      "file": "../captures/dusklight/public-beta-03-death-mountain.mp4",
-      "title": "Dusklight Public Beta 03 homepage clip: Death Mountain, both screens side by side",
-      "processing": "10-second H.264 excerpt of EstebanPdN's Azahar recording of Public Beta 03, chosen where the emulator's lower-screen counter stays at 27-31 FPS; top 400 × 240 and lower 320 × 240 screens joined at native size, no audio."
+      "file": "v1.0/hyrule-field-collection-top.webp",
+      "title": "Twilight Princess 3D v1.0: Hyrule Field on Epona, Collection page; top screen, 400 × 240",
+      "processing": "Native-resolution capture of v1.0 in the Azahar emulator, by EstebanPdN. Lossless WebP; no scaling or retouching. The FPS counter on the lower screen is the emulator's."
     },
     {
-      "file": "../captures/dusklight/public-beta-03-death-mountain.webp",
-      "title": "Poster frame for the Dusklight Public Beta 03 homepage clip",
-      "processing": "Frame 1 s into the clip, WebP quality 90."
+      "file": "v1.0/hyrule-field-items-bottom.webp",
+      "title": "Twilight Princess 3D v1.0: Hyrule Field on Epona, Items page; lower screen, 320 × 240",
+      "processing": "Native-resolution capture of v1.0 in the Azahar emulator, by EstebanPdN. Lossless WebP; no scaling or retouching. The FPS counter on the lower screen is the emulator's."
     },
     {
-      "file": "../captures/dusklight/public-beta-03-death-mountain-top.mp4",
-      "title": "Dusklight Public Beta 03 homepage clip, top screen, 400 × 240",
-      "processing": "Cropped from the joined homepage clip for phones; H.264, no audio, square pixels."
+      "file": "v1.0/hyrule-field-items-top.webp",
+      "title": "Twilight Princess 3D v1.0: Hyrule Field on Epona, Items page; top screen, 400 × 240",
+      "processing": "Native-resolution capture of v1.0 in the Azahar emulator, by EstebanPdN. Lossless WebP; no scaling or retouching. The FPS counter on the lower screen is the emulator's."
     },
     {
-      "file": "../captures/dusklight/public-beta-03-death-mountain-bottom.mp4",
-      "title": "Dusklight Public Beta 03 homepage clip, lower screen, 320 × 240",
-      "processing": "Cropped from the joined homepage clip for phones; H.264, no audio, square pixels."
+      "file": "v1.0/hyrule-field-map-bottom.webp",
+      "title": "Twilight Princess 3D v1.0: Hyrule Field on Epona, Map page; lower screen, 320 × 240",
+      "processing": "Native-resolution capture of v1.0 in the Azahar emulator, by EstebanPdN. Lossless WebP; no scaling or retouching. The FPS counter on the lower screen is the emulator's."
+    },
+    {
+      "file": "v1.0/hyrule-field-map-top.webp",
+      "title": "Twilight Princess 3D v1.0: Hyrule Field on Epona, Map page; top screen, 400 × 240",
+      "processing": "Native-resolution capture of v1.0 in the Azahar emulator, by EstebanPdN. Lossless WebP; no scaling or retouching. The FPS counter on the lower screen is the emulator's."
+    },
+    {
+      "file": "v1.0/qr.png",
+      "title": "FBI installation QR for the Twilight Princess 3D v1.0 CIA",
+      "source_url": "https://github.com/EstebanPdN/twilight-princess-3d/releases/download/v1.0/Twilight-Princess-3D-v1.0.cia",
+      "processing": "Generated locally; the same picture as QR-v1.0-github.png of the v1.0 GitHub release. Encodes the direct CIA download URL."
+    },
+    {
+      "file": "../captures/dusklight/v1-hyrule-field.mp4",
+      "title": "Twilight Princess 3D v1.0 homepage clip: Link and Epona chased across Hyrule Field, both screens side by side",
+      "processing": "9-second H.264 recording of v1.0 in the Azahar emulator, by EstebanPdN; top 400 × 240 and lower 320 × 240 screens joined at native size, no audio."
+    },
+    {
+      "file": "../captures/dusklight/v1-hyrule-field.webp",
+      "title": "Twilight Princess 3D v1.0 poster frame for the homepage clip",
+      "processing": "Frame 5 s into the clip, WebP quality 90."
+    },
+    {
+      "file": "../captures/dusklight/v1-hyrule-field-top.mp4",
+      "title": "Twilight Princess 3D v1.0 homepage clip, top screen, 400 × 240",
+      "processing": "Same recording for phones; H.264, no audio, square pixels."
+    },
+    {
+      "file": "../captures/dusklight/v1-hyrule-field-bottom.mp4",
+      "title": "Twilight Princess 3D v1.0 homepage clip, lower screen, 320 × 240",
+      "processing": "Same recording for phones; H.264, no audio, square pixels."
+    },
+    {
+      "file": "../logos/twilight-princess-3d.webp",
+      "title": "Twilight Princess 3D logo",
+      "processing": "Supplied by EstebanPdN; the official logo of this port, laid out like the Twilight Princess HD logo with \"3D\" in its place. 1200 px wide, WebP quality 92, transparency kept."
+    },
+    {
+      "file": "../logos/twilight-princess-3d-outline.webp",
+      "title": "Twilight Princess 3D logo for light backgrounds",
+      "processing": "The same logo with a thin dark outline behind the white lettering, so that it reads on the light theme of the homepage."
+    },
+    {
+      "file": "../logos/twilight-princess-3d-icon.png",
+      "title": "Twilight Princess 3D HOME Menu icon, 48 × 48",
+      "processing": "Supplied by EstebanPdN with the v1.0 build. Unchanged."
     }
   ]
 }

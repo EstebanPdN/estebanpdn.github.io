@@ -20,7 +20,7 @@ PROJECTS = {
     "alttp": ("a-link-to-the-past.html", 100, "zelda-alttp-3ds"),
     "doom": ("legend-of-doom.html", 100, "legend-of-doom-3ds"),
     "starwing": ("star-fox.html", 70, "starwing-3ds"),
-    "dusklight": ("dusklight.html", 60, None),
+    "dusklight": ("twilight-princess-3d.html", 100, None),
     "sm64ds": ("super-mario-64-ds.html", 85, None),
     "viper": ("red-viper-color.html", 50, None),
     "worms": ("worms-3d.html", 70, None),
@@ -146,11 +146,11 @@ def check_site(directory):
     require(index is not None, "Missing index.html")
     if index:
         tiles = [node for node in index.nodes if node.has_class("game-channel")]
-        expected_tiles = ["minish", "doom", "alttp", "kart", "starwing", "sm64ds", "dusklight", "viper", "worms"]
+        expected_tiles = ["dusklight", "minish", "doom", "alttp", "kart", "starwing", "sm64ds", "viper", "worms"]
         require(len(tiles) == 9, f"Collection must contain exactly nine tiles, found {len(tiles)}")
         for group_class, keys, title_id, title in (
-            ("released-mosaic", expected_tiles[:6], "library-title", "Released Ports"),
-            ("development-mosaic", expected_tiles[6:], "development-library-title", "Ports in Development"),
+            ("released-mosaic", expected_tiles[:7], "library-title", "Released Ports"),
+            ("development-mosaic", expected_tiles[7:], "development-library-title", "Ports in Development"),
         ):
             group = next((node for node in index.nodes if node.has_class(group_class)), None)
             links = [node.attrs.get("href") for node in group.all() if node.has_class("game-channel")] if group else []
@@ -168,7 +168,7 @@ def check_site(directory):
             asset_name = "starwing" if key == "starwing" else filename.removesuffix(".html")
             artwork = {"sm64ds": "assets/mario-ds/collection-ds-scene.jpg", "dusklight": "assets/dusklight/collection-amber-twilight.webp", "viper": "assets/red-viper/virtual-boy-tile.png", "worms": "assets/worms/wallpaper.webp"}.get(key, f"assets/artwork/{asset_name}.png")
             # The owner requested a clean alpha variant; its original is retained.
-            logo = {"sm64ds": "assets/logos/super-mario-64-ds-clean.svg", "viper": "assets/red-viper/menu-wordmark.png", "worms": "assets/worms/logo.webp"}.get(key, f"assets/logos/{asset_name}.png")
+            logo = {"sm64ds": "assets/logos/super-mario-64-ds-clean.svg", "viper": "assets/red-viper/menu-wordmark.png", "worms": "assets/worms/logo.webp", "dusklight": "assets/logos/twilight-princess-3d-outline.webp"}.get(key, f"assets/logos/{asset_name}.png")
             require(any(node.has_class("channel-wallpaper") and node.attrs.get("src") == artwork for node in tile.all()), f"Collection {key}: approved artwork changed")
             require(any(node.tag == "image" and node.attrs.get("href") == logo for node in tile.all()), f"Collection {key}: approved logo changed")
         rail = [node.attrs.get("data-console") for node in index.nodes if node.has_class("rail-project")]
@@ -192,7 +192,7 @@ def check_site(directory):
             elif key == "doom":
                 require("future improvements" not in text, "Doom must not imply future improvements")
             elif key == "dusklight":
-                require("public beta 03" in text, "Dusklight must point to Public Beta 03")
+                require("v1.0" in text and "30 fps" in text, "Twilight Princess 3D must show its full release")
             elif key == "sm64ds":
                 require("v1.0" in text and "nintendo ds" in text, "Super Mario 64 DS must show its v1.0 Nintendo DS port")
         require("Check it out!" in index.source, "Approved welcome button text is missing")
@@ -261,9 +261,10 @@ def check_site(directory):
             require("20–25 fps" in text and "lower screen" in text and "ultimate mayhem" in text, "Worms 3D must state its frame rate, lower-screen status and Ultimate Mayhem plans")
         elif key == "dusklight":
             captures = page.with_id("port-captures")
-            require(captures is not None and len([node for node in captures.all() if node.tag == "img" and "beta-03/" in node.attrs.get("src", "")]) == 8,
-                    "Dusklight needs its four Public Beta 03 screen pairs")
-            require(captures is not None and "all tests were done on a new 3ds" in captures.text().casefold(), "Dusklight must identify the system used for performance tests")
+            require(captures is not None and len([node for node in captures.all() if node.tag == "img" and "v1.0/console-" in node.attrs.get("src", "")]) == 8,
+                    "Twilight Princess 3D needs its eight pictures from the console")
+            speed = page.with_id("performance")
+            require(speed is not None and "new nintendo 3ds" in speed.text().casefold(), "Twilight Princess 3D must name the console of its measurements")
         else:
             require("development captures will appear here" in page.root.text().casefold(), f"{filename}: unreleased project needs its forthcoming-captures message")
 
