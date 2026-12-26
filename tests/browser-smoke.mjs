@@ -84,6 +84,21 @@ for (const [engineName, browserType] of [
           assert.ok(aligned, engineName + ' ' + route + ': release controls at ' + width + 'px');
         }
       }
+      if (route === 'the-minish-cap.html') {
+        for (const width of [320, 441, 480]) {
+          await routePage.setViewportSize({ width, height: 850 });
+          const clear = await routePage.evaluate(() => {
+            const bounds = (selector) => document.querySelector(selector).getBoundingClientRect();
+            const art = bounds('.cover-link');
+            return (
+              bounds('.cover-ribbon').bottom <= art.top &&
+              art.right <= bounds('.cover-copy h2').left &&
+              bounds('.cover-link figcaption').bottom <= bounds('.contents').top
+            );
+          });
+          assert.ok(clear, engineName + ': Minish Cap artwork needs space at ' + width + 'px');
+        }
+      }
       assert.deepEqual(
         routeErrors,
         [],
