@@ -98,7 +98,7 @@
   border-radius: 24px;
   background: transparent;
   padding: 10px 22px;
-  color: #829097;
+  color: #566b75;
   font:
     800 15px/1.4 Nunito,
     sans-serif;
@@ -139,7 +139,7 @@
   display: flex;
   align-items: center;
   gap: 4px;
-  color: #63757d;
+  color: #566b75;
   font:
     800 16px/1.4 Nunito,
     sans-serif;
@@ -225,10 +225,11 @@
 }
 .forge-header-band a:focus-visible,
 .forge-header-band button:focus-visible {
-  outline: 3px solid #7ebac7;
+  outline: 3px solid var(--forge-focus, #186577);
   outline-offset: 6px;
 }
 :root[data-theme='dark'] .forge-header-band {
+  --forge-focus: #8fdbe8;
   color: #ededee;
   box-shadow: 0 8px 25px #0002;
 }

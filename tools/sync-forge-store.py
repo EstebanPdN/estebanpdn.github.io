@@ -24,7 +24,6 @@ STORE_REPOSITORY = 'https://github.com/EstebanPdN/forge.store'
 SCREENS = {
     'store-preview.png': 'docs/images/store-preview.png',
     'store-preview-light.png': 'docs/images/store-preview-light.png',
-    'store-qr.png': 'docs/images/forge-store-qr.png',
 }
 
 
@@ -78,7 +77,6 @@ def banner_record(app):
 
 def sync(source):
     catalog = json.loads((source / 'catalog/forge-store.json').read_text())
-    manifest = json.loads((source / 'builds/3ds/manifest.json').read_text())
     apps = [app for app in catalog['apps'] if app['id'] not in EXCLUDED]
     for folder in ('icons', 'banners'):
         if (ASSETS / folder).exists():
@@ -104,7 +102,7 @@ def sync(source):
         shutil.copyfile(source / relative, ASSETS / name)
         files.append({
             'file': name,
-            'title': 'forge.store interface capture' if name != 'store-qr.png' else 'QR code for the forge.store CIA',
+            'title': 'forge.store interface capture',
             'author': 'EstebanPdN',
             'source': f'forge.store repository, {relative}',
             'source_url': STORE_REPOSITORY,
@@ -122,12 +120,6 @@ def sync(source):
         'format': 'portfolio-forge-store/1',
         'catalog_revision': catalog['store'].get('revision'),
         'catalog_updated': catalog['store'].get('updated'),
-        'store': {
-            'version': manifest['version'],
-            'cia_bytes': manifest['files']['forge-store.cia']['bytes'],
-            'repository': STORE_REPOSITORY,
-            'release': f'{STORE_REPOSITORY}/releases/tag/v{manifest["version"]}',
-        },
         'categories': [
             {'id': category['id'], 'label': english(category['label']), 'count': len(records) if category['id'] == 'all' else counts.get(category['id'], 0)}
             for category in catalog['categories']

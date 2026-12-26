@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / 'dist'
 DUMP_ENDPOINT = 'https://estebansforge.estebanpdn.chatgpt.site'
 REPOSITORY = 'https://github.com/EstebanPdN/twilight-princess-3d'
-CIA = REPOSITORY + '/releases/download/v1.0/Twilight-Princess-3D-v1.0.cia'
+CIA = REPOSITORY + '/releases/download/v1.1/Twilight-Princess-3D-v1.1.cia'
 OLD_ADDRESSES = ('dusklight.html', 'dusklight-beta-01.html', 'dusklight-beta-02.html', 'dusklight-beta-03.html')
 
 
@@ -57,9 +57,9 @@ class TwilightPrincessTests(unittest.TestCase):
                 self.assertNotIn(DUMP_ENDPOINT, Page(file.read_text()).policy or '', file.name)
 
     def test_downloads_and_install_qr(self):
-        for link in (CIA, REPOSITORY + '/releases/tag/v1.0', 'https://github.com/EstebanPdN/forge-3ds-converter/releases/latest'):
+        for link in (CIA, REPOSITORY + '/releases/tag/v1.1', 'https://github.com/EstebanPdN/forge-3ds-converter/releases/latest'):
             self.assertIn(link, self.page.links)
-        self.assertIn('assets/dusklight/v1.0/qr.png', self.source)
+        self.assertIn('assets/dusklight/qr-v1.1.png', self.source)
         # The releases of the public betas stay online, and so do their extractors.
         for tag in ('beta-01', 'beta-02', 'beta-03'):
             self.assertIn(f'{REPOSITORY}/releases/tag/{tag}', self.page.links)

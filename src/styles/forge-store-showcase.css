@@ -16,6 +16,8 @@
   --fs-mint: #4f9e86;
   --fs-mint-ink: #2f7a63;
   --fs-mint-soft: #dcefe7;
+  --fs-accent-text: #a44108;
+  --fs-accent-end: #a6320d;
   --fs-forge: #ff8a1f;
   --fs-forge-2: #ff5a2c;
   --fs-forge-soft: #fff0e1;
@@ -27,6 +29,8 @@
   color: var(--fs-ink);
 }
 :root[data-theme='dark'] .fs-theme {
+  --fs-accent-text: var(--fs-forge);
+  --fs-accent-end: var(--fs-forge-2);
   --fs-ink: #eef1f2;
   --fs-ink-soft: #a9b5b9;
   --fs-ink-faint: #6f7b80;
@@ -131,7 +135,7 @@
 }
 .fs-wordmark b {
   font-weight: 700;
-  background: linear-gradient(100deg, var(--fs-forge) 10%, var(--fs-forge-2));
+  background: linear-gradient(100deg, var(--fs-accent-text) 10%, var(--fs-accent-end));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -151,7 +155,7 @@
   padding-bottom: 0.14em;
   margin-bottom: -0.14em;
   font-style: normal;
-  background: linear-gradient(100deg, var(--fs-forge) 10%, var(--fs-forge-2) 90%);
+  background: linear-gradient(100deg, var(--fs-accent-text) 10%, var(--fs-accent-end) 90%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -204,7 +208,7 @@
 .fs-button.is-primary {
   border-color: transparent;
   background: linear-gradient(100deg, var(--fs-forge), var(--fs-forge-2));
-  color: #fff;
+  color: #221911;
   box-shadow:
     0 1px 0 rgba(255, 255, 255, 0.35) inset,
     0 10px 22px rgba(255, 106, 40, 0.3);
@@ -222,7 +226,7 @@
   transform: translateX(3px);
 }
 .fs-button:focus-visible {
-  outline: 3px solid var(--fs-sky);
+  outline: 3px solid var(--fs-ink);
   outline-offset: 4px;
 }
 .fs-button:active {

@@ -10,7 +10,7 @@
       content="#090607" />
     <meta
       name="description"
-      content="Red Viper Color brings Virtual Boy color packs and automatic color to Nintendo 3DS. An experimental project based on Red Viper and VBoyColor, at 50% development." />
+      content="Download the Red Viper Color beta for Nintendo 3DS. Play Virtual Boy games with hand-painted palettes and automatic color." />
     <title>Red Viper Color · Esteban’s Forge</title>
 
     <link rel="stylesheet" href="forge-header.css" /><link
@@ -56,17 +56,17 @@
               ><span class="vb-led" aria-hidden="true"></span> IN DEVELOPMENT / 50%</p
             >
             <h1 id="project-title"
-              >Born in red.<br /><span>Reimagined<br />in color.</span></h1
+              >Virtual Boy<br /><span>in full<br />color.</span></h1
             >
             <!-- port-release: viper -->
 
             <p class="vb-hero-intro"
-              >Red Viper Color brings hand-painted packs and automatic color to the Virtual Boy
-              emulator for Nintendo 3DS.</p
+              >Play your Virtual Boy games in 3D. Red Viper Color fills in the tiles that palette
+              artists haven’t painted yet.</p
             >
             <div class="vb-actions"
               ><a class="vb-button" href="#viper-gallery">View the gallery ↓</a
-              ><a class="vb-text-link" href="#viper-origins">Meet its foundations</a></div
+              ><a class="vb-text-link" href="#viper-origins">Project credits</a></div
             > </div
           ><figure class="vb-brand-panel"
             ><div class="vb-brand-screen"
@@ -88,7 +88,7 @@
           ><span>VIRTUAL BOY ROOTS<br /><b>NINTENDO 3DS DESTINATION</b></span
           ><span class="vb-spectrum" aria-label="Color palette"
             ><i></i><i></i><i></i><i></i><i></i><i></i></span
-          ><span>DEVELOPMENT<br /><b>50% / THE JOURNEY CONTINUES</b></span></div
+          ><span>DEVELOPMENT<br /><b>50% / PUBLIC BETA</b></span></div
         >
       </section>
 
@@ -405,13 +405,18 @@
 
       <section class="vb-chapter vb-progress" id="viper-progress" aria-labelledby="progress-title">
         <div
-          ><p class="vb-file">04 / THE NEXT CHAPTER</p
-          ><h2 id="progress-title">Still finding<br />its colors.</h2
+          ><p class="vb-file" id="install">04 / PUBLIC BETA 01</p
+          ><h2 id="progress-title">Install the beta</h2
           ><p
-            >The color integration is taking shape. The next steps are visual checks across more
-            scenes, followed by testing on Nintendo 3DS hardware.</p
-          ><a class="vb-text-link" href="index.html#progress"
-            >Follow the Forge projects <span aria-hidden="true">→</span></a
+            ><strong>The CIA replaces Red Viper on the HOME Menu.</strong> To keep both, put the
+            3DSX in <code>/3ds/red-viper-color/</code> and open it with the Homebrew Launcher.</p
+          ><p
+            >Put your own ROMs in <code>/vb/</code>. For painted palettes, copy the SD pack’s
+            <code>red-viper-color</code> folder to the root of the SD card.</p
+          ><a
+            class="vb-button"
+            href="https://github.com/EstebanPdN/red-viper-color-3ds/releases/tag/beta-01"
+            >Download beta-01 <span aria-hidden="true">→</span></a
           ></div
         ><div class="vb-progress-display"
           ><span>DEVELOPMENT / ESTEBAN’S PROJECT STATUS</span><strong>50<span>%</span></strong
@@ -423,35 +428,32 @@
             aria-valuemin="0"
             aria-valuemax="100"
             ><span style="width:50%"></span></div
-          ><p>IN DEVELOPMENT / UNRELEASED</p></div
+          ><p>PUBLIC BETA 01</p></div
         >
       </section>
       <section class="vb-chapter vb-faq" aria-labelledby="vb-faq-title"
         ><header class="vb-chapter-heading"
-          ><span>05 / QUESTIONS & ANSWERS</span
-          ><h2 id="vb-faq-title">Before you look inside.</h2></header
+          ><span>05 / QUESTIONS & ANSWERS</span><h2 id="vb-faq-title">Playing in color</h2></header
         ><details
           ><summary>How does the color mode work?</summary
           ><p
-            >A compatible pack supplies its painted colors. Auto fills the remaining parts, or
-            colors the scene when a compatible pack is missing. The setting can be saved per game or
-            globally.</p
+            >Full Color uses painted palettes where available and colors the rest automatically.
+            Switch back to Single Color in Settings → Image and Color.</p
           ></details
         ><details
           ><summary>Do all games use the same palette?</summary
           ><p
-            >No. Packs are matched to the game’s identity, while Auto interprets its scene. A
-            missing or incompatible pack falls back to Auto; each game and scene still needs its own
-            visual review.</p
+            >No. Each pack matches a specific game. If there’s no match, the emulator picks the
+            colors automatically.</p
           ></details
         ><details
-          ><summary>Can I download Red Viper Color yet?</summary
+          ><summary>What should I expect from the beta?</summary
           ><p
-            >It remains an experimental project in development. Follow the Forge updates for a
-            future release and hardware-testing news.</p
+            >Busy scenes can slow down in Full Color, and some tiles may look wrong. When reporting
+            a problem, include the game, your console model and the color mode.</p
           ></details
-        ><a class="vb-button" href="index.html#info"
-          >Stay close to the Forge <span aria-hidden="true">→</span></a
+        ><a class="vb-button" href="https://github.com/EstebanPdN/red-viper-color-3ds/issues"
+          >Report a problem <span aria-hidden="true">→</span></a
         ></section
       >
       <footer class="vb-footer"

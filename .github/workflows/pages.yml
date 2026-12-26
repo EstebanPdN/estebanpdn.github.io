@@ -40,19 +40,14 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg
 
-      - name: Check generated records and formatting
-        run: |
-          npm run provenance:check
-          npm run format:check
+      - name: Check formatting
+        run: npm run format:check
 
-      - name: Run unit and integrity checks
+      - name: Verify provenance, build and test the site
         run: npm test
 
       - name: Install the browsers for route checks
         run: npx playwright install --with-deps chromium webkit
-
-      - name: Build the static site
-        run: npm run build
 
       - name: Check rendered routes and navigation
         run: npm run test:browser

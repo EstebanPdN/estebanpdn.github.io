@@ -297,6 +297,10 @@
   grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
   gap: clamp(20px, 4vw, 56px);
 }
+.beta-report #open-report[hidden],
+.beta-report form[hidden] {
+  display: none;
+}
 .beta-report form {
   margin: 0;
 }

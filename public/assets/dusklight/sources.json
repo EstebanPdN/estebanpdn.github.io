@@ -336,6 +336,14 @@
       "file": "../logos/twilight-princess-3d-icon.png",
       "title": "Twilight Princess 3D HOME Menu icon, 48 × 48",
       "processing": "Supplied by EstebanPdN with the v1.0 build. Unchanged."
+    },
+    {
+      "file": "qr-v1.1.png",
+      "title": "FBI installation QR for the Twilight Princess 3D v1.1 CIA",
+      "author": "EstebanPdN",
+      "source_url": "https://github.com/EstebanPdN/twilight-princess-3d/releases/download/v1.1/QR-v1.1-github.png",
+      "processing": "Unmodified release asset. Encodes the direct CIA download URL.",
+      "sha256": "76769caa3abb793625ec75d3d927d98ac6bc5c338cc72c58965cc758ef590cf5"
     }
   ]
 }

@@ -64,6 +64,62 @@ for (const [engineName, browserType] of [
       await routePage.close();
     }
 
+    // Use the same tab throughout, including a return from a project page.
+    const collection = await context.newPage();
+    const errorsOnMobile = [];
+    collection.on('pageerror', (error) => errorsOnMobile.push(error.message));
+    await collection.setViewportSize({ width: 375, height: 812 });
+    await collection.goto(server.url + 'index.html#collection', { waitUntil: 'networkidle' });
+    await collection.locator('html.stage-ready').waitFor({ state: 'attached' });
+    assert.equal(
+      await collection.locator('.console-screen-surface video').count(),
+      0,
+      'Reduced motion uses stills',
+    );
+    const rail = collection.locator('.rail-project');
+    assert.equal(await rail.count(), 6);
+    for (const button of await rail.all()) {
+      await button.press('Enter');
+      const key = await button.getAttribute('data-console');
+      await collection.locator('#dual[data-game="' + key + '"]').waitFor({ state: 'attached' });
+      assert.equal(await button.getAttribute('aria-pressed'), 'true');
+      assert.equal(await collection.locator('.console-screen-surface video').count(), 0);
+    }
+    await collection.locator('.game-channel.game-dusklight').press('Enter');
+    await collection.locator('#open-report').waitFor({ state: 'visible' });
+    assert.equal(await collection.locator('#beta-report').isVisible(), false);
+    await collection.goBack();
+    await collection.waitForURL('**/index.html#collection');
+    await collection.locator('a[href="forge-store.html"]').first().press('Enter');
+    await collection.locator('#store-search').waitFor({ state: 'visible' });
+    for (const width of [360, 768, 1280]) {
+      await collection.setViewportSize({ width, height: 812 });
+      await collection.evaluate(
+        () =>
+          new Promise((resolve) =>
+            requestAnimationFrame(() => requestAnimationFrame(() => resolve())),
+          ),
+      );
+      assert.ok(
+        await collection.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1),
+        engineName + ' store overflow at ' + width,
+      );
+    }
+    const search = collection.locator('#store-search');
+    await search.fill('  TWILIGHT  ');
+    assert.equal(await collection.locator('.store-app:not([hidden])').count(), 1);
+    await search.fill('missing-title-000');
+    assert.equal(await collection.locator('#store-empty').isVisible(), true);
+    await search.fill('');
+    assert.equal(await collection.locator('#store-empty').isVisible(), false);
+    await collection.goto(server.url + 'twilight-princess-3d.html#report', {
+      waitUntil: 'networkidle',
+    });
+    assert.equal(await collection.locator('#beta-report').isVisible(), true);
+    assert.equal(await collection.locator('#open-report').isVisible(), false);
+    assert.deepEqual(errorsOnMobile, []);
+    await collection.close();
+
     if (engineName === 'Chromium') {
       const page = await context.newPage();
       const errors = [];

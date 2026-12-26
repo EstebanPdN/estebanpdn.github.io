@@ -608,7 +608,7 @@
 /* From beta to release */
 .tp-releases {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 0;
   margin: 6px 2% 20px;
   padding: 0;
@@ -691,8 +691,6 @@
 @media (max-width: 1000px) {
   .tp-releases {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .tp-releases {
     row-gap: 34px;
   }
 }

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "project": "Esteban’s Forge · v1.0.0",
   "generatedBy": "tools/build-provenance.mjs",
-  "assetFileCount": 568,
+  "assetFileCount": 587,
   "counts": {
-    "context-only-permission-not-established": 121,
+    "context-only-permission-not-established": 216,
     "license-named-in-source-record-recheck-rights-holder": 7,
-    "source-and-permission-not-documented": 176,
-    "source-recorded-permission-not-established": 264
+    "source-and-permission-not-documented": 82,
+    "source-recorded-permission-not-established": 282
   },
   "reviewScope": "This inventory records bundled evidence and file hashes. It does not independently verify copyright ownership, the continued availability of source pages, or permissions beyond the terms recorded in source manifests.",
   "attributionNotice": "A credit or source link does not by itself grant permission to copy, adapt, or redistribute a work. Unknown permissions remain unknown.",
@@ -847,210 +847,509 @@
       "path": "public/assets/captures/a-link-to-the-past/01-title.webp",
       "bytes": 85470,
       "sha256": "d89cad2dd437d1328597f7c891e392d14d9b19093304fa41e174862acc1524dc",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/02-zelda-call.webp",
       "bytes": 54850,
       "sha256": "3982fb441d1710d22a6f30b57f5cf93fe50a24439c5af8739e731d1bc1895b6d",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/03-light-world.webp",
       "bytes": 83036,
       "sha256": "fa154d8ccc7177145c433ff647be62fee433bca937fe85d17ca5abc75059fc36",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/04-sanctuary.webp",
       "bytes": 58870,
       "sha256": "35445fcd47ce6ca03ed1af0676b855762942004f3435509d1012800104fea6a1",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/05-hyrule-castle.webp",
       "bytes": 51932,
       "sha256": "e80ad5a52f76c42288f2d9a559a2edbdc1b54d43575b513ec82acee17b8d551f",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/06-eastern-palace.webp",
       "bytes": 67128,
       "sha256": "0cdca718f55138d728db9149bd32a3bdc55826f9538ab23ac1aa3d6c6c3fd324",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/07-tower-of-hera.webp",
       "bytes": 67282,
       "sha256": "b8e87f28eb20bbaf3cececc9849302239ff8ddffd71641ee90a090a3fb4c3bb6",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/08-pyramid.webp",
       "bytes": 90138,
       "sha256": "26f212f2989fb1edc9a9b574ecb7ad96fa2b9a6fa1edd72c53811da2f8865e4b",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/09-dark-world.webp",
       "bytes": 78070,
       "sha256": "fb66e7c4f83e9f8570a6d501649c65415bec0b1f5a8e6a93af7dd0c4ae979ca3",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/10-palace-of-darkness.webp",
       "bytes": 78632,
       "sha256": "1045304fe5a834e93707236493381c77a68d22288de8fc5183cec646316f0740",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/11-skull-woods.webp",
       "bytes": 77156,
       "sha256": "0e746f6698a548b435adef4edc6483f18af7cc1cbadd9f08b72806d4f75d04f3",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/12-thieves-town.webp",
       "bytes": 75348,
       "sha256": "67f3f1fe9e7a5fb676eed11891a5dbe0abf7bebc0e3ac1af31faf4e5a4e19619",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/13-ice-palace.webp",
       "bytes": 73696,
       "sha256": "6a56131c4b835079b9c5cf91c094d4413af02b15f5f85a6fbaa3cb5c995ecc35",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/14-misery-mire.webp",
       "bytes": 71170,
       "sha256": "a7052d5e24d0fd8d2dc629e1009020434effa3f1ad226a84a76418015505ccc2",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/15-desert-palace.webp",
       "bytes": 49234,
       "sha256": "95ea3ce23a0a4d2097440e7f6b8dc9998c3ad45d111c9e4a7b3d795b460bf662",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/16-inventory.webp",
       "bytes": 10534,
       "sha256": "aacb8c4186462fdc4a5ca71be5fb5fe799b4216c22776f9529d57f70e213b371",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/17-mods.webp",
       "bytes": 31880,
       "sha256": "3df34af59a9a13b57545c2ce17f8f56a04e11f40adb03609d3a3db1a783ccc2f",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/18-quality-of-life.webp",
       "bytes": 25722,
       "sha256": "62d317d7cf43b788beb4bbdc222643ac60f460063312d64b4c005d6379cf62d8",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/19-randomizer.webp",
       "bytes": 137792,
       "sha256": "f46d8fc1097a54e7407b77bade00d355f35f20d2ca4daaf631555f64d53b8eb5",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/20-gear.webp",
       "bytes": 254786,
       "sha256": "44656b8ee6b865a8f86333d68bd933c6cedc71877aecc87360039735a0612902",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/a-link-to-the-past/v4-ice-bottom.mp4",
+      "bytes": 30328,
+      "sha256": "72c1eca3b890d6d4f2a6da281a5997ba2593b10b5c7adc19a7044af5b1cbfc01",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "path",
+          "field": "files.8.file",
+          "details": {
+            "file": "a-link-to-the-past/v4-ice-bottom.mp4",
+            "title": "Ice Palace — bottom screen",
+            "author": "EstebanPdN",
+            "source": "a-link-to-the-past/v4-ice-palace.mp4",
+            "processing": "Silent 30 fps edit starting at 1.35 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/v4-ice-palace-poster.webp",
       "bytes": 73212,
       "sha256": "07a8759a83e616893df311159edb225445d8735127939cfb47754d71a944a72c",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/v4-ice-palace.mp4",
       "bytes": 347894,
       "sha256": "661e972cb724066a2e121bcff1679f81f3229a82ee221b91fc699b0df9063025",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/a-link-to-the-past/v4-ice-top.mp4",
+      "bytes": 110929,
+      "sha256": "cbe7debb92dfa5e3377191cc777fb683d404d731404b44bdc100ad6acc4cb0dc",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "path",
+          "field": "files.7.file",
+          "details": {
+            "file": "a-link-to-the-past/v4-ice-top.mp4",
+            "title": "Ice Palace — top screen",
+            "author": "EstebanPdN",
+            "source": "a-link-to-the-past/v4-ice-palace.mp4",
+            "processing": "Silent 30 fps edit starting at 1.35 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/a-link-to-the-past/v4-ice.webp",
+      "bytes": 51970,
+      "sha256": "6c7a2abf4cb9e3bc1844780e75d4c253cdc2aa64992bf8f0358042206504aad7",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "path",
+          "field": "files.6.file",
+          "details": {
+            "file": "a-link-to-the-past/v4-ice.webp",
+            "title": "Ice Palace — still",
+            "author": "EstebanPdN",
+            "source": "a-link-to-the-past/v4-ice-palace.mp4",
+            "processing": "Silent 30 fps edit starting at 1.35 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/v4-light-world-bottom.mp4",
       "bytes": 168322,
       "sha256": "af54f120203213db3561db26b08c82f56e4b3c2e1e9837f3e3a74eb4b4da0687",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/v4-light-world-top.mp4",
       "bytes": 440983,
       "sha256": "1af4666966cb5e01475efd36f68e22c9711207a20193c5c4a02ae6c532eb7236",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/v4-light-world.webp",
       "bytes": 80612,
       "sha256": "b1d5cc814c1bdf495e87d9f9b8ae91dcdf372fcd27d169720fd6aed50cdcec33",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/v4-mods-poster.webp",
       "bytes": 79504,
       "sha256": "d9c0100a187ad5da8b4b203baafd7b76349f0fc9fb9fac58e427c9b4737b1972",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/v4-mods.mp4",
       "bytes": 724530,
       "sha256": "9909fb0b2fde8e120c7ee408b3062e9a83027cd1b40f0d5f88a030e42145cfa3",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/v4-randomizer-poster.webp",
       "bytes": 41944,
       "sha256": "f3610412bc95356ea7048c1e777209fec0ef8f2f1a1d354a2cfaaedf1ab9aab2",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/a-link-to-the-past/v4-randomizer.mp4",
       "bytes": 207575,
       "sha256": "c342c54f8ed795a900c166534fe54abf38f3d42f0542cb379137ea692e0cdde3",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/dusklight/v1-hyrule-field-bottom.mp4",
       "bytes": 51788,
       "sha256": "3e15689a6382c899eca58f9aa0169aa30b0d0eacaac492a72b9dbcec0c4351da",
       "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        },
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
@@ -1070,6 +1369,13 @@
       "sha256": "28814a4c5e0834b3c5f1dfdd2e639aeaf39dc57c962f2965f54cd8ca8b1e5a46",
       "evidence": [
         {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        },
+        {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
           "field": "assets.44.file",
@@ -1087,6 +1393,13 @@
       "bytes": 811321,
       "sha256": "9232776cf8966e1695857ba502e3e692a12f9d407edfbdfdc12b406a50f0cc76",
       "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        },
         {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
@@ -1106,6 +1419,13 @@
       "sha256": "b5d16616ec1cd198c63ad3498bd21c89b2b5bbefaa5e4e2f65844cbeb1f558a5",
       "evidence": [
         {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        },
+        {
           "record": "public/assets/dusklight/sources.json",
           "match": "path",
           "field": "assets.43.file",
@@ -1119,459 +1439,1294 @@
       "permissionStatus": "source-recorded-permission-not-established"
     },
     {
+      "path": "public/assets/captures/dusklight/v1-inventory-bottom.mp4",
+      "bytes": 101545,
+      "sha256": "169acbdbefc62532da6d611da167fe136abd85ad1fad6b79820852753c588f66",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "path",
+          "field": "files.14.file",
+          "details": {
+            "file": "dusklight/v1-inventory-bottom.mp4",
+            "title": "Map and inventory — bottom screen",
+            "author": "EstebanPdN",
+            "source": "Twilight Princess 3D v1.0 trailer, native touch sequence at 30 fps",
+            "processing": "Silent 30 fps edit starting at 1.4 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/dusklight/v1-inventory-top.mp4",
+      "bytes": 1052734,
+      "sha256": "c2104b1d7d1e22ff886f7a83dc51c821cd8104ce05e3f7e17aa79cede496a9a4",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "path",
+          "field": "files.13.file",
+          "details": {
+            "file": "dusklight/v1-inventory-top.mp4",
+            "title": "Map and inventory — top screen",
+            "author": "EstebanPdN",
+            "source": "Twilight Princess 3D v1.0 trailer, native touch sequence at 30 fps",
+            "processing": "Silent 30 fps edit starting at 1.4 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/dusklight/v1-inventory.webp",
+      "bytes": 51850,
+      "sha256": "52a63f2c3451119ed5d2e607ab7e32211a472275a25afa40b184e95212875078",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "path",
+          "field": "files.12.file",
+          "details": {
+            "file": "dusklight/v1-inventory.webp",
+            "title": "Map and inventory — still",
+            "author": "EstebanPdN",
+            "source": "Twilight Princess 3D v1.0 trailer, native touch sequence at 30 fps",
+            "processing": "Silent 30 fps edit starting at 1.4 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
       "path": "public/assets/captures/legend-of-doom/01-title.webp",
       "bytes": 38274,
       "sha256": "d5773b95d0332e6f2f23297a15e4eea4fd734a4a8a7855295b1fc6b11ab9a325",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/legend-of-doom/02-main-menu.webp",
       "bytes": 163054,
       "sha256": "8f1fe29634ae44c3680f5b6d8ec1b16464f4d429f9e882aabf4a492633335a9c",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/legend-of-doom/03-hyrule-exploration.mp4",
       "bytes": 125163,
       "sha256": "3021452fcae3a750dfa9868198b69809292e2cb58ddb90c1d4a657122f73f3d0",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/legend-of-doom/03-hyrule.webp",
       "bytes": 25746,
       "sha256": "555d72e1de5a7d7547da0929302316fb77a5bfc62154cbd103c5bea3e2a80703",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/legend-of-doom/04-sword-cave.mp4",
       "bytes": 433147,
       "sha256": "a7bb960f0c68227c561ac9b0082ba0cc2e21b8c7a2a1be896d5036f1da542282",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/legend-of-doom/04-sword-cave.webp",
       "bytes": 11110,
       "sha256": "ce4a06aee567d080d4759e9b82c41aeef4d290cb2345a387d73c8ee45660c0b9",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/legend-of-doom/05-forest-enemy-bottom.mp4",
       "bytes": 143330,
       "sha256": "4256ecfbe3b3505259abacd69a9e630c2a29670ea3ad0c4909050f35d6f701c1",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/legend-of-doom/05-forest-enemy-top.mp4",
       "bytes": 219076,
       "sha256": "5ad3709a6083ea69fa8a32959231d42aef4f483eb46e9007dd4c77806acce911",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/legend-of-doom/05-forest-enemy.mp4",
       "bytes": 381595,
       "sha256": "befe09a1ac6eb816888ecb7777d9626e38b455b8b95bdfa6d2b667b6ee159fc0",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/legend-of-doom/05-forest-enemy.webp",
       "bytes": 15742,
       "sha256": "002ac27bd35c3027fbcc237a39012c4bdd3871ae74479b82f192a4930749a441",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/legend-of-doom/06-options.webp",
       "bytes": 165208,
       "sha256": "861da8ce37b8a96267bdec84483b63bb7a6930bea54d58b4cea5c43682b541d4",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/legend-of-doom/07-display-settings.webp",
       "bytes": 163146,
       "sha256": "967f5a1ec26a5cf0d690127cdaa30a0c5debed3a0801f3ba3033b00f8f7147ee",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/legend-of-doom/08-controller.webp",
       "bytes": 164268,
       "sha256": "4973c0854328ba50591d40e6f7907c11149e5cf948e7ad3fc37484e796b4efd6",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/legend-of-doom/09-controls.webp",
       "bytes": 163322,
       "sha256": "10845e3e6ca250f0794ef7c747fb89338399a26fdc4076005e5d9a0ed8cd5857",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/legend-of-doom/10-load-game.webp",
       "bytes": 47604,
       "sha256": "409d069dcc828c04d5c765b435802a928f1914decaf2fef6757054a31c51fd66",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/legend-of-doom/11-automap.webp",
       "bytes": 5476,
       "sha256": "ba0ace1c580b2a87dbde6a4ebdc578e1e5f2c5c5798493ac0a054b1f56233235",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/legend-of-doom/12-pause.webp",
       "bytes": 4830,
       "sha256": "c18b1922c1de25aaf04ca600a2eb8c08f6b69da6b4b93925115ae555a01725fc",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/legend-of-doom/sword-cave-bottom.mp4",
+      "bytes": 32037,
+      "sha256": "34d11afaa74f4a02621e102d0b2eb3e882aeb674078eff07cc1460df499feab7",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "path",
+          "field": "files.17.file",
+          "details": {
+            "file": "legend-of-doom/sword-cave-bottom.mp4",
+            "title": "The sword cave — bottom screen",
+            "author": "EstebanPdN",
+            "source": "legend-of-doom/04-sword-cave.mp4",
+            "processing": "Silent 30 fps edit starting at 1 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/legend-of-doom/sword-cave-top.mp4",
+      "bytes": 75003,
+      "sha256": "36d47cf88ee53019a6933b40bcd4173cea9c822cb327f8ea4315220a0b5e1af8",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "path",
+          "field": "files.16.file",
+          "details": {
+            "file": "legend-of-doom/sword-cave-top.mp4",
+            "title": "The sword cave — top screen",
+            "author": "EstebanPdN",
+            "source": "legend-of-doom/04-sword-cave.mp4",
+            "processing": "Silent 30 fps edit starting at 1 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/legend-of-doom/sword-cave.webp",
+      "bytes": 12484,
+      "sha256": "dcb3f0d57f7d3c27a2165f6ef3ab78d8611bfb8b813d8b68086cb19db9d1277e",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "path",
+          "field": "files.15.file",
+          "details": {
+            "file": "legend-of-doom/sword-cave.webp",
+            "title": "The sword cave — still",
+            "author": "EstebanPdN",
+            "source": "legend-of-doom/04-sword-cave.mp4",
+            "processing": "Silent 30 fps edit starting at 1 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
     },
     {
       "path": "public/assets/captures/mario-kart-64/01-title.webp",
       "bytes": 171520,
       "sha256": "282a4d9439f3e7889cf5a8db9dc8c5e2e317fdd80c6954a288475fec0ffaaa8c",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/mario-kart-64/02-mode-selection.webp",
       "bytes": 96654,
       "sha256": "3cb8eaeaab25bb1387df358eff9b609481c992b28eae57a6f1a7ff915ddad514",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/mario-kart-64/03-characters.webp",
       "bytes": 108042,
       "sha256": "bc96ac65caee2cdd92f252520aea0516cbc4fcf992f3576f8bbff02bdfa5d59e",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/mario-kart-64/04-cup-course-select.webp",
       "bytes": 103430,
       "sha256": "c3222cfd160c3ab2d651b3954390b80bdf530ad356016e8eb79b78873e583987",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/mario-kart-64/05-luigi-raceway.mp4",
       "bytes": 112803,
       "sha256": "d0e0d6eb9ac5fd46740a1dfbb846436788e24736674e839fd305d6ff7525ecf7",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/mario-kart-64/05-luigi-raceway.webp",
       "bytes": 86716,
       "sha256": "22709bc02b027fda83056a08666aab244f02ae65f6e77d75df0ff4f96e57e8e3",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/mario-kart-64/06-koopa-troopa-beach.mp4",
       "bytes": 345846,
       "sha256": "21017957a51182596f72286830011861c796593990d1babb595afe99d6529e2e",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/mario-kart-64/06-koopa-troopa-beach.webp",
       "bytes": 97368,
       "sha256": "da3da579b01a1844a93f23b0bdbafbc0c8000cf8fa22d25df0eba1c43ff9e5ff",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/mario-kart-64/10-rainbow-road.mp4",
       "bytes": 524447,
       "sha256": "ff9104c6924162d114ccba7e64f476effca0186db995970dcc0e7fb9d3d68fd2",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/mario-kart-64/10-rainbow-road.webp",
       "bytes": 61236,
       "sha256": "89875648605a281ece8826518d43307232b6c0c03aba4d41a922d862a3ff8bf1",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/mario-kart-64/11-pause.webp",
       "bytes": 74086,
       "sha256": "d39e71cc92bcc1871747e024ef3d0c1633d295d4be551f054e8b97435a61d7a4",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/mario-kart-64/12-display-options.webp",
       "bytes": 73826,
       "sha256": "aeebee4551abbf9f1008ff5023d84e52ad761cffcb875b16c873f9d7501ca9f7",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/mario-kart-64/v2-luigi-raceway-bottom.mp4",
       "bytes": 242650,
       "sha256": "06e69f984b6e3c85cae488416b7429d07351ca5b8a1223cda8405743d44a1d5c",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/mario-kart-64/v2-luigi-raceway-top.mp4",
       "bytes": 1775402,
       "sha256": "7b1408ccce7d9723e7f7e0d4de09004418b01b5096e2dafbd64ef6d1c460848e",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/mario-kart-64/v2-luigi-raceway.webp",
       "bytes": 43248,
       "sha256": "8ec4e576e2ba2079442f705650572e1ac197206c13216a0ad7543d377788f67c",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/mario-kart-64/v2-turbo-bottom.mp4",
+      "bytes": 126647,
+      "sha256": "13e1bb702fa0ee542eef20552ee93bb3494779d19ac2e716fa00260fe16fe43d",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "path",
+          "field": "files.2.file",
+          "details": {
+            "file": "mario-kart-64/v2-turbo-bottom.mp4",
+            "title": "Drifting at Mario Raceway — bottom screen",
+            "author": "EstebanPdN",
+            "source": "Mario Kart 64 v2.0 trailer, 5_turbo_top / 5_turbo_bot",
+            "processing": "Silent 30 fps edit starting at 8.5 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/mario-kart-64/v2-turbo-top.mp4",
+      "bytes": 1702893,
+      "sha256": "af10195f5baf3b82c3de7e50dc224daa9360a8a8dffdf3c705c321c512620bea",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "path",
+          "field": "files.1.file",
+          "details": {
+            "file": "mario-kart-64/v2-turbo-top.mp4",
+            "title": "Drifting at Mario Raceway — top screen",
+            "author": "EstebanPdN",
+            "source": "Mario Kart 64 v2.0 trailer, 5_turbo_top / 5_turbo_bot",
+            "processing": "Silent 30 fps edit starting at 8.5 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/mario-kart-64/v2-turbo.webp",
+      "bytes": 39554,
+      "sha256": "eea2db57122f9a4de52735035d8abdf263ba8b7da8fe61205b547d4297e7376b",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "path",
+          "field": "files.0.file",
+          "details": {
+            "file": "mario-kart-64/v2-turbo.webp",
+            "title": "Drifting at Mario Raceway — still",
+            "author": "EstebanPdN",
+            "source": "Mario Kart 64 v2.0 trailer, 5_turbo_top / 5_turbo_bot",
+            "processing": "Silent 30 fps edit starting at 8.5 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/sources.json",
+      "bytes": 8130,
+      "sha256": "b876b9cb6ef70c6243a5b75c7f0facd43ea36f5e3172a04fce79dfc4f0ba5e83",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/star-fox/01-title.webp",
       "bytes": 4450,
       "sha256": "710abe9d309f0f7290e64db0ab2257dc9c267440d523509c7984d2fcc84bf2f8",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/star-fox/02-controls.webp",
       "bytes": 2494,
       "sha256": "48e6325daac30d7ec065d90bc6d1f0427f48074de683541b58c7b9325efae59e",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/star-fox/03-display-options.webp",
       "bytes": 2756,
       "sha256": "8721ef16622919e2d8fd8e374b321e651fd40806707fac56520a03e197684d6b",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/star-fox/04-training.mp4",
       "bytes": 570637,
       "sha256": "b0d52475c21575f8d58a5ddfc351e285e5192793ed520e8d746eef82e5c57866",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/star-fox/04-training.webp",
       "bytes": 7884,
       "sha256": "432d4ecdb6fe39dcf2a3ff5fda14895eb65ede9381a8c04679d3adbc455231b9",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/star-fox/05-lylat-map.webp",
       "bytes": 7124,
       "sha256": "2efad02cf3fc777f470e1b802c1be24f682115b891d42fd4a6741297c6461ce3",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/star-fox/06-corneria.webp",
       "bytes": 4060,
       "sha256": "ce34b8b07098e7498b2c69597eb1fcef57d4162ce74384623490b81ee9464b6c",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/star-fox/07-corneria-city-bottom.mp4",
       "bytes": 70845,
       "sha256": "f1d941c0534a12deee5776fa66c010789e02b7efe4c9615f34e20fc875e965e6",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/star-fox/07-corneria-city-top.mp4",
       "bytes": 342844,
       "sha256": "85ec190c339648bf5f4cc75edbd77f315bdce24addb05caf7ad070d5ef814ce7",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/star-fox/07-corneria-city.mp4",
       "bytes": 452151,
       "sha256": "35ceef3cf212f6cbfb98b0b2b7fc3c5e65cf4160dea910ae189c677efb24aed0",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/star-fox/07-corneria-city.webp",
       "bytes": 4834,
       "sha256": "7de87f165a6c755756c6a1157021db040ae2ddb6b3aa127fd030bc288e3c70ee",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/star-fox/08-pause.webp",
       "bytes": 3520,
       "sha256": "545b8edce22042ddf3c419d81f0dd24a387b76ce186c1a6fff253d3f2dc3fbf3",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/star-fox/09-asteroids.mp4",
       "bytes": 291586,
       "sha256": "4cdb8ed180cb6978d7bf552bffd22d56d6d432709c317e02893a950399aec242",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/star-fox/09-asteroids.webp",
       "bytes": 4010,
       "sha256": "18c7a5f2c240fbacd6b5fce6851fea33268825df5dc8349555195ba232b4c315",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/star-fox/10-venom.mp4",
       "bytes": 694049,
       "sha256": "dbf26728c3340ea6160ee2691353f0215d721df0331ded132c2fa28873ab9133",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/star-fox/10-venom.webp",
       "bytes": 5792,
       "sha256": "d3c38a2f1d69f7c675a28a23a4757151dd7729535c0a05ae671d2cb88e2db4dd",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/star-fox/11-corneria-combat.webp",
       "bytes": 4124,
       "sha256": "6879d114e2b51823c568f31348874d216652ed0385beb52685d78aee2a18d001",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/star-fox/v2-asteroids-bottom.mp4",
+      "bytes": 12819,
+      "sha256": "ae73f54e6b16ae3515e32238576106e8f8492b799c94f2763a29ea9384a41687",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "path",
+          "field": "files.11.file",
+          "details": {
+            "file": "star-fox/v2-asteroids-bottom.mp4",
+            "title": "Asteroid field — bottom screen",
+            "author": "EstebanPdN",
+            "source": "Starwing v2.0 trailer, native m_aster sequence at 59.83 Hz",
+            "processing": "Silent 30 fps edit starting at 0 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/star-fox/v2-asteroids-top.mp4",
+      "bytes": 404513,
+      "sha256": "0a56c1c8eb1bdf80148f9b72663e30cda9a5a69a523d9b3f23f98bdbe2b03251",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "path",
+          "field": "files.10.file",
+          "details": {
+            "file": "star-fox/v2-asteroids-top.mp4",
+            "title": "Asteroid field — top screen",
+            "author": "EstebanPdN",
+            "source": "Starwing v2.0 trailer, native m_aster sequence at 59.83 Hz",
+            "processing": "Silent 30 fps edit starting at 0 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/star-fox/v2-asteroids.webp",
+      "bytes": 22348,
+      "sha256": "3c704694353e28363194bf18721917959647c2898576262356f98dfba3a2e341",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "path",
+          "field": "files.9.file",
+          "details": {
+            "file": "star-fox/v2-asteroids.webp",
+            "title": "Asteroid field — still",
+            "author": "EstebanPdN",
+            "source": "Starwing v2.0 trailer, native m_aster sequence at 59.83 Hz",
+            "processing": "Silent 30 fps edit starting at 0 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
     },
     {
       "path": "public/assets/captures/the-minish-cap/01-title.webp",
       "bytes": 47654,
       "sha256": "cdc1955c0d86300406d65fde9d99d7966c38d83fe9a98d4a93619b373336fd1e",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/the-minish-cap/02-smith-house.webp",
       "bytes": 20998,
       "sha256": "7905cf659d6381e43a8470720fd8e7df5d213523bfc9c306fd1ab206fa1e2d49",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/the-minish-cap/03-picori-festival.webp",
       "bytes": 28046,
       "sha256": "d2b624d49de66c928270240f58716fdb201d23e7d683cb5dec8bd1ba9c8dec25",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/the-minish-cap/04-minish-woods-bottom.mp4",
       "bytes": 66325,
       "sha256": "c07a242081d6b18a35bc5b94682a200ce515f971e242ef8fefc97a27da0353ae",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/the-minish-cap/04-minish-woods-top.mp4",
       "bytes": 485247,
       "sha256": "56527c2cba31a1221b9769ea80158326ea0e134df6a2573266956be3a0404646",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/the-minish-cap/04-minish-woods.mp4",
       "bytes": 571530,
       "sha256": "8140d5a8b0651d1ab77753b344addc364589e3f198866899da5e46cb2bbb0aa9",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/the-minish-cap/04-minish-woods.webp",
       "bytes": 52332,
       "sha256": "4d1d107d8958033b29669aa6b5b630ad86b0908f113555139c2066bbad045afa",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/the-minish-cap/05-minish-village.webp",
       "bytes": 22994,
       "sha256": "5f9dc392259493dae304ef09871080b3ee5a12b4e82e6522968a9eb87a2e544e",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/the-minish-cap/06-hyrule-castle.webp",
       "bytes": 22702,
       "sha256": "93ffdbe5a2e0388c5a55db347585f1b872185bbb287a88a93394b72a9f2dc028",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/the-minish-cap/07-crenel-cave.mp4",
       "bytes": 227429,
       "sha256": "1f08d0a0790f69cb991b164e12e63f564be2aec8ec460194ec1d5e778c9abfdb",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/the-minish-cap/07-crenel-cave.webp",
       "bytes": 22886,
       "sha256": "20607722a0a8eaa9d1d41278eb349b127fcc4f287fe32aeb972f4b7e9aa7119a",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/the-minish-cap/08-minish-path.webp",
       "bytes": 54558,
       "sha256": "5c863d19ba9385b0666b28176b584005b174cb0d2256e984a5760bc3f88c47a4",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/the-minish-cap/09-inventory.webp",
       "bytes": 51180,
       "sha256": "e6fceb70489efa5bfd300f59a7444616f42629412cfa842935b3ca36fe02f15f",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/the-minish-cap/10-map.webp",
       "bytes": 56398,
       "sha256": "7c79aa35a2c0c36b26b8a942ab70645fab89d1ef55d7c32cd94a2f45c04d921a",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/the-minish-cap/11-castle-garden.webp",
       "bytes": 26698,
       "sha256": "e3876ccc0a40a5f38548af0b48ee48e6882ed45e585bda15c22d577e1edbdf8f",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
     },
     {
       "path": "public/assets/captures/the-minish-cap/12-display-options.webp",
       "bytes": 26160,
       "sha256": "03f957b44fcd4227148aa2c6998a1273d05e70e5d871b25b87e83713ff80334c",
-      "evidence": [],
-      "permissionStatus": "source-and-permission-not-documented"
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted."
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/the-minish-cap/crenel-dig-bottom.mp4",
+      "bytes": 74950,
+      "sha256": "9207d721c4b742add6c072dbb01eac4a74a7d232669423256901b2c4603fad31",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "path",
+          "field": "files.5.file",
+          "details": {
+            "file": "the-minish-cap/crenel-dig-bottom.mp4",
+            "title": "Digging on Mount Crenel — bottom screen",
+            "author": "EstebanPdN",
+            "source": "the-minish-cap/07-crenel-cave.mp4",
+            "processing": "Silent 30 fps edit starting at 1.25 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/the-minish-cap/crenel-dig-top.mp4",
+      "bytes": 140514,
+      "sha256": "0883bf5ab71fe93e3096db8a11e299639cf66ea345e06269496efd308e2a2d90",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "path",
+          "field": "files.4.file",
+          "details": {
+            "file": "the-minish-cap/crenel-dig-top.mp4",
+            "title": "Digging on Mount Crenel — top screen",
+            "author": "EstebanPdN",
+            "source": "the-minish-cap/07-crenel-cave.mp4",
+            "processing": "Silent 30 fps edit starting at 1.25 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/captures/the-minish-cap/crenel-dig.webp",
+      "bytes": 52370,
+      "sha256": "662f09ac281f711bda8706475726b8351feea4c3b14b774b29d022e63f0c90e2",
+      "evidence": [
+        {
+          "record": "public/assets/captures/sources.json",
+          "match": "path",
+          "field": "files.3.file",
+          "details": {
+            "file": "the-minish-cap/crenel-dig.webp",
+            "title": "Digging on Mount Crenel — still",
+            "author": "EstebanPdN",
+            "source": "the-minish-cap/07-crenel-cave.mp4",
+            "processing": "Silent 30 fps edit starting at 1.25 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
     },
     {
       "path": "public/assets/devices/game-boy-advance-front.png",
@@ -1917,9 +3072,37 @@
       "permissionStatus": "source-recorded-permission-not-established"
     },
     {
+      "path": "public/assets/dusklight/qr-v1.1.png",
+      "bytes": 4134,
+      "sha256": "76769caa3abb793625ec75d3d927d98ac6bc5c338cc72c58965cc758ef590cf5",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.49.file",
+          "details": {
+            "file": "qr-v1.1.png",
+            "title": "FBI installation QR for the Twilight Princess 3D v1.1 CIA",
+            "author": "EstebanPdN",
+            "source_url": "https://github.com/EstebanPdN/twilight-princess-3d/releases/download/v1.1/QR-v1.1-github.png",
+            "processing": "Unmodified release asset. Encodes the direct CIA download URL."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
       "path": "public/assets/dusklight/sources.json",
-      "bytes": 19901,
-      "sha256": "6c055550bf8b24eff66198e10c124aafa2e81feb4cda439cdee3aca409dc9e66",
+      "bytes": 20334,
+      "sha256": "548c3ce04434791de168a1f74b69230478adeaab50018a2f77ddd157185294c0",
       "evidence": [
         {
           "record": "public/assets/dusklight/font-sources.json",
@@ -5478,8 +6661,8 @@
     },
     {
       "path": "public/assets/forge-store/sources.json",
-      "bytes": 53567,
-      "sha256": "3c168f76124396b9209f17fde6d27c63a8f853d63086bfdf8c1e7969e3f64e12",
+      "bytes": 53135,
+      "sha256": "94b1714c5dd4a764ddd41353db020330836e4c20c8891b066b56d5b13b2afddd",
       "evidence": [
         {
           "record": "public/assets/forge-store/sources.json",
@@ -5526,27 +6709,6 @@
             "title": "forge.store interface capture",
             "author": "EstebanPdN",
             "source": "forge.store repository, docs/images/store-preview.png",
-            "source_url": "https://github.com/EstebanPdN/forge.store",
-            "notes": "Copied unchanged. Displayed game artwork belongs to its respective owners."
-          }
-        }
-      ],
-      "permissionStatus": "source-recorded-permission-not-established"
-    },
-    {
-      "path": "public/assets/forge-store/store-qr.png",
-      "bytes": 896,
-      "sha256": "d227a4d4a15e6f8b7a17d51f26524d68a264a3e3dc9e0825b3ebaa8e51b85cde",
-      "evidence": [
-        {
-          "record": "public/assets/forge-store/sources.json",
-          "match": "path",
-          "field": "files.95.file",
-          "details": {
-            "file": "store-qr.png",
-            "title": "QR code for the forge.store CIA",
-            "author": "EstebanPdN",
-            "source": "forge.store v1.7.1 release, QR-v1.7.1-github.png",
             "source_url": "https://github.com/EstebanPdN/forge.store",
             "notes": "Copied unchanged. Displayed game artwork belongs to its respective owners."
           }

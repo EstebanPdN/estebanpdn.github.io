@@ -61,3 +61,18 @@ icons, banners and screenshots from a forge.store checkout with
 `python3 tools/sync-forge-store.py /path/to/forge.store`, then rebuild.
 `store-showcase.js` plays the two-screen showcase on both pages; `forge-store.js` filters the
 catalog. Butterscotch stays excluded, as on the rest of the site.
+
+## Downloads and playback
+
+The store page links to the repository and its releases index. The catalog sync
+only imports app data and artwork. It does not select a store binary or import a QR.
+
+The collection loads a destination when a visitor follows, hovers over or focuses
+its link. Data Saver disables speculative requests. Each game uses two silent
+H.264 streams from the same edit and one side-by-side WebP poster. Keep frame
+counts, start times and frame rates identical. Reduced motion and blocked
+playback use the still. Record the source in `public/assets/captures/sources.json`.
+
+Only a direct visit to Twilight Princess grants the document permission to send
+a diagnostic ZIP. When entering from the collection, the report section opens
+the standalone form in a new tab before the visitor enters any information.

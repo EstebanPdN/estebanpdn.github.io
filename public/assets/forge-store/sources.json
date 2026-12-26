@@ -855,15 +855,6 @@
       "source_url": "https://github.com/EstebanPdN/forge.store",
       "notes": "Copied unchanged. Displayed game artwork belongs to its respective owners.",
       "sha256": "d2859857d5f151262864d814bba98d6d52331fd0fd32d23ec1717817bdce56ea"
-    },
-    {
-      "file": "store-qr.png",
-      "title": "QR code for the forge.store CIA",
-      "author": "EstebanPdN",
-      "source": "forge.store v1.7.1 release, QR-v1.7.1-github.png",
-      "source_url": "https://github.com/EstebanPdN/forge.store",
-      "notes": "Copied unchanged. Displayed game artwork belongs to its respective owners.",
-      "sha256": "d227a4d4a15e6f8b7a17d51f26524d68a264a3e3dc9e0825b3ebaa8e51b85cde"
     }
   ]
 }

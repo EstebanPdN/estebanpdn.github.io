@@ -31,6 +31,10 @@ for app in apps:
 
 page = render_store((ROOT / 'src/pages/forge-store.html').read_text(), ROOT)
 require('<!-- forge-store:' not in page, 'Unexpanded forge.store marker on the store page')
+repo = 'https://github.com/EstebanPdN/forge.store'
+links = re.findall(r'href="([^"]*EstebanPdN/forge\.store[^"]*)"', page)
+require(sorted(links) == [repo, repo + '/releases'], 'Only repository and release index links are allowed for the store')
+require('store-qr' not in page and 'store' not in data, 'The catalog cannot pin a store binary or QR')
 require(page.count('class="store-app"') == len(apps), 'Catalog must list every snapshot app')
 require(page.count('data-store-showcase') == 1, 'Store page needs one showcase')
 try:
@@ -43,7 +47,7 @@ index = (ROOT / 'src/pages/index.html').read_text()
 feature, promo, library = (index.find(marker) for marker in ('id="dual-feature"', 'id="forge-store"', 'id="dual-library"'))
 require(-1 < feature < promo < library, 'The forge.store section must sit between the carousel and Released Ports')
 section = index[promo:library]
-require('href="forge-store.html"' in section and 'Check it out' in section, 'Homepage section needs its Check it out link')
+require('href="forge-store.html"' in section and 'Explore forge.store' in section, 'Homepage section needs a labelled link to the store')
 require('<!-- forge-store: showcase -->' in section, 'Homepage section needs the animated showcase')
 rendered = render_store(index, ROOT)
 grid_tabs = len(re.findall(r'class="fs-grid[ "]', rendered))

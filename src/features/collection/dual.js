@@ -3,122 +3,122 @@ const consoleMedia = {
   kart: {
     name: 'Mario Kart 64',
     platform: 'NINTENDO 64 → NINTENDO 3DS',
-    description: 'One more lap.\nThis time, on two screens.',
+    description: 'Race on the top screen.\nTrack your rivals below.',
     logo: ['logos/mario-kart-64.png', 667, 374, '40 75 610 270'],
     top: [
-      'captures/mario-kart-64/v2-luigi-raceway.mp4',
+      'captures/mario-kart-64/v2-turbo.mp4',
       720,
       240,
       '0 0 400 240',
-      'captures/mario-kart-64/v2-luigi-raceway.webp',
+      'captures/mario-kart-64/v2-turbo.webp',
     ],
     bottom: [
-      'captures/mario-kart-64/v2-luigi-raceway.mp4',
+      'captures/mario-kart-64/v2-turbo.mp4',
       720,
       240,
       '400 0 320 240',
-      'captures/mario-kart-64/v2-luigi-raceway.webp',
+      'captures/mario-kart-64/v2-turbo.webp',
     ],
   },
   minish: {
     name: 'The Minish Cap',
     platform: 'GAME BOY ADVANCE → NINTENDO 3DS',
-    description: 'A little adventure.\nA whole world to discover.',
+    description: 'Dig through Mount Crenel.\nTap to swap items.',
     logo: ['logos/the-minish-cap.png', 844, 439, '0 0 844 439'],
     top: [
-      'captures/the-minish-cap/04-minish-woods.mp4',
+      'captures/the-minish-cap/crenel-dig.mp4',
       720,
       240,
       '0 0 400 240',
-      'captures/the-minish-cap/04-minish-woods.webp',
+      'captures/the-minish-cap/crenel-dig.webp',
     ],
     bottom: [
-      'captures/the-minish-cap/04-minish-woods.mp4',
+      'captures/the-minish-cap/crenel-dig.mp4',
       720,
       240,
       '400 0 320 240',
-      'captures/the-minish-cap/04-minish-woods.webp',
+      'captures/the-minish-cap/crenel-dig.webp',
     ],
   },
   alttp: {
     name: 'A Link to the Past',
     platform: 'SUPER NINTENDO → NINTENDO 3DS',
-    description: 'Two worlds.\nAn adventure worth revisiting.',
+    description: 'Explore both worlds.\nKeep your map in reach.',
     logo: ['logos/a-link-to-the-past.png', 1200, 1066, '0 0 1200 1066'],
     top: [
-      'captures/a-link-to-the-past/v4-light-world.mp4',
+      'captures/a-link-to-the-past/v4-ice.mp4',
       720,
       240,
       '0 0 400 240',
-      'captures/a-link-to-the-past/v4-light-world.webp',
+      'captures/a-link-to-the-past/v4-ice.webp',
     ],
     bottom: [
-      'captures/a-link-to-the-past/v4-light-world.mp4',
+      'captures/a-link-to-the-past/v4-ice.mp4',
       720,
       240,
       '400 0 320 240',
-      'captures/a-link-to-the-past/v4-light-world.webp',
+      'captures/a-link-to-the-past/v4-ice.webp',
     ],
   },
   starwing: {
     name: 'Starwing 3DS',
     platform: 'SUPER NINTENDO → NINTENDO 3DS',
-    description: 'Set course for Lylat.\nYour next mission fits in your pocket.',
+    description: 'Fly through Lylat\nin stereoscopic 3D.',
     logo: ['logos/starwing.png', 256, 128, '0 0 256 128'],
     top: [
-      'captures/star-fox/07-corneria-city.mp4',
+      'captures/star-fox/v2-asteroids.mp4',
       720,
       240,
       '0 0 400 240',
-      'captures/star-fox/07-corneria-city.webp',
+      'captures/star-fox/v2-asteroids.webp',
     ],
     bottom: [
-      'captures/star-fox/07-corneria-city.mp4',
+      'captures/star-fox/v2-asteroids.mp4',
       720,
       240,
       '400 0 320 240',
-      'captures/star-fox/07-corneria-city.webp',
+      'captures/star-fox/v2-asteroids.webp',
     ],
   },
   dusklight: {
     name: 'Twilight Princess 3D',
     platform: 'GAMECUBE → NEW NINTENDO 3DS',
-    description: 'Hyrule in 3D,\nin your hands.',
+    description: 'Explore Hyrule.\nTap to change gear.',
     logo: ['logos/twilight-princess-3d-outline.webp', 1200, 828, '0 0 1200 828'],
-    // Azahar recording of v1.0: Hyrule Field on top, the lower-screen map below.
+    // Azahar recording of v1.0: open the inventory from the lower-screen map.
     top: [
-      'captures/dusklight/v1-hyrule-field.mp4',
+      'captures/dusklight/v1-inventory.mp4',
       720,
       240,
       '0 0 400 240',
-      'captures/dusklight/v1-hyrule-field.webp',
+      'captures/dusklight/v1-inventory.webp',
     ],
     bottom: [
-      'captures/dusklight/v1-hyrule-field.mp4',
+      'captures/dusklight/v1-inventory.mp4',
       720,
       240,
       '400 0 320 240',
-      'captures/dusklight/v1-hyrule-field.webp',
+      'captures/dusklight/v1-inventory.webp',
     ],
   },
   doom: {
     name: 'Legend of Doom',
     platform: 'ZELDA × DOOM → NINTENDO 3DS',
-    description: 'Hyrule, from another angle.\nTwo classics come together.',
+    description: 'Explore the first Zelda\nin first person.',
     logo: ['logos/legend-of-doom.png', 2560, 1280, '0 0 2560 1280'],
     top: [
-      'captures/legend-of-doom/05-forest-enemy.mp4',
+      'captures/legend-of-doom/sword-cave.mp4',
       720,
       240,
       '0 0 400 240',
-      'captures/legend-of-doom/05-forest-enemy.webp',
+      'captures/legend-of-doom/sword-cave.webp',
     ],
     bottom: [
-      'captures/legend-of-doom/05-forest-enemy.mp4',
+      'captures/legend-of-doom/sword-cave.mp4',
       720,
       240,
       '400 0 320 240',
-      'captures/legend-of-doom/05-forest-enemy.webp',
+      'captures/legend-of-doom/sword-cave.webp',
     ],
   },
 };
@@ -161,10 +161,10 @@ function showBackdrop(key) {
 function projectFiles(key) {
   const project = consoleMedia[key];
   const backdrop = backdropLayers.find((layer) => layer.dataset.backdrop === key);
-  const artwork = backdrop
-    ?.querySelector('image')
-    ?.getAttribute('href')
-    ?.replace(/^assets\//, '');
+  const image = backdrop?.querySelector('image');
+  if (image?.dataset?.src && !image.getAttribute('href'))
+    image.setAttribute('href', image.dataset.src);
+  const artwork = image?.getAttribute('href')?.replace(/^assets\//, '');
   return [
     ...new Set(
       [
@@ -222,14 +222,6 @@ function setScreen(surface, data, label) {
   video.setAttribute('loop', '');
   video.setAttribute('aria-hidden', 'true');
   video.style.opacity = '0';
-  video.addEventListener(
-    'loadeddata',
-    () => {
-      video.style.opacity = '1';
-    },
-    { once: true },
-  );
-  video.addEventListener('error', () => video.remove(), { once: true });
   surface.append(video);
 }
 function syncVideoPair(surfaces, enabled) {
@@ -239,16 +231,25 @@ function syncVideoPair(surfaces, enabled) {
     video.dataset.canPlay = String(enabled);
     if (!enabled) video.pause();
   });
+  const fallback = () => {
+    videos.forEach((video) => {
+      video.pause();
+      video.remove();
+    });
+  };
   if (!videos[0].dataset.pairBound) {
     videos[0].dataset.pairBound = 'true';
-    videos.forEach((video) =>
+    // Keep the two-screen poster if either stream cannot load or start.
+    if (videos.some((video) => video.error)) return fallback();
+    videos.forEach((video) => {
+      video.addEventListener('error', fallback, { once: true });
       video.addEventListener('loadeddata', () =>
         syncVideoPair(
           surfaces,
           videos.every((v) => v.dataset.canPlay === 'true'),
         ),
-      ),
-    );
+      );
+    });
     videos[0].addEventListener('timeupdate', () => {
       if (
         videos.every((v) => v.isConnected && !v.paused) &&
@@ -265,7 +266,17 @@ function syncVideoPair(surfaces, enabled) {
     videos[0].dataset.pairStarted = 'true';
   }
   videos.forEach((video) => {
-    if (video.paused) video.play().catch(() => {});
+    if (!video.paused) return;
+    video
+      .play()
+      .then(() => {
+        if (videos.every((v) => !v.paused && v.isConnected && v.dataset.canPlay === 'true'))
+          videos.forEach((v) => (v.style.opacity = '1'));
+      })
+      .catch((error) => {
+        if (error.name === 'AbortError' || video.dataset.canPlay !== 'true') return;
+        fallback();
+      });
   });
 }
 function consoleVideoAllowed() {
@@ -642,8 +653,6 @@ document.querySelector('.collection-link').addEventListener('click', (event) => 
     .getElementById('dual-library')
     .scrollIntoView({ behavior: reduceMotion.matches ? 'instant' : 'smooth', block: 'start' });
 });
-const mediaFiles = new Set(Object.keys(consoleMedia).flatMap(projectFiles));
-mediaFiles.forEach(readyImage);
 showConsoleProject('kart', { animate: false });
 // The hero stays hidden until the console, its screens and the backdrop can appear together.
 Promise.allSettled([
@@ -975,7 +984,7 @@ document.addEventListener('visibilitychange', () => {
 });
 
 // Real viewport visibility cancels a hold when the complete carousel leaves view.
-// Focus and pointer position never extend or clear a user's twenty-second hold.
+// Focus and pointer position never extend or clear a user's manual hold.
 const rootBackdrop = dual.querySelector('.hero-backdrop');
 const backdropHero = document.getElementById('dual-feature');
 if ('IntersectionObserver' in window) {

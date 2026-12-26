@@ -1,0 +1,149 @@
+{
+  "scope": "Esteban’s Forge collection videos. Game artwork remains with its respective owners. No redistribution rights are asserted.",
+  "files": [
+    {
+      "file": "mario-kart-64/v2-turbo.webp",
+      "title": "Drifting at Mario Raceway — still",
+      "author": "EstebanPdN",
+      "source": "Mario Kart 64 v2.0 trailer, 5_turbo_top / 5_turbo_bot",
+      "processing": "Silent 30 fps edit starting at 8.5 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "eea2db57122f9a4de52735035d8abdf263ba8b7da8fe61205b547d4297e7376b"
+    },
+    {
+      "file": "mario-kart-64/v2-turbo-top.mp4",
+      "title": "Drifting at Mario Raceway — top screen",
+      "author": "EstebanPdN",
+      "source": "Mario Kart 64 v2.0 trailer, 5_turbo_top / 5_turbo_bot",
+      "processing": "Silent 30 fps edit starting at 8.5 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "af10195f5baf3b82c3de7e50dc224daa9360a8a8dffdf3c705c321c512620bea"
+    },
+    {
+      "file": "mario-kart-64/v2-turbo-bottom.mp4",
+      "title": "Drifting at Mario Raceway — bottom screen",
+      "author": "EstebanPdN",
+      "source": "Mario Kart 64 v2.0 trailer, 5_turbo_top / 5_turbo_bot",
+      "processing": "Silent 30 fps edit starting at 8.5 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "13e1bb702fa0ee542eef20552ee93bb3494779d19ac2e716fa00260fe16fe43d"
+    },
+    {
+      "file": "the-minish-cap/crenel-dig.webp",
+      "title": "Digging on Mount Crenel — still",
+      "author": "EstebanPdN",
+      "source": "the-minish-cap/07-crenel-cave.mp4",
+      "processing": "Silent 30 fps edit starting at 1.25 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "662f09ac281f711bda8706475726b8351feea4c3b14b774b29d022e63f0c90e2"
+    },
+    {
+      "file": "the-minish-cap/crenel-dig-top.mp4",
+      "title": "Digging on Mount Crenel — top screen",
+      "author": "EstebanPdN",
+      "source": "the-minish-cap/07-crenel-cave.mp4",
+      "processing": "Silent 30 fps edit starting at 1.25 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "0883bf5ab71fe93e3096db8a11e299639cf66ea345e06269496efd308e2a2d90"
+    },
+    {
+      "file": "the-minish-cap/crenel-dig-bottom.mp4",
+      "title": "Digging on Mount Crenel — bottom screen",
+      "author": "EstebanPdN",
+      "source": "the-minish-cap/07-crenel-cave.mp4",
+      "processing": "Silent 30 fps edit starting at 1.25 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "9207d721c4b742add6c072dbb01eac4a74a7d232669423256901b2c4603fad31"
+    },
+    {
+      "file": "a-link-to-the-past/v4-ice.webp",
+      "title": "Ice Palace — still",
+      "author": "EstebanPdN",
+      "source": "a-link-to-the-past/v4-ice-palace.mp4",
+      "processing": "Silent 30 fps edit starting at 1.35 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "6c7a2abf4cb9e3bc1844780e75d4c253cdc2aa64992bf8f0358042206504aad7"
+    },
+    {
+      "file": "a-link-to-the-past/v4-ice-top.mp4",
+      "title": "Ice Palace — top screen",
+      "author": "EstebanPdN",
+      "source": "a-link-to-the-past/v4-ice-palace.mp4",
+      "processing": "Silent 30 fps edit starting at 1.35 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "cbe7debb92dfa5e3377191cc777fb683d404d731404b44bdc100ad6acc4cb0dc"
+    },
+    {
+      "file": "a-link-to-the-past/v4-ice-bottom.mp4",
+      "title": "Ice Palace — bottom screen",
+      "author": "EstebanPdN",
+      "source": "a-link-to-the-past/v4-ice-palace.mp4",
+      "processing": "Silent 30 fps edit starting at 1.35 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "72c1eca3b890d6d4f2a6da281a5997ba2593b10b5c7adc19a7044af5b1cbfc01"
+    },
+    {
+      "file": "star-fox/v2-asteroids.webp",
+      "title": "Asteroid field — still",
+      "author": "EstebanPdN",
+      "source": "Starwing v2.0 trailer, native m_aster sequence at 59.83 Hz",
+      "processing": "Silent 30 fps edit starting at 0 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "3c704694353e28363194bf18721917959647c2898576262356f98dfba3a2e341"
+    },
+    {
+      "file": "star-fox/v2-asteroids-top.mp4",
+      "title": "Asteroid field — top screen",
+      "author": "EstebanPdN",
+      "source": "Starwing v2.0 trailer, native m_aster sequence at 59.83 Hz",
+      "processing": "Silent 30 fps edit starting at 0 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "0a56c1c8eb1bdf80148f9b72663e30cda9a5a69a523d9b3f23f98bdbe2b03251"
+    },
+    {
+      "file": "star-fox/v2-asteroids-bottom.mp4",
+      "title": "Asteroid field — bottom screen",
+      "author": "EstebanPdN",
+      "source": "Starwing v2.0 trailer, native m_aster sequence at 59.83 Hz",
+      "processing": "Silent 30 fps edit starting at 0 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "ae73f54e6b16ae3515e32238576106e8f8492b799c94f2763a29ea9384a41687"
+    },
+    {
+      "file": "dusklight/v1-inventory.webp",
+      "title": "Map and inventory — still",
+      "author": "EstebanPdN",
+      "source": "Twilight Princess 3D v1.0 trailer, native touch sequence at 30 fps",
+      "processing": "Silent 30 fps edit starting at 1.4 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "52a63f2c3451119ed5d2e607ab7e32211a472275a25afa40b184e95212875078"
+    },
+    {
+      "file": "dusklight/v1-inventory-top.mp4",
+      "title": "Map and inventory — top screen",
+      "author": "EstebanPdN",
+      "source": "Twilight Princess 3D v1.0 trailer, native touch sequence at 30 fps",
+      "processing": "Silent 30 fps edit starting at 1.4 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "c2104b1d7d1e22ff886f7a83dc51c821cd8104ce05e3f7e17aa79cede496a9a4"
+    },
+    {
+      "file": "dusklight/v1-inventory-bottom.mp4",
+      "title": "Map and inventory — bottom screen",
+      "author": "EstebanPdN",
+      "source": "Twilight Princess 3D v1.0 trailer, native touch sequence at 30 fps",
+      "processing": "Silent 30 fps edit starting at 1.4 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "169acbdbefc62532da6d611da167fe136abd85ad1fad6b79820852753c588f66"
+    },
+    {
+      "file": "legend-of-doom/sword-cave.webp",
+      "title": "The sword cave — still",
+      "author": "EstebanPdN",
+      "source": "legend-of-doom/04-sword-cave.mp4",
+      "processing": "Silent 30 fps edit starting at 1 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "dcb3f0d57f7d3c27a2165f6ef3ab78d8611bfb8b813d8b68086cb19db9d1277e"
+    },
+    {
+      "file": "legend-of-doom/sword-cave-top.mp4",
+      "title": "The sword cave — top screen",
+      "author": "EstebanPdN",
+      "source": "legend-of-doom/04-sword-cave.mp4",
+      "processing": "Silent 30 fps edit starting at 1 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "36d47cf88ee53019a6933b40bcd4173cea9c822cb327f8ea4315220a0b5e1af8"
+    },
+    {
+      "file": "legend-of-doom/sword-cave-bottom.mp4",
+      "title": "The sword cave — bottom screen",
+      "author": "EstebanPdN",
+      "source": "legend-of-doom/04-sword-cave.mp4",
+      "processing": "Silent 30 fps edit starting at 1 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "34d11afaa74f4a02621e102d0b2eb3e882aeb674078eff07cc1460df499feab7"
+    }
+  ]
+}

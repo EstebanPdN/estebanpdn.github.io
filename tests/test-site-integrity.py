@@ -130,7 +130,7 @@ def check_site(directory):
         require(all(count == 1 for count in names.values()), f"{path.name}: duplicate IDs: {[key for key, count in names.items() if count > 1]}")
         require("butterscotch" not in document.source.casefold(), f"{path.name}: excluded project Butterscotch is present")
         for node in document.nodes:
-            for attribute in ("src", "href", "xlink:href", "poster"):
+            for attribute in ("src", "href", "xlink:href", "poster", "data-src", "data-video"):
                 if attribute in node.attrs:
                     check_reference(path, node.attrs[attribute], node.line)
             for attribute in ("aria-labelledby", "aria-describedby", "aria-controls"):
@@ -192,7 +192,7 @@ def check_site(directory):
             elif key == "doom":
                 require("future improvements" not in text, "Doom must not imply future improvements")
             elif key == "dusklight":
-                require("v1.0" in text and "30 fps" in text, "Twilight Princess 3D must show its full release")
+                require(all(label in text for label in ("v1.1", "60 fps in 2d", "30 fps in 3d")), "Twilight Princess must distinguish 2D and 3D targets")
             elif key == "sm64ds":
                 require("v1.0" in text and "nintendo ds" in text, "Super Mario 64 DS must show its v1.0 Nintendo DS port")
         require("Check it out!" in index.source, "Approved welcome button text is missing")

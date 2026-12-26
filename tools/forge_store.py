@@ -200,7 +200,6 @@ def render_store(html, root):
         return html
     data = load(root)
     apps = data['apps']
-    store = data['store']
 
     def render(match):
         name, argument = match.groups()
@@ -220,12 +219,6 @@ def render_store(html, root):
             return str(len(apps))
         if name == 'forge-count':
             return str(sum('forge' in app['tags'] for app in apps))
-        if name == 'version':
-            return escape('v' + store['version'])
-        if name == 'release-url':
-            return escape(store['release'], quote=True)
-        if name == 'cia-size':
-            return f'{store["cia_bytes"] / 1_000_000:.1f} MB'
         if name == 'updated':
             return escape(pretty_date(data.get('catalog_updated')))
         if name == 'revision':

@@ -91,7 +91,13 @@ const progress = form.querySelector('progress');
 const button = form.querySelector('button');
 const endpoint = 'https://estebansforge.estebanpdn.chatgpt.site/api/dusklight/dumps';
 
-// The visual state only decorates the form; validation and upload stay unchanged.
+// A scene swap keeps the original document's CSP. Only the standalone game page
+// can upload dumps. Let visitors open it before they enter any personal details.
+const policy = document.head.querySelector('meta[http-equiv="Content-Security-Policy"]');
+const canUpload = policy?.content.includes(new URL(endpoint).origin);
+form.hidden = !canUpload;
+document.getElementById('open-report').hidden = canUpload;
+
 function showStatus(message, error = false) {
   status.textContent = message;
   status.toggleAttribute('data-error', error);

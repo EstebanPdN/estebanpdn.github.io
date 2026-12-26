@@ -9,7 +9,7 @@
   const result = document.getElementById('store-result');
   const apps = [...grid.querySelectorAll('.store-app')];
   const strip = tabs[0].parentElement;
-  let selected = tabs[0];
+  let selected = tabs.find((tab) => tab.getAttribute('aria-pressed') === 'true') || tabs[0];
   function syncSelection() {
     window.ForgeUI.positionSelection(strip, selected);
   }
@@ -52,7 +52,7 @@
   }
 
   function apply() {
-    const query = search.value.trim().toLocaleLowerCase();
+    const query = search.value.trim().toLowerCase();
     let shown = 0;
     for (const app of apps) {
       const visible =

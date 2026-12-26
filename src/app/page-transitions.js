@@ -190,8 +190,10 @@
       const styles = page.styles.map((el) => loadStyle(el, url.href));
       page.styles = styles.map((item) => item.node);
       try {
-        page.module = await import(page.moduleURL);
-        await Promise.all(styles.map((item) => item.ready));
+        [page.module] = await Promise.all([
+          import(page.moduleURL),
+          ...styles.map((item) => item.ready),
+        ]);
         const main = doc.querySelector('main'),
           hero = main?.querySelector('section,article') || main;
         const media = [doc.querySelector('header'), hero]
@@ -217,35 +219,6 @@
     prepared.set(id, promise);
     promise.catch(() => prepared.delete(id));
     return promise;
-  }
-  function prewarmScenes() {
-    if (navigator.connection?.saveData) return;
-    const urls = [
-      'the-minish-cap.html',
-      'a-link-to-the-past.html',
-      'index.html',
-      ...document.querySelectorAll('a[href]'),
-      ...routes,
-    ].map((value) => new URL(typeof value === 'string' ? value : value.href, location.href));
-    const seen = new Set();
-    const queue = urls.filter(
-      (url) =>
-        url.origin === location.origin &&
-        routes.has(route(url)) &&
-        key(url) !== key(currentURL) &&
-        !prepared.has(key(url)) &&
-        !seen.has(key(url)) &&
-        seen.add(key(url)),
-    );
-    const run = async () => {
-      while (queue.length) await preparePage(queue.shift()).catch(() => {});
-    };
-    const begin = () => {
-      run();
-      run();
-    };
-    if (window.requestIdleCallback) requestIdleCallback(begin, { timeout: 450 });
-    else setTimeout(begin, 120);
   }
   function paintBackdrop(url) {
     const dark = root.dataset.theme === 'dark',
@@ -476,9 +449,7 @@
       request.url.hash &&
       !['#collection', '#progress', '#info'].includes(request.url.hash)
     ) {
-      document
-        .getElementById(decodeURIComponent(request.url.hash.slice(1)))
-        ?.scrollIntoView({ behavior: 'instant' });
+      fragmentTarget(request.url)?.scrollIntoView({ behavior: 'instant' });
     }
     // Let decoded fonts settle geometry while the scene is still covered.
     body.getBoundingClientRect();
@@ -530,8 +501,16 @@
       try {
         await mount(page, request);
         await Promise.all([enter(), clearBackdrops()]);
-        if (!request.pop) {
-          const focus = document.querySelector('main h1') || document.querySelector('main');
+        const previousFocus = request.pop && snapshots.get(key(request.url))?.focus;
+        const restored =
+          previousFocus &&
+          [...document.links].find(
+            (link) => link.getAttribute('href') === previousFocus && link.getClientRects().length,
+          );
+        if (restored) restored.focus({ preventScroll: true });
+        else {
+          const focus =
+            document.querySelector('main h1:not([hidden] *)') || document.querySelector('main');
           if (focus) {
             if (!focus.hasAttribute('tabindex')) focus.setAttribute('tabindex', '-1');
             focus.focus({ preventScroll: true });
@@ -568,7 +547,6 @@
       scope = runtime.createSceneScope(document.body);
       controller = currentPage.module.mount(scope);
       document.dispatchEvent(new Event('forge:page-mounted'));
-      prewarmScenes();
       history.scrollRestoration = 'manual';
       document.body.getBoundingClientRect();
       await bounded(document.fonts.ready, 1000);
@@ -596,7 +574,8 @@
   ['pointerover', 'focusin'].forEach((name) =>
     document.addEventListener(name, (event) => {
       const target = destination(event);
-      if (target) preparePage(target.url).catch(() => {});
+      if (target && !navigator.connection?.saveData && event.pointerType !== 'touch')
+        preparePage(target.url).catch(() => {});
     }),
   );
   document.addEventListener('forge:navigate', (event) => {
@@ -645,12 +624,17 @@
     }
     requestNavigation(url, { pop: true, scroll: event.state?.forgeScroll });
   });
+  function fragmentTarget(url) {
+    try {
+      return document.getElementById(decodeURIComponent(url.hash.slice(1)));
+    } catch {
+      return null; // A malformed fragment must not interrupt a scene change.
+    }
+  }
   function restoreFragment(url, scroll) {
     if (scroll) window.scrollTo({ left: scroll[0], top: scroll[1], behavior: 'instant' });
     else if (url.hash && !['#collection', '#progress', '#info'].includes(url.hash))
-      document
-        .getElementById(decodeURIComponent(url.hash.slice(1)))
-        ?.scrollIntoView({ behavior: 'instant' });
+      fragmentTarget(url)?.scrollIntoView({ behavior: 'instant' });
     else window.scrollTo({ top: 0, behavior: 'instant' });
   }
   addEventListener('hashchange', () => {

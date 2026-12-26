@@ -18,18 +18,22 @@ class PortReleaseTests(unittest.TestCase):
     def test_completion_does_not_hide_public_version(self):
         self.assertEqual(render_release_metadata('<!-- port-status: alttp completed -->', ROOT), 'Completed · v4.1')
 
-    def test_unreleased_ports_do_not_borrow_upstream_versions(self):
-        for project in ('viper',):
-            html = render_release_metadata(f'<!-- port-release: {project} -->', ROOT)
-            self.assertIn('No public release yet', html)
-            self.assertNotIn('<a ', html)
+    def test_viper_beta_links_to_install_and_warns_about_replacement(self):
+        html = render_release_metadata('<!-- port-release: viper -->', ROOT)
+        self.assertIn('red-viper-color.html#install', html)
+        self.assertIn('Public Beta 01', html)
+        guide = (ROOT / 'src/pages/red-viper-color.html').read_text()
+        self.assertIn('id="install"', guide)
+        self.assertIn('/red-viper-color-3ds/releases/tag/beta-01', guide)
+        self.assertIn('CIA replaces Red Viper', guide)
+        self.assertNotIn('UNRELEASED', guide)
 
     def test_twilight_princess_links_its_full_release(self):
         html = render_release_metadata('<!-- port-release: dusklight -->', ROOT)
-        self.assertIn('EstebanPdN/twilight-princess-3d/releases/tag/v1.0', html)
-        self.assertIn('Stable release · v1.0', html)
+        self.assertIn('EstebanPdN/twilight-princess-3d/releases/tag/v1.1', html)
+        self.assertIn('Stable release · v1.1', html)
         self.assertNotIn('Beta', html)
-        self.assertEqual(render_release_metadata('<!-- port-status: dusklight completed -->', ROOT), 'Completed · v1.0')
+        self.assertEqual(render_release_metadata('<!-- port-status: dusklight completed -->', ROOT), 'Completed · v1.1')
 
     def test_public_beta_links_its_local_page_without_claiming_a_release(self):
         html = render_release_metadata('<!-- port-release: worms -->', ROOT)

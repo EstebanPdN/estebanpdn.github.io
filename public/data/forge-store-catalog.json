@@ -2,12 +2,6 @@
   "format": "portfolio-forge-store/1",
   "catalog_revision": 4,
   "catalog_updated": "2026-11-25",
-  "store": {
-    "version": "1.7.1",
-    "cia_bytes": 11215808,
-    "repository": "https://github.com/EstebanPdN/forge.store",
-    "release": "https://github.com/EstebanPdN/forge.store/releases/tag/v1.7.1"
-  },
   "categories": [
     {
       "id": "all",
@@ -295,7 +289,7 @@
         "tag": "v1.0",
         "date": "2026-12-09"
       },
-      "repo": "EstebanPdN/sm64ds-3ds",
+      "repo": "EstebanPdN/super-mario-64-3ds",
       "page": "super-mario-64-ds.html",
       "needs": [
         "data"
@@ -416,14 +410,19 @@
         "n3ds": true,
         "stereo": true
       },
-      "release": null,
+      "release": {
+        "tag": "beta-01",
+        "date": "2026-11-25"
+      },
       "repo": "EstebanPdN/red-viper-color-3ds",
       "page": "red-viper-color.html",
-      "needs": [],
+      "needs": [
+        "rom"
+      ],
       "icon": "assets/forge-store/icons/rvc.webp",
       "iconBackground": null,
       "pixelIcon": false,
-      "download_bytes": null,
+      "download_bytes": 775104,
       "banner": {
         "art": "assets/forge-store/banners/rvc-art.webp",
         "position": "50% 50%",
@@ -451,7 +450,10 @@
         "n3ds": true,
         "stereo": false
       },
-      "release": null,
+      "release": {
+        "tag": "beta-02",
+        "date": "2026-11-25"
+      },
       "repo": "EstebanPdN/worms-3ds",
       "page": "worms-3d.html",
       "needs": [
@@ -460,7 +462,7 @@
       "icon": "assets/forge-store/icons/worms.webp",
       "iconBackground": null,
       "pixelIcon": false,
-      "download_bytes": null,
+      "download_bytes": 53175232,
       "banner": {
         "art": "assets/forge-store/banners/worms-art.webp",
         "position": "50% 40%",
@@ -482,15 +484,15 @@
       "status": "released",
       "progress": null,
       "stars": 61,
-      "tagline": "The full version, at 30 FPS and in 3D, for New Nintendo 3DS.",
+      "tagline": "Play in widescreen at up to 60 FPS in 2D or 30 FPS in 3D on New 3DS.",
       "compat": {
         "o3ds": false,
         "n3ds": true,
         "stereo": true
       },
       "release": {
-        "tag": "v1.0",
-        "date": "2026-12-24"
+        "tag": "v1.1",
+        "date": "2026-12-25"
       },
       "repo": "EstebanPdN/twilight-princess-3d",
       "page": "twilight-princess-3d.html",
@@ -500,7 +502,7 @@
       "icon": "assets/forge-store/icons/dusklight.webp",
       "iconBackground": null,
       "pixelIcon": false,
-      "download_bytes": 16300480,
+      "download_bytes": 16339392,
       "banner": {
         "art": "assets/forge-store/banners/dusklight-art.webp",
         "position": "50% 40%",

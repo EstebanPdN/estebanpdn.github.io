@@ -7,7 +7,6 @@ npm ci
 npm run format:check
 npm test
 npm run test:browser
-npm run build
 npm run dev
 ```
 
@@ -15,7 +14,7 @@ npm run dev
 
 ## GitHub Actions
 
-`.github/workflows/pages.yml` runs on pushes to `main` or manual dispatch. It installs the locked Node dependencies and FFmpeg, checks formatting and provenance, runs the unit and integrity suite, installs Chromium and WebKit, builds the site, and checks rendered routes. Only passing jobs upload `dist/` and deploy through GitHub Pages.
+`.github/workflows/pages.yml` runs on pushes to `main` or manual dispatch. It installs the locked Node dependencies and FFmpeg, checks formatting and provenance, runs the unit and integrity suite, installs Chromium and WebKit, and checks rendered routes against the same build that passed the integrity checks. Only passing jobs upload `dist/` and deploy through GitHub Pages.
 
 Workflow permissions are explicit. The repository has no application API key or custom domain. The public account-site repository is named `estebanpdn.github.io`, and Pages uses **GitHub Actions** as its build source.
 
