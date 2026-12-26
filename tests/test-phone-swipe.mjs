@@ -17,9 +17,10 @@ vm.runInNewContext(code.slice(start, end), {
   dual: { querySelector: () => surface },
   stepGame: (n) => steps.push(n),
 });
-function gesture(dx, dy, { pointerType = 'touch', cancel = false, duration = 150 } = {}) {
+function gesture(dx, dy, { pointerType = 'touch', cancel = false, duration = 150, target } = {}) {
   events.pointerdown({
     isPrimary: true,
+    target,
     pointerType,
     pointerId: 1,
     clientX: 180,
@@ -32,6 +33,7 @@ function gesture(dx, dy, { pointerType = 'touch', cancel = false, duration = 150
 gesture(-100, 5);
 gesture(100, 5);
 assert.deepEqual(steps, [1, -1]);
+gesture(-100, 5, { target: { closest: (selector) => selector === '.preview-play' } });
 gesture(10, 150);
 gesture(-20, 0);
 gesture(90, 0, { cancel: true });

@@ -224,7 +224,7 @@ function setScreen(surface, data, label) {
   video.style.opacity = '0';
   surface.append(video);
 }
-function syncVideoPair(surfaces, enabled) {
+function syncVideoPair(surfaces, enabled, manual = false) {
   const videos = surfaces.map((surface) => surface?.querySelectorAll?.('video')?.[0]);
   if (videos.length !== 2 || videos.some((video) => !video)) return;
   videos.forEach((video) => {
@@ -265,19 +265,24 @@ function syncVideoPair(surfaces, enabled) {
     });
     videos[0].dataset.pairStarted = 'true';
   }
-  videos.forEach((video) => {
-    if (!video.paused) return;
-    video
-      .play()
-      .then(() => {
-        if (videos.every((v) => !v.paused && v.isConnected && v.dataset.canPlay === 'true'))
-          videos.forEach((v) => (v.style.opacity = '1'));
-      })
-      .catch((error) => {
-        if (error.name === 'AbortError' || video.dataset.canPlay !== 'true') return;
-        fallback();
+  if (videos[0].dataset.blocked && !manual) return;
+  if (videos.every((video) => !video.paused)) return;
+  // Both play calls must happen inside the original gesture, before either promise settles.
+  Promise.all(videos.map((video) => video.play()))
+    .then(() => {
+      if (!videos.every((v) => !v.paused && v.isConnected && v.dataset.canPlay === 'true')) return;
+      delete videos[0].dataset.blocked;
+      videos.forEach((v) => (v.style.opacity = '1'));
+    })
+    .catch((error) => {
+      if (error.name === 'AbortError' || videos[0].dataset.canPlay !== 'true') return;
+      if (error.name !== 'NotAllowedError') return fallback();
+      videos[0].dataset.blocked = 'true';
+      videos.forEach((v) => {
+        v.pause();
+        v.style.opacity = '0';
       });
-  });
+    });
 }
 function consoleVideoAllowed() {
   const hero = document.getElementById('dual-feature'),
@@ -626,7 +631,8 @@ document.getElementById('next-game').addEventListener('click', () => stepGame(1)
 const swipeSurface = dual.querySelector('.console-showcase');
 let swipeStart = null;
 swipeSurface.addEventListener('pointerdown', (event) => {
-  if (!event.isPrimary || event.pointerType === 'mouse') return;
+  if (!event.isPrimary || event.pointerType === 'mouse' || event.target?.closest?.('.preview-play'))
+    return;
   swipeStart = { id: event.pointerId, x: event.clientX, y: event.clientY, time: event.timeStamp };
   swipeSurface.setPointerCapture(event.pointerId);
 });
@@ -645,6 +651,16 @@ swipeSurface.addEventListener('pointerup', (event) => {
     event.timeStamp - start.time < 1200
   )
     stepGame(dx < 0 ? 1 : -1);
+});
+
+document.querySelector('.preview-play').addEventListener('click', () => {
+  if (reduceMotion.matches) return;
+  holdCarousel();
+  syncVideoPair(
+    [document.getElementById('dual-top'), document.getElementById('dual-bottom')],
+    true,
+    true,
+  );
 });
 
 document.querySelector('.collection-link').addEventListener('click', (event) => {

@@ -65,7 +65,7 @@ test('both screens wait for data, pause together and correct drift after a loop'
   await tick();
   assert.equal(top.currentTime, 0.02);
 });
-test('a broken stream or autoplay refusal restores both poster halves', async () => {
+test('a broken stream or decoding failure restores both poster halves', async () => {
   for (const fail of ['load', 'play']) {
     const {
       videos: [top, bottom],
@@ -81,4 +81,28 @@ test('a broken stream or autoplay refusal restores both poster halves', async ()
     await tick();
     assert.ok(top.paused && bottom.paused && !top.isConnected && !bottom.isConnected);
   }
+});
+
+test('autoplay blocked on one screen keeps both stills and permits a manual retry', async () => {
+  const {
+    videos: [top, bottom],
+    surfaces,
+  } = pair();
+  bottom.play = async () => {
+    throw new DOMException('Tap to play', 'NotAllowedError');
+  };
+  top.load();
+  bottom.load();
+  await tick();
+  assert.ok(top.paused && bottom.paused && top.isConnected && bottom.isConnected);
+  assert.equal(top.dataset.blocked, 'true');
+  delete bottom.play;
+  sync(surfaces, true);
+  assert.ok(top.paused && bottom.paused);
+  sync(surfaces, true, true);
+  await tick();
+  assert.ok(!top.paused && !bottom.paused);
+  assert.equal(top.style.opacity, '1');
+  assert.equal(bottom.style.opacity, '1');
+  assert.equal(top.dataset.blocked, undefined);
 });

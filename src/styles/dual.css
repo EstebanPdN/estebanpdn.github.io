@@ -3578,3 +3578,25 @@
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+
+/* Keep the poster usable when the browser requires a deliberate play gesture. */
+.device-screen .preview-play {
+  display: none;
+  position: absolute;
+  z-index: 4;
+  inset: 0;
+  margin: auto;
+  width: 48px;
+  height: 48px;
+  padding: 10px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: rgb(12 15 18 / 82%);
+  color: white;
+  cursor: pointer;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #dual-top:has(video[data-blocked]) + .preview-play {
+    display: block;
+  }
+}

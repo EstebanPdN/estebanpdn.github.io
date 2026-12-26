@@ -120,6 +120,49 @@ for (const [engineName, browserType] of [
     assert.deepEqual(errorsOnMobile, []);
     await collection.close();
 
+    // Simulate a blocked automatic start. The retry uses the real media player.
+    const preview = await context.newPage();
+    const h264 = await preview.evaluate(() =>
+      document.createElement('video').canPlayType('video/mp4; codecs="avc1.64001e"'),
+    );
+    if (h264) {
+      await preview.emulateMedia({ reducedMotion: 'no-preference' });
+      await preview.addInitScript(() => {
+        const play = HTMLMediaElement.prototype.play;
+        let clicked = false;
+        document.addEventListener(
+          'click',
+          (event) => {
+            if (event.target.closest('.preview-play')) clicked = true;
+          },
+          true,
+        );
+        HTMLMediaElement.prototype.play = function () {
+          if (this.tagName === 'VIDEO' && !clicked)
+            return Promise.reject(new DOMException('Play requires a click', 'NotAllowedError'));
+          return play.call(this);
+        };
+      });
+      await preview.goto(server.url + 'index.html#collection');
+      await preview.locator('.preview-play').click({ timeout: 15000 });
+      await preview.waitForFunction(
+        () => {
+          const pair = [...document.querySelectorAll('#dual-top video, #dual-bottom video')];
+          return (
+            pair.length === 2 &&
+            pair.every((v) => !v.paused && v.currentTime > 0.2 && v.style.opacity === '1') &&
+            Math.abs(pair[0].currentTime - pair[1].currentTime) < 0.12
+          );
+        },
+        null,
+        { timeout: 10000 },
+      );
+      console.log(
+        'PASS: ' + engineName + ' started both H.264 screens after a blocked autoplay attempt.',
+      );
+    } else console.log('SKIP: ' + engineName + ' lacks an H.264 decoder.');
+    await preview.close();
+
     if (engineName === 'Chromium') {
       const page = await context.newPage();
       const errors = [];
