@@ -4,13 +4,16 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Stars and download counts: every hour the site is built again with today's numbers.
+  schedule:
+    - cron: '23 * * * *'
 
 permissions:
   contents: read
 
 concurrency:
   group: github-pages
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name != 'schedule' }}
 
 jobs:
   build-and-deploy:
@@ -35,6 +38,13 @@ jobs:
       - name: Install locked dependencies
         run: npm ci
 
+      - name: Read current stars and download counts
+        # Without an answer from GitHub, the numbers in the repository are used.
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: npm run downloads:refresh
+
       - name: Install video metadata probe for asset checks
         run: |
           sudo apt-get update
@@ -47,9 +57,11 @@ jobs:
         run: npm test
 
       - name: Install the browsers for route checks
+        if: github.event_name != 'schedule'
         run: npx playwright install --with-deps chromium webkit
 
       - name: Check rendered routes and navigation
+        if: github.event_name != 'schedule'
         run: npm run test:browser
 
       - name: Configure GitHub Pages

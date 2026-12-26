@@ -1,6 +1,7 @@
 """Render the forge.store catalog snapshot into static markup at build time.
 
 `public/data/forge-store-catalog.json` is imported by tools/sync-forge-store.py.
+`public/data/store-stats.json` has the stars and downloads (tools/refresh-store-stats.mjs).
 Pages use explicit `<!-- forge-store: name -->` markers; unknown names fail the build.
 """
 from datetime import date
@@ -20,7 +21,12 @@ TAB_ICONS = {
 
 
 def load(root):
-    return json.loads((Path(root) / 'public/data/forge-store-catalog.json').read_text())
+    folder = Path(root) / 'public/data'
+    data = json.loads((folder / 'forge-store-catalog.json').read_text())
+    stats = json.loads((folder / 'store-stats.json').read_text())['repos']
+    for app in data['apps']:
+        app.update(stats.get(app.get('repo'), {}))
+    return data
 
 
 def pretty_date(value):
@@ -77,15 +83,20 @@ def card(app):
         open_tag, close_tag, action = '<div class="store-app-link">', '</div>', ''
     icon_style = f' style="background:{escape(app["iconBackground"], quote=True)}"' if app.get('iconBackground') else ''
     icon_class = 'store-app-icon is-pixel' if app.get('pixelIcon') else 'store-app-icon'
-    stars = f'<span class="store-app-stars" aria-label="{app["stars"]} GitHub stars">★ {app["stars"]:,}</span>' if app.get('stars') else ''
+    stars, downloads = app.get('stars') or 0, app.get('downloads') or 0
+    numbers = (
+        f'<span class="store-app-numbers"><span class="store-app-stars" aria-label="{stars:,} GitHub stars"{"" if stars else " hidden"}>★ {stars:,}</span>'
+        f'<span class="store-app-downloads"{"" if downloads else " hidden"}><svg viewBox="0 0 24 24" aria-hidden="true">{GLYPHS["download"]}</svg><b>{downloads:,}</b> downloads</span></span>'
+    )
+    repo = f' data-store-repo="{escape(app["repo"], quote=True)}"' if app.get('repo') else ''
     author = 'by ' + app['author']
     forge = '<span class="store-app-forge" title="Esteban’s Forge project">Forge</span>' if 'forge' in app['tags'] else ''
     action_html = f'<span class="store-app-action">{action}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>' if action else ''
     return (
-        f'<li class="store-app" data-tags="{escape(tags, quote=True)}" data-search="{escape(search, quote=True)}">'
+        f'<li class="store-app" data-tags="{escape(tags, quote=True)}" data-search="{escape(search, quote=True)}"{repo}>'
         f'{open_tag}<span class="{icon_class}"{icon_style}><img src="{escape(app["icon"], quote=True)}" alt="" width="64" height="64" loading="lazy" decoding="async" /></span>'
-        f'<span class="store-app-body"><span class="store-app-head"><strong>{escape(app["title"])}</strong>{stars}</span>'
-        f'<span class="store-app-meta">{escape(author)} · {escape(platform_line(app))}{forge}</span>'
+        f'<span class="store-app-body"><span class="store-app-head"><strong>{escape(app["title"])}</strong></span>'
+        f'<span class="store-app-meta">{escape(author)} · {escape(platform_line(app))}{forge}</span>{numbers}'
         f'<span class="store-app-tagline">{escape(app.get("tagline") or "")}</span>'
         f'<span class="store-app-chips">{chips(app)}</span>{action_html}</span>{close_tag}</li>'
     )
@@ -133,6 +144,7 @@ def app_fields(app):
         'logo': banner.get('logo') or '',
         'logo-scale': str(banner.get('logo_scale') or 1),
         'pixel': 'true' if banner.get('pixel') else '',
+        'store-repo': app.get('repo') or '',
         'gradient': f'linear-gradient(160deg,{",".join(gradient)})' if gradient else '',
     }
 
