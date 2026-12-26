@@ -11,8 +11,25 @@ import re
 MARKER = re.compile(r'<!-- port-(status|release):\s*([a-z0-9-]+)(?:\s+(completed))?\s*-->')
 
 
+def download_summary(project, snapshot):
+    """Keep the last file total in the static page, even without a GitHub connection."""
+    records = snapshot.values() if project == 'all' else [snapshot[project]]
+    count = sum(file['count'] for record in records for version in record['versions'] for file in version['files'])
+    label = '<span class="dl-qualifier">file </span>downloads' if project != 'all' else f'file downloads across {len(snapshot)} ports'
+    return f'''<button type="button" class="dl-trigger" data-dl-open="{project}" aria-haspopup="dialog" disabled>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+      <span><strong data-dl-count>{count:,}</strong> {label}</span>
+      <span class="dl-more">More info <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></span>
+    </button>'''
+
+
 def render_release_metadata(html, root):
     """Expand explicit release markers; reject unknown projects and bad records."""
+    if '<!-- port-' not in html:
+        return html
+    snapshot = json.loads((Path(root) / 'public/data/port-downloads.json').read_text())
+    if '<!-- port-downloads -->' in html:
+        html = html.replace('<!-- port-downloads -->', download_summary('all', snapshot))
     registry = json.loads((Path(root) / 'public/data/port-releases.json').read_text())
 
     def render(match):
@@ -48,6 +65,6 @@ def render_release_metadata(html, root):
             content = f'<a href="{escape(beta["url"], quote=True)}">{escape(beta["version"])} · Play now</a>'
         else:
             content = '<span>In development · No public release yet</span>'
-        return f'<p class="port-release" data-port-release="{project}" aria-label="Public release status">{content}</p>'
+        return f'<div class="port-release" data-port-release="{project}" role="group" aria-label="Releases and downloads">{content}{download_summary(project, snapshot)}</div>'
 
     return MARKER.sub(render, html)

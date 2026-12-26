@@ -26,9 +26,6 @@
 .twilight-cover h1:has(.tp-logo) {
   margin-bottom: 18px;
 }
-.twilight-cover .port-release > a {
-  color: var(--tp-cream);
-}
 
 /* Shared section frame */
 .tp-section {
@@ -699,7 +696,7 @@
     margin-inline: auto;
   }
   .twilight-cover .port-release {
-    justify-content: center;
+    margin-inline: auto;
   }
   .tp-guide,
   .tp-report {

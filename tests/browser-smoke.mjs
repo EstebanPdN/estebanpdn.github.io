@@ -56,6 +56,34 @@ for (const [engineName, browserType] of [
       assert.ok(pageState.bodyText.length > 40, `${engineName} ${route}: content rendered`);
       assert.ok(pageState.controller, `${engineName} ${route}: page controller compiled`);
       assert.equal(pageState.theme, 'light', `${engineName} ${route}: saved theme is applied`);
+      // The page skin may change between games, but a release group uses one scale.
+      const group = routePage.locator('[data-port-release]');
+      if (await group.count()) {
+        for (const width of [1280, 375]) {
+          await routePage.setViewportSize({ width, height: 900 });
+          const aligned = await group.evaluate(async (row) => {
+            await document.fonts.ready;
+            const link = row.querySelector('a');
+            const style = getComputedStyle(link);
+            const button = row.querySelector('[data-dl-open]');
+            return (
+              !button.disabled &&
+              [...row.children].every(
+                (control) => Math.abs(control.offsetHeight - link.offsetHeight) <= 1,
+              ) &&
+              [
+                button,
+                button.querySelector('[data-dl-count]'),
+                button.querySelector('.dl-more'),
+              ].every((element) => {
+                const font = getComputedStyle(element);
+                return font.fontFamily === style.fontFamily && font.fontSize === style.fontSize;
+              })
+            );
+          });
+          assert.ok(aligned, engineName + ' ' + route + ': release controls at ' + width + 'px');
+        }
+      }
       assert.deepEqual(
         routeErrors,
         [],
@@ -85,9 +113,32 @@ for (const [engineName, browserType] of [
       assert.equal(await button.getAttribute('aria-pressed'), 'true');
       assert.equal(await collection.locator('.console-screen-surface video').count(), 0);
     }
+    const stats = collection.locator('dialog.dl-sheet');
+    const openDownloads = collection.locator('#dual-collection [data-dl-open]');
+    await openDownloads.press('Enter');
+    await stats.waitFor({ state: 'visible' });
+    assert.equal(await stats.locator('[data-dl-port]').count(), 10);
+    await stats.locator('[data-dl-port="mutiny"]').click();
+    await stats.locator('[data-dl-group="game"]').press('Enter');
+    await stats.locator('summary').first().press('Enter');
+    await stats.locator('details[open] li').first().waitFor({ state: 'visible' });
+    assert.match(await stats.locator('details[open]').innerText(), /\.cia/);
+    await stats.locator('.dl-back').click();
+    assert.equal(
+      await stats.locator('[data-dl-group="game"]').getAttribute('aria-pressed'),
+      'true',
+    );
+    await collection.keyboard.press('Escape');
+    await stats.waitFor({ state: 'hidden' });
+    assert.equal(await openDownloads.evaluate((button) => button === document.activeElement), true);
     await collection.locator('.game-channel.game-dusklight').press('Enter');
     await collection.locator('#open-report').waitFor({ state: 'visible' });
     assert.equal(await collection.locator('#beta-report').isVisible(), false);
+    await collection.locator('[data-dl-open="dusklight"]').click();
+    await stats.locator('[data-dl-group="qr"]').click();
+    await stats.locator('summary').first().click();
+    assert.match(await stats.locator('details[open] li').first().innerText(), /QR/i);
+    await collection.keyboard.press('Escape');
     await collection.goBack();
     await collection.waitForURL('**/index.html#collection');
     await collection.locator('a[href="forge-store.html"]').first().press('Enter');

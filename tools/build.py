@@ -59,6 +59,11 @@ def version_runtime_imports(staged):
     for name in ('community-projects.json', 'community-snapshot.json'):
         source = source.replace(f"'data/{name}'", f"'data/{name}?v={digest(staged / 'data' / name)}'")
     community.write_text(source)
+    downloads = staged / 'downloads.js'
+    source = downloads.read_text()
+    for name in ('./download-data.mjs', 'data/port-downloads.json'):
+        source = source.replace(f"'{name}'", f"'{name}?v={digest(staged / name)}'")
+    downloads.write_text(source)
     navigation = staged / 'page-transitions.js'
     navigation.write_text(navigation.read_text().replace("'./scene-runtime.js'", f"'./scene-runtime.js?v={digest(staged / 'scene-runtime.js')}'"))
 
@@ -76,6 +81,9 @@ def prepare_page(file, header, policy):
         return match[0] if name == 'welcome-init.js' else ''
 
     html = SCRIPT_TAG.sub(collect, html)
+    if 'data-dl-open=' in html:
+        scripts.append('downloads.js')
+        html = html.replace('</head', '<link rel="stylesheet" href="downloads.css" /></head', 1)
     if file.name in DUMP_UPLOAD_PAGES:
         policy = policy.replace("connect-src 'self'", "connect-src 'self' https://estebansforge.estebanpdn.chatgpt.site")
     html = POLICY.sub(lambda match: match[1] + policy, html)

@@ -76,3 +76,25 @@ playback use the still. Record the source in `public/assets/captures/sources.jso
 Only a direct visit to Twilight Princess grants the document permission to send
 a diagnostic ZIP. When entering from the collection, the report section opens
 the standalone form in a new tab before the visitor enters any information.
+
+## Download statistics
+
+The download summary shares the release label on each port page. Collection and
+Progress open the cross-port view, which also includes Mutiny. Its ten public
+repositories are listed in `src/features/downloads/download-data.mjs`.
+
+Each uploaded file contributes its GitHub Releases counter once. The four views
+show all files, playable packages (CIA, 3DSX and confirmed game ZIPs), QR images,
+or extras. A QR image request is not proof of a scan. The store and FBI use
+GitHub's release URLs, so there is no second counter to add. The numbers include
+public prereleases. Drafts, private repositories, external mirrors and assets
+that GitHub no longer lists are outside this data. The counts measure file
+requests, not unique players or successful installs.
+
+The build reads `public/data/port-downloads.json`. The browser checks visible
+stats hourly and saves each complete repository reading locally. A failed page
+leaves the previous count and check date intact. If GitHub limits requests, the
+browser waits for the reset. No visitors need an API token. To refresh the
+bundled fallback locally with GitHub CLI, run `npm run downloads:refresh` and
+then `npm test`. Neither command commits or publishes. Check any new ZIP
+layout before classifying it as a game package.

@@ -1,28 +1,213 @@
-/* Shared release metadata inherits each project's visual theme. */
-body .port-release {
+/* Keep the release links and the stats button on one typographic scale.
+   Allow the whole control to move to the next row before splitting its label. */
+.port-release {
+  container: release / inline-size;
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem;
-  margin: 1rem 0;
-  font:
-    600 0.75rem/1.5 system-ui,
-    sans-serif;
-  letter-spacing: 0.02em;
+  gap: 8px;
+  max-width: 464px;
+  margin: 18px 0;
+  font-size: 13px;
+  line-height: 1.3;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-shadow: none;
 }
-body .port-release > a,
-body .port-release > span {
-  display: inline-block;
-  padding: 0.35rem 0.65rem;
-  border: 1px solid currentColor;
-  border-radius: 999px;
+.port-release > :is(a, span, button) {
+  box-sizing: border-box;
+  flex: 1 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 36px;
+  max-width: 100%;
+  margin: 0;
+  padding: 6px 12px;
+  border: 1px solid var(--release-edge, currentColor);
+  border-radius: var(--release-radius, 4px);
+  box-shadow: var(--release-shadow, none);
+  background: var(--release-surface, transparent);
+  font: inherit;
+  font-variant-numeric: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  text-shadow: inherit;
   color: inherit;
   text-decoration: none;
+  text-align: center;
 }
-body .port-release > a:hover {
+.port-release > :is(a, button:enabled) {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.port-release .dl-trigger strong {
+  color: inherit;
+  font: inherit;
+  font-variant-numeric: inherit;
+}
+.port-release .dl-more {
+  display: inline-flex;
+  white-space: nowrap;
+  align-items: center;
+  gap: 4px;
+  padding-left: 10px;
+  margin-left: 2px;
+  border-left: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+  color: var(--release-accent, inherit);
+}
+.port-release .dl-trigger svg {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  color: var(--release-accent, inherit);
+}
+.port-release .dl-more svg {
+  width: 12px;
+  height: 12px;
+}
+.port-release > :is(a, button:enabled):hover {
+  border-color: currentColor;
   text-decoration: underline;
+  text-underline-offset: 3px;
 }
-body .port-release > a:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 3px;
+.port-release > :is(a, button):focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+
+/* Let a pair of channels share the available space above one full-width control. */
+.port-release:has(> a + a) > a {
+  flex-basis: 0;
+  min-width: max-content;
+}
+.port-release > a + a + .dl-trigger {
+  flex-basis: 100%;
+}
+@media (pointer: coarse) {
+  .port-release > :is(a, span, button) {
+    min-height: 44px;
+  }
+}
+@container release (width < 336px) {
+  .port-release > :is(a, span, button) {
+    padding-inline: 8px;
+    gap: 6px;
+  }
+  .port-release .dl-more {
+    padding-left: 8px;
+    margin-left: 0;
+  }
+}
+@container release (width < 288px) {
+  .port-release .dl-qualifier {
+    display: none;
+  }
+}
+@container release (width < 260px) {
+  .port-release .dl-more svg {
+    display: none;
+  }
+}
+@container release (width < 230px) {
+  .port-release .dl-trigger > svg {
+    display: none;
+  }
+}
+
+/* Paper, cloth and ink on the two Zelda guides. */
+.cover-copy .port-release {
+  --release-edge: #80551e;
+  --release-surface: #fff4c552;
+  --release-shadow: inset 0 1px #fff9d5a6, 0 1px #95612638;
+  --release-radius: 6px;
+  --release-accent: var(--forest-deep);
+  font: 600 15px/1.25 var(--body);
+  color: var(--ink);
+}
+[data-game='alttp'] .port-release {
+  --release-edge: #c3ac70;
+  --release-surface: #0c221be0;
+  --release-accent: #f3d48b;
+  --release-radius: 2px;
+  color: var(--cream);
+  max-width: 350px;
+  font-weight: 600;
+}
+@media (max-width: 760px) {
+  [data-game='alttp'] .port-release {
+    margin-inline: auto;
+  }
+}
+
+/* Console menu controls use their page's pixel font, including the count. */
+.sf-hero .port-release {
+  --release-edge: #98b4c9;
+  --release-surface: #162639c9;
+  --release-accent: #86f5e9;
+  --release-radius: 2px;
+  max-width: 416px;
+  font-size: 14px;
+}
+.welcome-body .port-release {
+  --release-edge: #222;
+  --release-surface: #d6d6d6;
+  --release-shadow: inset 2px 2px white, inset -2px -2px #888;
+  --release-accent: #000080;
+  --release-radius: 0;
+  grid-column: 1;
+  max-width: 300px;
+  font-size: 14px;
+  color: #171717;
+}
+.welcome-body .port-release > :active {
+  box-shadow:
+    inset 2px 2px #888,
+    inset -2px -2px white;
+}
+.ds-hero-content .port-release {
+  --release-edge: #617a8c;
+  --release-surface: #fff var(--ds-menu-gradient) repeat-x left bottom / 96px 42px;
+  --release-shadow: inset 0 0 0 2px white, 1px 2px #33404e33;
+  --release-radius: 1px;
+  --release-accent: #224e70;
+  font-size: 16px;
+  font-weight: 400;
+  color: #202d38;
+  margin: 20px auto;
+}
+.vb-hero .port-release {
+  --release-edge: #c34e5c;
+  --release-surface: #250c14;
+  --release-accent: #ff969b;
+  max-width: 444px;
+  --release-radius: 0;
+  font-size: 14px;
+  color: var(--vb-cream);
+}
+
+/* Match each game's existing action buttons. */
+[data-game='kart'] .port-release {
+  --release-edge: #fff5cfb0;
+  --release-surface: #191637d9;
+  --release-shadow: 2px 2px #0d092b7a;
+  --release-accent: #ffe475;
+  --release-radius: 3px;
+  max-width: 362px;
+  color: white;
+  font-weight: 800;
+}
+.w3-hero .port-release {
+  --release-edge: var(--w3-line);
+  --release-surface: linear-gradient(#35699f, #173f70);
+  --release-shadow: inset 0 2px #8bb1d6, 0 2px #123a69;
+  --release-accent: var(--w3-gold);
+  --release-radius: 18px;
+  width: calc(100% - 4px);
+  margin-bottom: 4px;
+  font: 400 14px/1.35 var(--w3-menu);
+  text-shadow: 1px 1px #071222;
+}
+.w3-hero .port-release > :is(a, button) {
+  border-width: 2px;
 }

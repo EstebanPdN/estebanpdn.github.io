@@ -1,5 +1,6 @@
 """Check release labels independently of page layout and development progress."""
 from pathlib import Path
+import json
 import sys
 import unittest
 
@@ -52,6 +53,21 @@ class PortReleaseTests(unittest.TestCase):
         html = render_release_metadata('<!-- port-release: sm64ds -->', ROOT)
         self.assertIn('EstebanPdN/super-mario-64-3ds/releases/tag/v1.0', html)
         self.assertIn('Stable release · v1.0', html)
+
+    def test_download_buttons_use_all_files_and_keep_the_port_identity(self):
+        snapshot = json.loads((ROOT / 'public/data/port-downloads.json').read_text())
+        total = 0
+        for project, record in snapshot.items():
+            subtotal = sum(f['count'] for version in record['versions'] for f in version['files'])
+            total += subtotal
+            if project == 'mutiny':
+                continue  # The catalog lists it but there is no standalone page.
+            markup = render_release_metadata(f'<!-- port-release: {project} -->', ROOT)
+            self.assertIn(f'data-dl-open="{project}"', markup)
+            self.assertIn(f'data-dl-count>{subtotal:,}</strong>', markup)
+        overview = render_release_metadata('<!-- port-downloads -->', ROOT)
+        self.assertIn('data-dl-open="all"', overview)
+        self.assertIn(f'data-dl-count>{total:,}</strong>', overview)
 
     def test_unknown_project_fails_the_build(self):
         with self.assertRaises(KeyError):

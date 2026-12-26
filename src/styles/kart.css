@@ -1436,19 +1436,24 @@ kbd {
   .kart-nav > div {
     gap: 16px;
   }
+  /* A wrapped release group must not push the copy or button into the race tag. */
   .kart-hero {
-    min-height: 690px;
+    --race-height: clamp(230px, 60vw, 340px);
+    padding-bottom: var(--race-height);
   }
-  .hero-art {
-    object-position: 63% 100%;
-    height: 64%;
+  .hero-art,
+  .hero-shade {
+    height: calc(var(--race-height) + 68px);
     top: auto;
     bottom: 0;
   }
+  .hero-art {
+    object-position: 63% 100%;
+  }
   .hero-shade {
     background:
-      linear-gradient(180deg, #242365 0%, #242365 29%, #24236585 46%, transparent 68%),
-      linear-gradient(0deg, #101331d9, transparent 23%);
+      linear-gradient(#252364, #252364c9 44px, transparent 50%),
+      linear-gradient(0deg, #101331e6, transparent 40%);
   }
   .hero-copy {
     width: 100%;
@@ -1463,6 +1468,7 @@ kbd {
   }
   .hero-copy h1 > span {
     font-size: 45px;
+    text-wrap: balance;
   }
   .hero-copy h1 > span br {
     display: none;

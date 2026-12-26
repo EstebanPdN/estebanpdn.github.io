@@ -3066,8 +3066,13 @@ body {
   }
 }
 
-/* The release labels share the logo box at every responsive breakpoint. */
+/* Keep the controls centered under the logo and clear of the angled ribbon. */
 .cover-copy > .port-release {
-  justify-content: center;
-  margin-top: 0.5rem;
+  margin-block: 16px 24px;
+}
+@media (max-width: 480px) {
+  .cover-copy > .port-release {
+    width: min(100%, 310px);
+    max-width: none;
+  }
 }

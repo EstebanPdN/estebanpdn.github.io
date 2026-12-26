@@ -9,6 +9,8 @@
   "game-gallery.js": "src/shared/game-gallery.js",
   "game.js": "src/shared/game.js",
   "dual.js": "src/features/collection/dual.js",
+  "downloads.js": "src/features/downloads/downloads.js",
+  "download-data.mjs": "src/features/downloads/download-data.mjs",
   "community.js": "src/features/community/community.js",
   "community-data.mjs": "src/features/community/community-data.mjs",
   "info-community.js": "src/features/community/info-community.js",
