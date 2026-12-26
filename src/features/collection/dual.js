@@ -121,11 +121,67 @@ const consoleMedia = {
       'captures/legend-of-doom/sword-cave.webp',
     ],
   },
+  sm64ds: {
+    name: 'Super Mario 64 DS',
+    platform: 'NINTENDO DS → NINTENDO 3DS',
+    description: 'Move with the Circle Pad.\nKeep the map below.',
+    logo: ['logos/super-mario-64-ds-clean.svg', 1925, 992, '0 0 1925 992'],
+    top: [
+      'captures/super-mario-64-ds/castle-grounds.mp4',
+      720,
+      240,
+      '0 0 400 240',
+      'captures/super-mario-64-ds/castle-grounds.webp',
+    ],
+    bottom: [
+      'captures/super-mario-64-ds/castle-grounds.mp4',
+      720,
+      240,
+      '400 0 320 240',
+      'captures/super-mario-64-ds/castle-grounds.webp',
+    ],
+  },
+  // These three have stills only: without a poster, setScreen() never asks for a video.
+  viper: {
+    name: 'Red Viper Color',
+    platform: 'VIRTUAL BOY → NINTENDO 3DS',
+    description: 'Virtual Boy in color.\nPainted palettes and 3D.',
+    logo: ['forge-store/banners/rvc-logo.webp', 416, 326, '0 0 416 326'],
+    top: ['captures/red-viper-color/golf.webp', 720, 240, '0 0 400 240'],
+    bottom: ['captures/red-viper-color/golf.webp', 720, 240, '400 0 320 240'],
+  },
+  worms: {
+    name: 'Worms 3D',
+    platform: 'GAMECUBE → NEW NINTENDO 3DS',
+    description: 'Aim your shot.\nWatch the radar below.',
+    logo: ['worms/logo.webp', 1200, 600, '0 0 1200 600'],
+    top: ['captures/worms-3d/tower.webp', 720, 240, '0 0 400 240'],
+    bottom: ['captures/worms-3d/tower.webp', 720, 240, '400 0 320 240'],
+  },
+  mutiny: {
+    name: 'Mutiny',
+    platform: 'FLASH → NINTENDO 3DS',
+    description: 'Pull back, let go.\nThrow with the stylus.',
+    logo: ['forge-store/banners/mutiny-logo.webp', 632, 216, '0 0 632 216'],
+    top: ['captures/mutiny/aim.webp', 720, 240, '0 0 400 240'],
+    bottom: ['captures/mutiny/aim.webp', 720, 240, '400 0 320 240'],
+  },
 };
 const dual = document.getElementById('dual');
 const projectButtons = [...dual.querySelectorAll('[data-console]')];
 const railButtons = projectButtons.filter((button) => button.classList.contains('rail-project'));
-const gameKeys = ['alttp', 'minish', 'kart', 'doom', 'starwing', 'dusklight'];
+const gameKeys = [
+  'alttp',
+  'minish',
+  'kart',
+  'doom',
+  'starwing',
+  'dusklight',
+  'sm64ds',
+  'viper',
+  'worms',
+  'mutiny',
+];
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const phoneLayout = window.matchMedia('(max-width: 900px)');
 const initialPage = ['#progress', '#info'].includes(location.hash)
@@ -143,6 +199,10 @@ const mobileLogoBounds = {
   starwing: '0 22 254 82',
   doom: '518 125 1310 1005',
   dusklight: '0 0 1200 828',
+  sm64ds: '0 0 1925 992',
+  viper: '0 0 416 326',
+  worms: '0 0 1200 600',
+  mutiny: '0 0 632 216',
 };
 let currentGame = 'kart';
 let requestedGame = currentGame,
@@ -317,7 +377,6 @@ function replaceScreen(id, data, label) {
   previous.replaceWith(next);
 }
 function revealSelectedTitle() {
-  if (!phoneLayout.matches) return;
   const strip = dual.querySelector('.dual-rail'),
     card = strip.querySelector('.selected');
   if (!card) return;
@@ -652,6 +711,31 @@ swipeSurface.addEventListener('pointerup', (event) => {
   )
     stepGame(dx < 0 ? 1 : -1);
 });
+
+// The title strip has no scrollbar: trackpads and touch scroll it natively, a mouse can drag it.
+const titleStrip = dual.querySelector('.dual-rail');
+let stripDrag = null;
+titleStrip.addEventListener('pointerdown', (event) => {
+  holdCarousel();
+  if (event.pointerType !== 'mouse' || event.button !== 0) return;
+  stripDrag = { x: event.clientX, left: titleStrip.scrollLeft, moved: false };
+});
+window.addEventListener('pointermove', (event) => {
+  if (!stripDrag) return;
+  const dx = event.clientX - stripDrag.x;
+  if (!stripDrag.moved && Math.abs(dx) < 6) return;
+  stripDrag.moved = true;
+  titleStrip.classList.add('is-dragging');
+  titleStrip.scrollLeft = stripDrag.left - dx;
+});
+function endStripDrag() {
+  stripDrag = null;
+  titleStrip.classList.remove('is-dragging');
+}
+window.addEventListener('pointerup', endStripDrag);
+window.addEventListener('pointercancel', endStripDrag);
+titleStrip.addEventListener('dragstart', (event) => event.preventDefault());
+titleStrip.addEventListener('wheel', holdCarousel, { passive: true });
 
 document.querySelector('.preview-play').addEventListener('click', () => {
   if (reduceMotion.matches) return;

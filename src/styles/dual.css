@@ -36,6 +36,22 @@
   --accent: #8e8450;
   --accent-rgb: 142, 132, 80;
 }
+.dual[data-game='sm64ds'] {
+  --accent: #4f8a4a;
+  --accent-rgb: 79, 138, 74;
+}
+.dual[data-game='viper'] {
+  --accent: #a4525a;
+  --accent-rgb: 164, 82, 90;
+}
+.dual[data-game='worms'] {
+  --accent: #5b7f95;
+  --accent-rgb: 91, 127, 149;
+}
+.dual[data-game='mutiny'] {
+  --accent: #b0673f;
+  --accent-rgb: 176, 103, 63;
+}
 .dual:before {
   content: '';
   position: absolute;
@@ -335,20 +351,35 @@
 }
 .dual-rail {
   grid-column: 1/-1;
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  /* Each title is as long as its name; the strip scrolls sideways without a bar. */
+  display: flex;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
   gap: 13px;
   margin: 14px 0 0;
   width: 100%;
-  padding: 17px 0 0;
+  min-width: 0;
+  padding: 17px 4px 10px;
   border-top: 1px solid #6f8b951c;
+}
+.dual-rail::-webkit-scrollbar {
+  display: none;
+}
+.dual-rail.is-dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+.dual-rail.is-dragging .rail-project {
+  pointer-events: none;
 }
 .rail-project {
   position: relative;
   display: flex;
+  flex: 0 0 auto;
   align-items: center;
   gap: 12px;
-  min-width: 0;
+  white-space: nowrap;
   border-radius: 18px;
   text-align: left;
   padding: 13px 12px;
@@ -381,9 +412,8 @@
   padding: 4px;
 }
 .rail-number {
-  position: absolute;
-  bottom: 6px;
-  right: 10px;
+  order: 1;
+  align-self: flex-end;
   font-size: 10px;
   color: #98a7ad;
   font-weight: 600;
@@ -670,19 +700,6 @@
   .feature-position {
     font-size: 12px;
   }
-  .rail-project {
-    flex-direction: column;
-    text-align: center;
-    gap: 6px;
-    font-size: 12px;
-    min-height: 92px;
-    padding: 11px 6px;
-  }
-  .rail-thumb {
-    width: 55px;
-    height: 37px;
-    flex-basis: 37px;
-  }
   .rail-number {
     display: none;
   }
@@ -796,18 +813,9 @@
     grid-column: 1;
     grid-row: 3;
     gap: 9px;
-    display: flex;
-    overflow-x: auto;
     padding: 13px 4px 14px;
     margin: 0 -4px;
-    scroll-snap-type: x proximity;
     width: calc(100% + 8px);
-  }
-  .rail-project {
-    flex: 0 0 108px;
-    min-height: 95px;
-    font-size: 12px;
-    scroll-snap-align: center;
   }
   .rail-project:hover {
     transform: none;
@@ -1928,7 +1936,6 @@
   .dual-rail {
     grid-column: 1;
     grid-row: 6;
-    display: flex;
     width: 100%;
     margin: 20px 0 0;
     padding: 16px 4px 14px;
@@ -2062,9 +2069,9 @@
     font-size: 22px;
   }
   .dual-rail {
-    gap: 18px;
+    gap: 14px;
     margin: 0;
-    padding: 20px 0 0;
+    padding: 20px 4px 10px;
   }
   .rail-project {
     min-height: 76px;
@@ -2468,11 +2475,6 @@
   }
   .dual-rail {
     gap: 12px;
-  }
-  .rail-project {
-    flex: 1 0 0;
-    min-width: 0;
-    min-height: 92px;
   }
 }
 @media (max-width: 600px) {
@@ -3465,11 +3467,10 @@
     gap: 10px;
   }
   .rail-project {
-    flex: 0 0 134px;
-    min-height: 80px;
-    padding: 10px 8px;
-    font-size: 11px;
-    gap: 5px;
+    min-height: 60px;
+    padding: 10px 16px 10px 10px;
+    font-size: 13px;
+    gap: 10px;
   }
   .dual .rail-thumb.game-icon {
     width: 36px;
@@ -3557,12 +3558,6 @@
   .info-card-body p {
     font-size: 13px;
     line-height: 1.6;
-  }
-  .dual-rail {
-    scrollbar-width: none;
-  }
-  .dual-rail::-webkit-scrollbar {
-    display: none;
   }
 }
 

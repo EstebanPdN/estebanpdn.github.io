@@ -120,7 +120,7 @@ for (const [engineName, browserType] of [
       'Reduced motion uses stills',
     );
     const rail = collection.locator('.rail-project');
-    assert.equal(await rail.count(), 6);
+    assert.equal(await rail.count(), 10);
     for (const button of await rail.all()) {
       await button.press('Enter');
       const key = await button.getAttribute('data-console');
