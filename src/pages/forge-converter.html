@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en"
+  ><head
+    ><meta charset="utf-8" /><meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'"
+    /><meta name="referrer" content="strict-origin-when-cross-origin" /><meta
+      name="viewport"
+      content="width=device-width,initial-scale=1"
+    /><meta
+      name="description"
+      content="Convert your own ROM or disc for my 3DS ports, in your browser or with the app for Windows, macOS and Linux."
+    /><title>forge.converter · Esteban’s Forge</title
+    ><link rel="stylesheet" href="styles.css" /><link
+      rel="stylesheet"
+      href="forge-surface.css"
+    /><link rel="stylesheet" href="forge-store-showcase.css" /><link
+      rel="stylesheet"
+      href="forge-store.css"
+    /><link rel="stylesheet" href="forge-converter.css" /><script src="theme.js"></script
+    ><script src="page-transitions.js"></script
+    ><link rel="stylesheet" href="page-transitions.css" /><link
+      rel="stylesheet"
+      href="interaction-motion.css"
+    /><script src="interaction-motion.js"></script
+    ><link rel="stylesheet" href="forge-header.css" /><script src="forge-header.js" defer></script
+    ><script src="converter.js" defer></script
+    ><link
+      rel="icon"
+      type="image/svg+xml"
+      href="/icons/hub-20261014/estebans-forge/favicon.svg"
+    /><link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/icons/hub-20261014/estebans-forge/favicon-32.png"
+    /><link
+      rel="icon"
+      sizes="16x16 32x32 48x48"
+      href="/icons/hub-20261014/estebans-forge/favicon.ico"
+    /><link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/icons/hub-20261014/estebans-forge/apple-touch-icon.png"
+    /><link
+      rel="apple-touch-icon-precomposed"
+      sizes="180x180"
+      href="/icons/hub-20261014/estebans-forge/apple-touch-icon.png"
+    /><link rel="manifest" href="/manifest.webmanifest?v=hub-20261014" /> </head
+  ><body class="forge-surface store-page converter-page"
+    ><!-- forge-header -->
+    <main class="store-main" aria-labelledby="converter-title">
+      <section class="store-hero converter-hero fs-theme" aria-labelledby="converter-title">
+        <div class="store-hero-inner">
+          <div class="store-hero-copy">
+            <a class="store-back" href="index.html#collection"
+              ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6" /></svg
+              >Collection</a
+            >
+            <div class="store-hero-brand"
+              ><span class="fs-mark"
+                ><img
+                  src="assets/brand/estebans-forge-icon.png"
+                  alt=""
+                  width="56"
+                  height="56" /></span
+              ><span class="fs-wordmark" aria-hidden="true"><b>forge.</b>converter</span></div
+            >
+            <h1 class="store-hero-title" id="converter-title"
+              ><span class="sr-only">forge.converter: </span
+              ><span class="store-title-line">Your own games,</span
+              ><em class="store-title-line">ready for my ports.</em></h1
+            >
+            <p class="store-hero-lede"
+              >Some ports need the game data from your own disc or ROM. Convert it here, in your
+              browser, or with the app. Both work on your computer and make the same data.</p
+            >
+            <div class="fs-actions"
+              ><a class="fs-button is-primary" href="#online"
+                >Convert online
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 5v14m-6-6 6 6 6-6" /></svg></a
+              ><a class="fs-button" href="#download">Download the app</a></div
+            >
+          </div>
+          <!-- forge-store: converter -->
+        </div>
+      </section>
+
+      <div class="store-body">
+        <section class="store-section cv-online" id="online" aria-labelledby="online-title">
+          <div class="store-heading"
+            ><p class="store-eyebrow">Online</p><h2 id="online-title">Convert in your browser</h2
+            ><p
+              >Pick a port and choose your file. The page does the work on your computer: your game
+              is never uploaded.</p
+            ></div
+          >
+          <div class="cv-panel" id="converter" data-state="ready">
+            <div class="cv-ports" role="group" aria-label="Port"
+              ><button
+                type="button"
+                class="cv-port"
+                data-port="zeldatp"
+                data-name="Twilight Princess 3D"
+                data-formats="ISO or RVZ"
+                data-accept=".iso,.rvz"
+                data-output="data.twilight"
+                data-folder="/3ds/zeldatp/"
+                data-note="USA or European disc, revision 0. Needs 6 GB of free disk space, and takes a while: keep this page open."
+                data-art="assets/forge-store/banners/dusklight-art.webp"
+                data-logo="assets/forge-store/banners/dusklight-logo.webp"
+                aria-pressed="true"
+                ><img
+                  src="assets/forge-store/icons/dusklight.webp"
+                  alt=""
+                  width="64"
+                  height="64"
+                /><span
+                  ><strong>Twilight Princess 3D</strong><small>GameCube · ISO or RVZ</small></span
+                ></button
+              ><button
+                type="button"
+                class="cv-port"
+                data-port="worms"
+                data-name="Worms 3D"
+                data-formats="ISO or RVZ"
+                data-accept=".iso,.rvz"
+                data-output="assets.worms"
+                data-folder="/3ds/worms3ds/"
+                data-note="European disc (GWMP8P)."
+                data-art="assets/forge-store/banners/worms-art.webp"
+                data-logo="assets/forge-store/banners/worms-logo.webp"
+                aria-pressed="false"
+                ><img
+                  src="assets/forge-store/icons/worms.webp"
+                  alt=""
+                  width="64"
+                  height="64"
+                /><span><strong>Worms 3D</strong><small>GameCube · ISO or RVZ</small></span></button
+              ><button
+                type="button"
+                class="cv-port"
+                data-port="mk64"
+                data-name="Mario Kart 64"
+                data-formats="Z64, N64 or V64"
+                data-accept=".z64,.n64,.v64"
+                data-output="mk64.o2r"
+                data-folder="/3ds/MK64/"
+                data-note="Original USA ROM. Keep mk64.z64 in the same folder."
+                data-art="assets/forge-store/banners/mk64-art.webp"
+                data-logo="assets/forge-store/banners/mk64-logo.webp"
+                aria-pressed="false"
+                ><img src="assets/forge-store/icons/mk64.webp" alt="" width="64" height="64" /><span
+                  ><strong>Mario Kart 64</strong><small>Nintendo 64 · Z64, N64 or V64</small></span
+                ></button
+              ><button
+                type="button"
+                class="cv-port"
+                data-port="sm64ds"
+                data-name="Super Mario 64 DS"
+                data-formats="NDS"
+                data-accept=".nds"
+                data-output="data.sm64ds"
+                data-folder="/3ds/sm64ds/"
+                data-note="European ROM (ASMP), revision 0."
+                data-art="assets/forge-store/banners/sm64ds-art.webp"
+                data-logo="assets/forge-store/banners/sm64ds-logo.webp"
+                aria-pressed="false"
+                ><img
+                  src="assets/forge-store/icons/sm64ds.webp"
+                  alt=""
+                  width="64"
+                  height="64"
+                /><span
+                  ><strong>Super Mario 64 DS</strong><small>Nintendo DS · NDS</small></span
+                ></button
+              ></div
+            >
+            <div class="cv-stage">
+              <img
+                class="cv-art"
+                id="cv-art"
+                src="assets/forge-store/banners/dusklight-art.webp"
+                alt=""
+              />
+              <img
+                class="cv-logo"
+                id="cv-logo"
+                src="assets/forge-store/banners/dusklight-logo.webp"
+                alt=""
+              />
+              <div class="cv-zone" id="cv-zone">
+                <p class="cv-title" id="cv-title" role="status">Drop your ISO or RVZ here</p>
+                <p class="cv-note" id="cv-note"
+                  >USA or European disc, revision 0. Needs 6 GB of free disk space, and takes a
+                  while: keep this page open.</p
+                >
+                <div class="cv-progress" id="cv-progress" hidden
+                  ><div
+                    class="cv-bar"
+                    id="cv-bar"
+                    role="progressbar"
+                    aria-label="Conversion"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                    ><i></i></div
+                  ><p><span id="cv-time"></span><output id="cv-value">0 %</output></p></div
+                >
+                <div class="cv-actions">
+                  <button type="button" class="fs-button is-primary" id="cv-choose"
+                    >Choose your file</button
+                  >
+                  <a class="fs-button is-primary" id="cv-save" hidden>Save</a>
+                  <a class="fs-button" id="cv-extra" hidden>Save</a>
+                  <button type="button" class="fs-button" id="cv-cancel" hidden>Cancel</button>
+                  <button type="button" class="fs-button" id="cv-again" hidden
+                    >Convert another</button
+                  >
+                </div>
+                <input
+                  type="file"
+                  id="cv-file"
+                  class="sr-only"
+                  tabindex="-1"
+                  aria-label="Your game"
+                  accept=".iso,.rvz"
+                />
+              </div>
+            </div>
+            <p class="cv-target" id="cv-target"
+              >You get <code>data.twilight</code>. Copy it to <code>/3ds/zeldatp/</code> on the SD
+              card.</p
+            >
+          </div>
+          <div class="cv-direct"
+            ><h3>These ports read your ROM as it is</h3
+            ><ul
+              ><li
+                ><img
+                  src="assets/forge-store/icons/alttp.webp"
+                  alt=""
+                  width="52"
+                  height="52"
+                /><span
+                  ><a href="a-link-to-the-past.html">A Link to the Past</a
+                  ><small
+                    >Your clean USA .sfc or .smc goes in <code>/3ds/Zelda 3DS/</code></small
+                  ></span
+                ></li
+              ><li
+                ><img
+                  src="assets/forge-store/icons/minish.webp"
+                  alt=""
+                  width="52"
+                  height="52"
+                /><span
+                  ><a href="the-minish-cap.html">The Minish Cap</a
+                  ><small
+                    >Your USA or European .gba goes in <code>/3ds/The Minish Cap 3DS/</code></small
+                  ></span
+                ></li
+              ><li
+                ><img
+                  src="assets/forge-store/icons/starwing.webp"
+                  alt=""
+                  width="52"
+                  height="52"
+                /><span
+                  ><a href="star-fox.html">Starwing</a
+                  ><small>Your .sfc or .smc goes in <code>/3ds/Starwing/</code></small></span
+                ></li
+              ></ul
+            ></div
+          >
+        </section>
+
+        <section class="store-section" id="download" aria-labelledby="download-title">
+          <div class="store-heading"
+            ><p class="store-eyebrow">Download</p><h2 id="download-title">Get the app</h2
+            ><p
+              >It converts the same four games without a connection, resumes Twilight Princess if
+              you stop it, and also converts Twilight Princess saves.</p
+            ></div
+          >
+          <ul class="cv-systems"
+            ><li
+              ><a
+                class="cv-system"
+                data-system="windows"
+                href="https://github.com/EstebanPdN/forge-3ds-converter/releases/latest/download/Forge-3DS-Converter-windows-x64.zip"
+                ><span class="cv-system-icon"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M3 5.5 10.5 4v7.5H3ZM12.5 3.7 21 2.5v9h-8.5ZM3 13h7.5v7.5L3 19ZM12.5 13H21v9l-8.5-1.4Z"
+                    /></svg></span
+                ><span><strong>Windows</strong><small>64-bit · Windows 10 or later</small></span
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 4v11m-4.5-4.5L12 15l4.5-4.5M5 19.5h14" /></svg></a></li
+            ><li
+              ><a
+                class="cv-system"
+                data-system="mac-arm"
+                href="https://github.com/EstebanPdN/forge-3ds-converter/releases/latest/download/Forge-3DS-Converter-mac-arm64.zip"
+                ><span class="cv-system-icon"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="4" y="4.5" width="16" height="11" rx="1.6" />
+                    <path d="M2 19h20" /></svg></span
+                ><span><strong>Mac with Apple silicon</strong><small>M1 or later</small></span
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 4v11m-4.5-4.5L12 15l4.5-4.5M5 19.5h14" /></svg></a></li
+            ><li
+              ><a
+                class="cv-system"
+                data-system="mac-intel"
+                href="https://github.com/EstebanPdN/forge-3ds-converter/releases/latest/download/Forge-3DS-Converter-mac-intel.zip"
+                ><span class="cv-system-icon"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="4" y="4.5" width="16" height="11" rx="1.6" />
+                    <path d="M2 19h20" /></svg></span
+                ><span><strong>Mac with Intel</strong><small>macOS 14 or later</small></span
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 4v11m-4.5-4.5L12 15l4.5-4.5M5 19.5h14" /></svg></a></li
+            ><li
+              ><a
+                class="cv-system"
+                data-system="linux"
+                href="https://github.com/EstebanPdN/forge-3ds-converter/releases/latest/download/Forge-3DS-Converter-linux-x64.tar.gz"
+                ><span class="cv-system-icon"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="16" rx="2" />
+                    <path d="m7 9 3 3-3 3M12.5 15H17" /></svg></span
+                ><span><strong>Linux</strong><small>64-bit</small></span
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 4v11m-4.5-4.5L12 15l4.5-4.5M5 19.5h14" /></svg></a></li
+          ></ul>
+          <p class="cv-releases"
+            ><a
+              href="https://github.com/EstebanPdN/forge-3ds-converter/releases/latest"
+              target="_blank"
+              rel="noreferrer"
+              >Release notes</a
+            ></p
+          >
+        </section>
+
+        <section class="store-section" id="faq" aria-labelledby="faq-title">
+          <div class="store-heading"
+            ><p class="store-eyebrow">Good to know</p><h2 id="faq-title">Questions</h2></div
+          >
+          <div class="store-faq">
+            <details open
+              ><summary>Is my ROM uploaded?</summary
+              ><p
+                >No. The page downloads the converter and runs it on your computer. Your game and
+                the result stay there.</p
+              ></details
+            >
+            <details
+              ><summary>Which browser do I need?</summary
+              ><p
+                >A current Chrome, Edge, Firefox or Safari. Twilight Princess needs a computer and a
+                normal window, because private windows have too little disk space.</p
+              ></details
+            >
+            <details
+              ><summary>Can I close the page while it works?</summary
+              ><p
+                >No. The conversion ends with the page and starts again from zero. The app can stop
+                Twilight Princess and resume it later.</p
+              ></details
+            >
+            <details
+              ><summary>It says that my file is not supported</summary
+              ><p
+                >Each port needs one exact version of the game, shown above. Modified, translated or
+                incomplete copies do not work.</p
+              ></details
+            >
+            <details
+              ><summary>Does it include any game?</summary
+              ><p>No. You need your own copy.</p></details
+            >
+          </div>
+          <p class="store-legal"
+            >It uses <a href="https://pyodide.org" target="_blank" rel="noreferrer">Pyodide</a>,
+            <a href="https://github.com/HarbourMasters/Torch" target="_blank" rel="noreferrer"
+              >Torch</a
+            >, Zstandard, LZ4 and rg_etc1.
+            <a href="converter/LICENSES.txt" target="_blank">Licenses</a>. Game names, imagery and
+            trademarks belong to their respective owners. This is an unofficial project,
+            unaffiliated with Nintendo.</p
+          >
+        </section>
+      </div>
+    </main>
+  </body></html
+>

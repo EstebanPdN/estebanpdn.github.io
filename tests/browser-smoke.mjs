@@ -10,14 +10,18 @@ const server = await serve(dist);
 const routes = (await readdir(dist)).filter((file) => file.endsWith('.html')).sort();
 assert.equal(
   routes.length,
-  19,
+  20,
   'The published route set includes Twilight Princess 3D and the four DuskLight addresses that open it',
 );
 
-for (const [engineName, browserType] of [
+// Both engines by default. "npm run test:browser -- WebKit" checks one.
+const engines = [
   ['Chromium', chromium],
   ['WebKit', webkit],
-]) {
+].filter(([name]) => !process.argv[2] || process.argv[2] === name);
+assert.ok(engines.length, 'Choose Chromium or WebKit');
+
+for (const [engineName, browserType] of engines) {
   const browser = await browserType.launch();
   try {
     const context = await browser.newContext({
@@ -178,6 +182,38 @@ for (const [engineName, browserType] of [
     assert.equal(await collection.locator('#store-empty').isVisible(), true);
     await search.fill('');
     assert.equal(await collection.locator('#store-empty').isVisible(), false);
+    await collection.goBack();
+    await collection.locator('a[href="forge-converter.html"]').first().press('Enter');
+    await collection.locator('#cv-choose').waitFor({ state: 'visible' });
+    for (const width of [360, 768, 1280]) {
+      await collection.setViewportSize({ width, height: 812 });
+      await collection.evaluate(
+        () =>
+          new Promise((resolve) =>
+            requestAnimationFrame(() => requestAnimationFrame(() => resolve())),
+          ),
+      );
+      const layout = await collection.evaluate(() => ({
+        page: document.documentElement.scrollWidth,
+        window: innerWidth,
+        wide: [...document.querySelectorAll('body *')]
+          .filter((element) => element.getBoundingClientRect().right > innerWidth + 1)
+          .slice(0, 5)
+          .map((element) => element.tagName + '.' + element.getAttribute('class')),
+      }));
+      assert.ok(
+        layout.page <= layout.window + 1,
+        engineName + ' converter overflow at ' + width + ': ' + JSON.stringify(layout),
+      );
+    }
+    // Both refusals: the page's own, and the one of the worker once it has read the file.
+    await collection.locator('.cv-port[data-port="mk64"]').click();
+    const game = { mimeType: 'application/octet-stream', buffer: Buffer.alloc(12 << 20) };
+    await collection.locator('#cv-file').setInputFiles({ ...game, name: 'game.txt' });
+    await collection.getByText('Mario Kart 64 needs a file in').waitFor();
+    game.buffer.writeUInt32BE(0x80371240);
+    await collection.locator('#cv-file').setInputFiles({ ...game, name: 'game.z64' });
+    await collection.getByText('An unmodified USA Mario Kart 64 ROM is needed').waitFor();
     await collection.goto(server.url + 'twilight-princess-3d.html#report', {
       waitUntil: 'networkidle',
     });

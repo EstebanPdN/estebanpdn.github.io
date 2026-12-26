@@ -29,5 +29,6 @@
   "store-showcase.js": "src/features/store/store-showcase.js",
   "forge-store.js": "src/features/store/forge-store.js",
   "store-stats.js": "src/features/store/store-stats.js",
+  "converter.js": "src/features/converter/converter.js",
   "store-downloads.js": "src/features/store/store-downloads.js"
 }

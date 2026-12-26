@@ -19,6 +19,7 @@ const types = {
   '.ttf': 'font/ttf',
   '.mp4': 'video/mp4',
   '.mp3': 'audio/mpeg',
+  '.wasm': 'application/wasm',
 };
 
 export async function serve(directory) {
@@ -35,11 +36,21 @@ export async function serve(directory) {
       }
       if ((await stat(path)).isDirectory()) path = resolve(path, 'index.html');
       const content = await readFile(path);
-      response.writeHead(200, {
+      const headers = {
         'Content-Type': types[extname(path)] ?? 'application/octet-stream',
         'Cache-Control': 'no-store',
-      });
-      response.end(content);
+        'Accept-Ranges': 'bytes',
+      };
+      // Like GitHub Pages. WebKit on a Mac plays no video from a server without ranges.
+      const range = /^bytes=(\d+)-(\d*)$/.exec(request.headers.range ?? '');
+      if (range && Number(range[1]) < content.length) {
+        const first = Number(range[1]);
+        const last = Math.min(range[2] ? Number(range[2]) : Infinity, content.length - 1);
+        headers['Content-Range'] = `bytes ${first}-${last}/${content.length}`;
+        response.writeHead(206, headers).end(content.subarray(first, last + 1));
+        return;
+      }
+      response.writeHead(200, headers).end(content);
     } catch {
       response.writeHead(404).end('Not found');
     }

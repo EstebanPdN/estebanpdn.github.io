@@ -868,11 +868,246 @@
   }
 }
 
-/* Collection placement, between the carousel and Released Ports. */
+/* The converter at work (tools/forge_store.py): one game every four seconds. */
+.fc-device {
+  --fc-turn: 4s;
+  --fc-round: 16s;
+}
+.fc-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  animation: fc-slide var(--fc-round) linear infinite;
+  animation-delay: calc(var(--i) * var(--fc-turn) - var(--fc-round));
+}
+.fc-slide::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, #14151af2, #14151a4d 52%, transparent);
+}
+@keyframes fc-slide {
+  0%,
+  23% {
+    opacity: 1;
+  }
+  26%,
+  97% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.fc-logo {
+  position: absolute;
+  z-index: 1;
+  left: calc(18 * var(--u));
+  bottom: calc(66 * var(--u));
+  width: calc(190 * var(--u));
+  height: calc(84 * var(--u));
+  object-fit: contain;
+  object-position: left bottom;
+  filter: drop-shadow(0 calc(2 * var(--u)) calc(4 * var(--u)) #0009);
+}
+.fc-route {
+  position: absolute;
+  z-index: 1;
+  left: calc(18 * var(--u));
+  top: calc(16 * var(--u));
+  padding: calc(4 * var(--u)) calc(9 * var(--u));
+  border-radius: 999px;
+  background: #17181dd9;
+  color: #fff;
+  font-size: calc(11 * var(--u));
+  font-weight: 800;
+}
+.fc-work {
+  position: absolute;
+  z-index: 2;
+  left: calc(18 * var(--u));
+  right: calc(18 * var(--u));
+  bottom: calc(20 * var(--u));
+  color: #fff;
+  font-size: calc(12 * var(--u));
+  font-weight: 800;
+}
+.fc-bar {
+  height: calc(8 * var(--u));
+  margin-top: calc(7 * var(--u));
+  overflow: hidden;
+  border-radius: 999px;
+  background: #ffffff38;
+}
+.fc-bar i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #ff8a1f, #ffd21f);
+  transform-origin: left;
+  animation: fc-fill var(--fc-turn) cubic-bezier(0.4, 0, 0.3, 1) infinite;
+}
+@keyframes fc-fill {
+  from {
+    transform: scaleX(0.02);
+  }
+  88%,
+  to {
+    transform: none;
+  }
+}
+.fc-device .fs-bottom-ui {
+  padding: calc(14 * var(--u)) calc(16 * var(--u));
+}
+.fc-card {
+  display: flex;
+  align-items: center;
+  gap: calc(6 * var(--u));
+  margin: 0 0 calc(8 * var(--u));
+  color: var(--fs-ink-soft);
+  font-size: calc(12 * var(--u));
+  font-weight: 800;
+}
+.fc-files {
+  display: grid;
+  gap: calc(6 * var(--u));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.fc-files li {
+  display: flex;
+  align-items: center;
+  gap: calc(9 * var(--u));
+  height: calc(42 * var(--u));
+  padding: 0 calc(10 * var(--u)) 0 calc(6 * var(--u));
+  border: 1px solid var(--fs-line);
+  border-radius: calc(10 * var(--u));
+  background: var(--fs-surface);
+  color: var(--fs-ink);
+}
+.fc-files img {
+  width: calc(30 * var(--u));
+  height: calc(30 * var(--u));
+  border-radius: calc(7 * var(--u));
+}
+.fc-files span {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  line-height: 1.2;
+}
+.fc-files b {
+  font-size: calc(12.5 * var(--u));
+}
+.fc-files small {
+  color: var(--fs-ink-soft);
+  font-size: calc(10.5 * var(--u));
+  font-weight: 700;
+}
+.fc-files svg {
+  width: calc(20 * var(--u));
+  height: calc(20 * var(--u));
+  fill: var(--fs-mint);
+  opacity: 0;
+  animation: fc-check var(--fc-round) linear infinite;
+  animation-delay: calc(var(--i) * var(--fc-turn) - var(--fc-round));
+}
+.fc-files svg path {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@keyframes fc-check {
+  0%,
+  21% {
+    opacity: 0;
+    scale: 0.4;
+  }
+  24%,
+  90% {
+    opacity: 1;
+    scale: 1;
+  }
+  94%,
+  100% {
+    opacity: 0;
+    scale: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fc-device * {
+    animation: none !important;
+  }
+  .fc-slide:first-child,
+  .fc-files svg {
+    opacity: 1;
+  }
+}
+
+/* Collection placement, between the carousel and Released Ports: the store and
+   the converter share the row, and stack on a phone. */
+.store-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 1.6vw, 24px);
+  margin: clamp(48px, 6vw, 84px) 0 0;
+}
+#dual .store-pair .fs-hero {
+  grid-template-columns: minmax(0, 1fr);
+  align-content: space-between;
+  height: 100%;
+  gap: clamp(26px, 3vw, 44px);
+  padding: clamp(28px, 3.2vw, 52px);
+}
+.store-pair .fs-device {
+  max-width: 540px;
+  justify-self: center;
+}
+.store-pair .fs-mark {
+  width: clamp(48px, 5vw, 76px);
+}
+.store-pair .fs-wordmark {
+  font-size: clamp(27px, 3.5vw, 54px);
+}
+.store-pair .fs-title {
+  font-size: clamp(24px, 2.6vw, 40px);
+}
+.store-pair .fs-lockup {
+  margin-bottom: clamp(20px, 2.2vw, 32px);
+}
+.converter-promo {
+  --fs-haze-1: rgba(221, 226, 250, 0.8);
+  --fs-haze-2: rgba(200, 236, 224, 0.6);
+}
+:root[data-theme='dark'] .converter-promo {
+  --fs-haze-1: rgba(98, 88, 190, 0.24);
+  --fs-haze-2: rgba(65, 130, 108, 0.24);
+}
+@media (max-width: 760px) {
+  .store-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .store-pair .fs-mark {
+    width: 52px;
+  }
+  .store-pair .fs-lockup {
+    gap: 12px;
+  }
+  .store-pair .fs-wordmark {
+    font-size: clamp(22px, 7.7vw, 52px);
+  }
+  .store-pair .fs-title {
+    font-size: clamp(26px, 7.4vw, 38px);
+  }
+}
 /* Spans the same width as the rail and Released Ports, framed by the same
    HOME Menu rim as the Released Ports cards (collection-cards.css). */
 #dual .store-promo {
-  margin: clamp(48px, 6vw, 84px) 0 0;
+  min-width: 0;
+  margin: 0;
   padding: 7px;
   border: 1px solid var(--home-rim-border);
   border-radius: 28px;
