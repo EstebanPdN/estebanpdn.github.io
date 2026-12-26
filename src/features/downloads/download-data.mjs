@@ -14,7 +14,7 @@ export const ports = {
 };
 
 export const portIds = Object.keys(ports);
-export const refreshMs = 60 * 60 * 1000;
+export const refreshMs = 20 * 60 * 1000;
 export const groups = { all: 'All files', game: 'Game files', qr: 'QR codes', other: 'Extras' };
 
 // These two archives include a playable 3DSX. Other ZIP files include palettes,

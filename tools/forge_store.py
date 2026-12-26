@@ -1,6 +1,7 @@
 """Render the forge.store catalog snapshot into static markup at build time.
 
 `public/data/forge-store-catalog.json` is imported by tools/sync-forge-store.py.
+`public/data/store-stats.json` has the stars and downloads (tools/refresh-store-stats.mjs).
 Pages use explicit `<!-- forge-store: name -->` markers; unknown names fail the build.
 """
 from datetime import date
@@ -20,7 +21,12 @@ TAB_ICONS = {
 
 
 def load(root):
-    return json.loads((Path(root) / 'public/data/forge-store-catalog.json').read_text())
+    folder = Path(root) / 'public/data'
+    data = json.loads((folder / 'forge-store-catalog.json').read_text())
+    stats = json.loads((folder / 'store-stats.json').read_text())['repos']
+    for app in data['apps']:
+        app.update(stats.get(app.get('repo'), {}))
+    return data
 
 
 def pretty_date(value):
@@ -77,15 +83,20 @@ def card(app):
         open_tag, close_tag, action = '<div class="store-app-link">', '</div>', ''
     icon_style = f' style="background:{escape(app["iconBackground"], quote=True)}"' if app.get('iconBackground') else ''
     icon_class = 'store-app-icon is-pixel' if app.get('pixelIcon') else 'store-app-icon'
-    stars = f'<span class="store-app-stars" aria-label="{app["stars"]} GitHub stars">★ {app["stars"]:,}</span>' if app.get('stars') else ''
+    stars, downloads = app.get('stars') or 0, app.get('downloads') or 0
+    numbers = (
+        f'<span class="store-app-numbers"><span class="store-app-stars" aria-label="{stars:,} GitHub stars"{"" if stars else " hidden"}>★ {stars:,}</span>'
+        f'<span class="store-app-downloads"{"" if downloads else " hidden"}><svg viewBox="0 0 24 24" aria-hidden="true">{GLYPHS["download"]}</svg><b>{downloads:,}</b> downloads</span></span>'
+    )
+    repo = f' data-store-repo="{escape(app["repo"], quote=True)}"' if app.get('repo') else ''
     author = 'by ' + app['author']
     forge = '<span class="store-app-forge" title="Esteban’s Forge project">Forge</span>' if 'forge' in app['tags'] else ''
     action_html = f'<span class="store-app-action">{action}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>' if action else ''
     return (
-        f'<li class="store-app" data-tags="{escape(tags, quote=True)}" data-search="{escape(search, quote=True)}">'
+        f'<li class="store-app" data-tags="{escape(tags, quote=True)}" data-search="{escape(search, quote=True)}"{repo}>'
         f'{open_tag}<span class="{icon_class}"{icon_style}><img src="{escape(app["icon"], quote=True)}" alt="" width="64" height="64" loading="lazy" decoding="async" /></span>'
-        f'<span class="store-app-body"><span class="store-app-head"><strong>{escape(app["title"])}</strong>{stars}</span>'
-        f'<span class="store-app-meta">{escape(author)} · {escape(platform_line(app))}{forge}</span>'
+        f'<span class="store-app-body"><span class="store-app-head"><strong>{escape(app["title"])}</strong></span>'
+        f'<span class="store-app-meta">{escape(author)} · {escape(platform_line(app))}{forge}</span>{numbers}'
         f'<span class="store-app-tagline">{escape(app.get("tagline") or "")}</span>'
         f'<span class="store-app-chips">{chips(app)}</span>{action_html}</span>{close_tag}</li>'
     )
@@ -133,6 +144,7 @@ def app_fields(app):
         'logo': banner.get('logo') or '',
         'logo-scale': str(banner.get('logo_scale') or 1),
         'pixel': 'true' if banner.get('pixel') else '',
+        'store-repo': app.get('repo') or '',
         'gradient': f'linear-gradient(160deg,{",".join(gradient)})' if gradient else '',
     }
 
@@ -194,6 +206,35 @@ def showcase(data):
 </div>'''
 
 
+# The ports that need their game converted, in the converter's order, with the
+# console that the game comes from, the file it makes and the folder it goes in.
+CONVERTED = (
+    ('dusklight', 'GameCube', 'data.twilight', '/3ds/zeldatp/'),
+    ('worms', 'GameCube', 'assets.worms', '/3ds/worms3ds/'),
+    ('mk64', 'Nintendo 64', 'mk64.o2r', '/3ds/MK64/'),
+    ('sm64ds', 'Nintendo DS', 'data.sm64ds', '/3ds/sm64ds/'),
+)
+
+
+def converter_showcase(data):
+    """The converter at work: each game in turn above, the SD card below. All of it is CSS."""
+    apps = {app['id']: app for app in data['apps']}
+    slides, rows = [], []
+    for index, (name, console, output, folder) in enumerate(CONVERTED):
+        banner, icon = apps[name]['banner'], escape(apps[name]['icon'], quote=True)
+        slides.append(
+            f'<div class="fc-slide" style="--i:{index}"><img class="fs-art" src="{escape(banner["art"], quote=True)}" alt="" style="object-position:{escape(banner["position"])}" />'
+            f'<img class="fc-logo" src="{escape(banner["logo"], quote=True)}" alt="" /><span class="fc-route">{console} → Nintendo 3DS</span></div>')
+        rows.append(
+            f'<li style="--i:{index}"><img src="{icon}" alt="" /><span><b>{output}</b><small>{folder}</small></span>'
+            '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.3 3 3 6-6.2"/></svg></li>')
+    return f'''<div class="fs-device fc-device is-playing" aria-hidden="true">
+<div class="fs-screen fs-top"><div class="fs-top-ui">{"".join(slides)}
+<div class="fc-work"><span>Converting on this computer</span><div class="fc-bar"><i></i></div></div></div></div>
+<div class="fs-screen fs-bottom"><div class="fs-bottom-ui"><p class="fc-card">{glyph("sd")}SD card</p><ul class="fc-files">{"".join(rows)}</ul></div></div>
+</div>'''
+
+
 def render_store(html, root):
     """Expand forge.store markers on pages that contain them."""
     if '<!-- forge-store:' not in html:
@@ -225,6 +266,8 @@ def render_store(html, root):
             return str(data.get('catalog_revision') or '')
         if name == 'showcase':
             return showcase(data)
+        if name == 'converter':
+            return converter_showcase(data)
         if name == 'ambient':
             first = next(app for app in apps if 'forge' in app['tags'])
             art = escape(first['banner']['art'] or first['icon'], quote=True)

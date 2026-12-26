@@ -59,11 +59,12 @@ def version_runtime_imports(staged):
     for name in ('community-projects.json', 'community-snapshot.json'):
         source = source.replace(f"'data/{name}'", f"'data/{name}?v={digest(staged / 'data' / name)}'")
     community.write_text(source)
-    downloads = staged / 'downloads.js'
-    source = downloads.read_text()
-    for name in ('./download-data.mjs', 'data/port-downloads.json'):
-        source = source.replace(f"'{name}'", f"'{name}?v={digest(staged / name)}'")
-    downloads.write_text(source)
+    for script in ('downloads.js', 'store-downloads.js'):
+        downloads = staged / script
+        source = downloads.read_text()
+        for name in ('./download-data.mjs', 'data/port-downloads.json'):
+            source = source.replace(f"'{name}'", f"'{name}?v={digest(staged / name)}'")
+        downloads.write_text(source)
     navigation = staged / 'page-transitions.js'
     navigation.write_text(navigation.read_text().replace("'./scene-runtime.js'", f"'./scene-runtime.js?v={digest(staged / 'scene-runtime.js')}'"))
 

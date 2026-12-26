@@ -144,6 +144,54 @@
       "source": "legend-of-doom/04-sword-cave.mp4",
       "processing": "Silent 30 fps edit starting at 1 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
       "sha256": "34d11afaa74f4a02621e102d0b2eb3e882aeb674078eff07cc1460df499feab7"
+    },
+    {
+      "file": "super-mario-64-ds/castle-grounds.webp",
+      "title": "Castle grounds — still",
+      "author": "EstebanPdN",
+      "source": "Super Mario 64 DS v1.0 trailer footage, 03_play top / bottom",
+      "processing": "Silent 30 fps edit starting at 33 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "97ec95daf266835b76893ae59fb78c84d5cb66fffa45b16ff32bb0fd4d6655a7"
+    },
+    {
+      "file": "super-mario-64-ds/castle-grounds-top.mp4",
+      "title": "Castle grounds — top screen",
+      "author": "EstebanPdN",
+      "source": "Super Mario 64 DS v1.0 trailer footage, 03_play top / bottom",
+      "processing": "Silent 30 fps edit starting at 33 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "611a8fff2736d02f95717233511656abd03faff79b8409602112ec1bbdc69787"
+    },
+    {
+      "file": "super-mario-64-ds/castle-grounds-bottom.mp4",
+      "title": "Castle grounds — bottom screen",
+      "author": "EstebanPdN",
+      "source": "Super Mario 64 DS v1.0 trailer footage, 03_play top / bottom",
+      "processing": "Silent 30 fps edit starting at 33 s. Native screen geometry, six-frame loop dissolve. The poster combines both opening frames.",
+      "sha256": "f0aa1ef4665ffea0c9dd0e2f0ff2d7ff12777e449b464b4a6a2ca2ae51bc88d1"
+    },
+    {
+      "file": "red-viper-color/golf.webp",
+      "title": "Golf and the emulator menu — still",
+      "author": "EstebanPdN",
+      "source": "red-viper/captures/golf-screen.webp and new-menu-right.png",
+      "processing": "Both screens joined side by side for the collection carousel; no other change.",
+      "sha256": "0a0c2da495a2a9d54bdcfba0e7412442ff22dde5a9c5195374fbff6f00e994f0"
+    },
+    {
+      "file": "worms-3d/tower.webp",
+      "title": "Tower match — still",
+      "author": "EstebanPdN",
+      "source": "worms/captures/tower.webp and beta-02-hud.png",
+      "processing": "Both screens joined side by side for the collection carousel; no other change.",
+      "sha256": "6381c396b4c1a58f8e24ca5cef896ddfce43f62dc24516127f53c9f49c5b75b9"
+    },
+    {
+      "file": "mutiny/aim.webp",
+      "title": "Aiming a throw — still",
+      "author": "EstebanPdN",
+      "source": "Mutiny 3DS repository, docs/images/screens/aim.png",
+      "processing": "Both screens joined side by side for the collection carousel; no other change.",
+      "sha256": "e79827bec72da6a6d5024b6da1da0f7a825c85b681ed004c0935ee936b0bcb02"
     }
   ]
 }

@@ -62,6 +62,24 @@ icons, banners and screenshots from a forge.store checkout with
 `store-showcase.js` plays the two-screen showcase on both pages; `forge-store.js` filters the
 catalog. Butterscotch stays excluded, as on the rest of the site.
 
+## forge.converter
+
+`forge-converter.html` converts a game on the visitor's computer. `src/features/converter/converter.js`
+is the page; it starts `public/converter/worker.js`, and nothing is uploaded. The results are
+those of the desktop app (forge-3ds-converter), because the same code makes them:
+
+- Twilight Princess and Super Mario 64 DS run the app's Python in Pyodide. `tools/converter-web/py/`
+  replaces what a browser lacks, above all processes. Twilight Princess shares its steps among
+  several workers (`twilight.js`) and keeps its working files in the origin private file system.
+- Mario Kart 64 and the programs of Twilight Princess are WebAssembly builds of the C++ sources
+  (`tools/converter-web/mk64/CMakeLists.txt`, `tools/converter-web/twilight/build.sh`, Emscripten 7.0.5).
+- Worms 3D (`worms.js`) and RVZ discs (`disc.js`, `disc.wasm` from `tools/converter-web/disc/disc.c`)
+  are written for the page.
+
+After a new desktop release, build those programs, run `tools/converter-web/pack.py` to refresh
+`public/converter/engine`, convert each game and compare it with the app's file. `public/converter/pyodide`
+holds five unmodified files of the `pyodide` npm package, 314.0.8.
+
 ## Downloads and playback
 
 The store page links to the repository and its releases index. The catalog sync

@@ -1,0 +1,145 @@
+{
+  "checkedAt": "2026-12-26T11:50:25.142Z",
+  "repos": {
+    "alberdura/Celeste3DS-releases": {
+      "stars": 63,
+      "downloads": 4755
+    },
+    "AleFunky/gd3ds": {
+      "stars": 168,
+      "downloads": 167411
+    },
+    "ankushKun/3dsDL": {
+      "stars": 314,
+      "downloads": 112436
+    },
+    "astronautlevel2/Anemone3DS": {
+      "stars": 1195,
+      "downloads": 2898097
+    },
+    "azahar-emu/ArticSetupTool": {
+      "stars": 192,
+      "downloads": 99419
+    },
+    "BernardoGiordano/Checkpoint": {
+      "stars": 3167,
+      "downloads": 3467632
+    },
+    "BolgarMaxym97/3ds-recorder": {
+      "stars": 183,
+      "downloads": 40142
+    },
+    "BreadChaser/PSX3D": {
+      "stars": 36,
+      "downloads": 4166
+    },
+    "bubble2k16/picodrive_3ds": {
+      "stars": 84,
+      "downloads": 192784
+    },
+    "Epic0522/MarioKartWii-3DS-Redux": {
+      "stars": 38,
+      "downloads": 0
+    },
+    "erievs/FourthTube": {
+      "stars": 203,
+      "downloads": 585276
+    },
+    "EstebanPdN/legend-of-doom-3ds": {
+      "stars": 43,
+      "downloads": 8834
+    },
+    "EstebanPdN/mario-kart-64-3ds": {
+      "stars": 272,
+      "downloads": 56690
+    },
+    "EstebanPdN/mutiny-3ds": {
+      "stars": 3,
+      "downloads": 1113
+    },
+    "EstebanPdN/red-viper-color-3ds": {
+      "stars": 9,
+      "downloads": 2287
+    },
+    "EstebanPdN/starwing-3ds": {
+      "stars": 36,
+      "downloads": 4755
+    },
+    "EstebanPdN/super-mario-64-3ds": {
+      "stars": 61,
+      "downloads": 21310
+    },
+    "EstebanPdN/twilight-princess-3d": {
+      "stars": 156,
+      "downloads": 40327
+    },
+    "EstebanPdN/worms-3ds": {
+      "stars": 3,
+      "downloads": 908
+    },
+    "EstebanPdN/zelda-alttp-3ds": {
+      "stars": 841,
+      "downloads": 144293
+    },
+    "EstebanPdN/zelda-tmc-3ds": {
+      "stars": 882,
+      "downloads": 139146
+    },
+    "hax0kartik/wumiibo": {
+      "stars": 507,
+      "downloads": 913500
+    },
+    "libretro/RetroArch": {
+      "stars": 14913,
+      "downloads": 50450
+    },
+    "masterfeizz/DaedalusX64-3DS": {
+      "stars": 383,
+      "downloads": 459164
+    },
+    "matbo87/snes9x_3ds": {
+      "stars": 102,
+      "downloads": 237454
+    },
+    "mgba-emu/mgba": {
+      "stars": 7734,
+      "downloads": 16828098
+    },
+    "mtheall/ftpd": {
+      "stars": 1759,
+      "downloads": 1588652
+    },
+    "oneup03/BanjoRecomp3D": {
+      "stars": 43,
+      "downloads": 4731
+    },
+    "oneup03/Donkey-Kong-64-3D": {
+      "stars": 33,
+      "downloads": 960
+    },
+    "oneup03/Goemon64Recomp3D": {
+      "stars": 21,
+      "downloads": 1005
+    },
+    "platonovns/sh-3ds": {
+      "stars": 24,
+      "downloads": 1566
+    },
+    "PretendoNetwork/nimbus": {
+      "stars": 289,
+      "downloads": 1468193
+    },
+    "SecondaryLifer/StarHaven": {
+      "stars": 145,
+      "downloads": 14465
+    },
+    "Steveice10/FBI": {
+      "stars": 189,
+      "downloads": 410196
+    },
+    "Universal-Team/Universal-Updater": {
+      "stars": 1369,
+      "downloads": 4495283
+    }
+  }
+}

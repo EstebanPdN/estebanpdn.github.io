@@ -1,6 +1,6 @@
 {
   "alttp": {
-    "checkedAt": "2026-12-26T05:01:03.130Z",
+    "checkedAt": "2026-12-26T11:50:14.018Z",
     "versions": [
       {
         "tag": "v4.2-E2",
@@ -16,11 +16,11 @@
           },
           {
             "name": "zelda3-3ds-v4.2-E2.3dsx",
-            "count": 450
+            "count": 451
           },
           {
             "name": "zelda3-3ds-v4.2-E2.cia",
-            "count": 1157
+            "count": 1159
           }
         ]
       },
@@ -30,19 +30,19 @@
         "files": [
           {
             "name": "QR-v4.1-github.png",
-            "count": 5902
+            "count": 5932
           },
           {
             "name": "SHA256SUMS.txt",
-            "count": 2504
+            "count": 2515
           },
           {
             "name": "zelda3-3ds-v4.1.3dsx",
-            "count": 1482
+            "count": 1495
           },
           {
             "name": "zelda3-3ds-v4.1.cia",
-            "count": 8486
+            "count": 8530
           }
         ]
       },
@@ -52,7 +52,7 @@
         "files": [
           {
             "name": "QR-v4.0-github.png",
-            "count": 10339
+            "count": 10344
           },
           {
             "name": "SHA256SUMS.txt",
@@ -74,7 +74,7 @@
         "files": [
           {
             "name": "QR-v3.2-github.png",
-            "count": 11904
+            "count": 11907
           },
           {
             "name": "SHA256SUMS.txt",
@@ -96,7 +96,7 @@
         "files": [
           {
             "name": "QR-v3.1-github.png",
-            "count": 10668
+            "count": 10671
           },
           {
             "name": "SHA256SUMS.txt",
@@ -118,7 +118,7 @@
         "files": [
           {
             "name": "QR-v3.0-github.png",
-            "count": 13336
+            "count": 13339
           },
           {
             "name": "SHA256SUMS.txt",
@@ -140,7 +140,7 @@
         "files": [
           {
             "name": "QR-v2.8-github.png",
-            "count": 16040
+            "count": 16043
           },
           {
             "name": "zelda3-3ds-v2.8.3dsx",
@@ -158,7 +158,7 @@
         "files": [
           {
             "name": "QR-v2.0-github.png",
-            "count": 16117
+            "count": 16120
           },
           {
             "name": "zelda3-3ds-v2.0.3dsx",
@@ -176,7 +176,7 @@
         "files": [
           {
             "name": "QR-v1.4-github.png",
-            "count": 12774
+            "count": 12777
           },
           {
             "name": "zelda3-3ds-v1.4.3dsx",
@@ -194,7 +194,7 @@
         "files": [
           {
             "name": "QR-v1.0-github.png",
-            "count": 10456
+            "count": 10459
           },
           {
             "name": "zelda3-3ds-v1.0.3dsx",
@@ -209,7 +209,7 @@
     ]
   },
   "minish": {
-    "checkedAt": "2026-12-26T05:01:03.651Z",
+    "checkedAt": "2026-12-26T11:50:14.361Z",
     "versions": [
       {
         "tag": "v2.2",
@@ -217,19 +217,19 @@
         "files": [
           {
             "name": "QR-v2.2-github.png",
-            "count": 7968
+            "count": 8006
           },
           {
             "name": "SHA256SUMS.txt",
-            "count": 2802
+            "count": 2823
           },
           {
             "name": "tmc-3ds-v2.2.3dsx",
-            "count": 5684
+            "count": 5704
           },
           {
             "name": "tmc-3ds-v2.2.cia",
-            "count": 19394
+            "count": 19465
           }
         ]
       },
@@ -239,7 +239,7 @@
         "files": [
           {
             "name": "QR-v2.2-E1-github.png",
-            "count": 5393
+            "count": 5407
           },
           {
             "name": "SHA256SUMS.txt",
@@ -261,7 +261,7 @@
         "files": [
           {
             "name": "QR-v2.1-github.png",
-            "count": 17600
+            "count": 17614
           },
           {
             "name": "SHA256SUMS.txt",
@@ -273,7 +273,7 @@
           },
           {
             "name": "tmc-3ds-v2.1.cia",
-            "count": 4792
+            "count": 4793
           }
         ]
       },
@@ -283,7 +283,7 @@
         "files": [
           {
             "name": "QR-v2.0-github.png",
-            "count": 14687
+            "count": 14699
           },
           {
             "name": "SHA256SUMS.txt",
@@ -305,7 +305,7 @@
         "files": [
           {
             "name": "QR-v1.2-github.png",
-            "count": 25965
+            "count": 25978
           },
           {
             "name": "SHA256SUMS.txt",
@@ -327,7 +327,7 @@
         "files": [
           {
             "name": "QR-v1.1-github.png",
-            "count": 32107
+            "count": 32119
           },
           {
             "name": "SHA256SUMS.txt",
@@ -346,7 +346,7 @@
     ]
   },
   "kart": {
-    "checkedAt": "2026-12-26T05:01:04.271Z",
+    "checkedAt": "2026-12-26T11:50:14.700Z",
     "versions": [
       {
         "tag": "v2.1-E2",
@@ -354,11 +354,11 @@
         "files": [
           {
             "name": "mk64-3ds-v2.1-E2.3dsx",
-            "count": 194
+            "count": 196
           },
           {
             "name": "mk64-3ds-v2.1-E2.cia",
-            "count": 1107
+            "count": 1110
           },
           {
             "name": "MK64-Extractor-Linux-x64.tar.gz",
@@ -370,11 +370,11 @@
           },
           {
             "name": "MK64-Extractor-Windows-x64.zip",
-            "count": 83
+            "count": 84
           },
           {
             "name": "QR-v2.1-E2-github.png",
-            "count": 1813
+            "count": 1824
           },
           {
             "name": "SHA256SUMS.txt",
@@ -388,11 +388,11 @@
         "files": [
           {
             "name": "mk64-3ds-v2.0.3dsx",
-            "count": 1212
+            "count": 1216
           },
           {
             "name": "mk64-3ds-v2.0.cia",
-            "count": 7077
+            "count": 7100
           },
           {
             "name": "MK64-Extractor-Linux-x64.tar.gz",
@@ -408,11 +408,11 @@
           },
           {
             "name": "QR-v2.0-github.png",
-            "count": 4965
+            "count": 4985
           },
           {
             "name": "SHA256SUMS.txt",
-            "count": 2445
+            "count": 2453
           }
         ]
       },
@@ -430,7 +430,7 @@
           },
           {
             "name": "QR-v1.5-github.png",
-            "count": 9405
+            "count": 9414
           },
           {
             "name": "SHA256SUMS.txt",
@@ -452,7 +452,7 @@
           },
           {
             "name": "QR-v1.1-github.png",
-            "count": 10126
+            "count": 10135
           },
           {
             "name": "SHA256SUMS.txt",
@@ -474,7 +474,7 @@
           },
           {
             "name": "QR-v1.0-github.png",
-            "count": 6442
+            "count": 6451
           },
           {
             "name": "SHA256SUMS.txt",
@@ -485,7 +485,7 @@
     ]
   },
   "doom": {
-    "checkedAt": "2026-12-26T05:01:04.622Z",
+    "checkedAt": "2026-12-26T11:50:15.027Z",
     "versions": [
       {
         "tag": "v1.0",
@@ -497,7 +497,7 @@
           },
           {
             "name": "FBI-v1.0-QR.png",
-            "count": 4338
+            "count": 4349
           },
           {
             "name": "legend-of-doom-3ds-v1.0-debug.zip",
@@ -505,26 +505,26 @@
           },
           {
             "name": "legend-of-doom-3ds-v1.0.3dsx",
-            "count": 164
+            "count": 165
           },
           {
             "name": "legend-of-doom-3ds-v1.0.cia",
-            "count": 2725
+            "count": 2740
           },
           {
             "name": "legend-of-doom-3ds-v1.0.zip",
-            "count": 549
+            "count": 551
           },
           {
             "name": "SHA256SUMS.txt",
-            "count": 791
+            "count": 798
           }
         ]
       }
     ]
   },
   "starwing": {
-    "checkedAt": "2026-12-26T05:01:05.009Z",
+    "checkedAt": "2026-12-26T11:50:15.373Z",
     "versions": [
       {
         "tag": "v2.0",
@@ -532,19 +532,19 @@
         "files": [
           {
             "name": "Starwing-3DS-QR.png",
-            "count": 453
+            "count": 464
           },
           {
             "name": "Starwing-3DS-SHA256SUMS.txt",
-            "count": 295
+            "count": 303
           },
           {
             "name": "Starwing-3DS.3dsx",
-            "count": 23
+            "count": 26
           },
           {
             "name": "Starwing-3DS.cia",
-            "count": 402
+            "count": 418
           }
         ]
       },
@@ -558,7 +558,7 @@
           },
           {
             "name": "Starwing-3DS-QR.png",
-            "count": 1282
+            "count": 1284
           },
           {
             "name": "Starwing-3DS-SHA256SUMS.txt",
@@ -580,7 +580,7 @@
         "files": [
           {
             "name": "Starwing-3DS-QR.png",
-            "count": 763
+            "count": 765
           },
           {
             "name": "Starwing-3DS-SHA256SUMS.txt",
@@ -599,23 +599,41 @@
     ]
   },
   "dusklight": {
-    "checkedAt": "2026-12-26T05:01:05.397Z",
+    "checkedAt": "2026-12-26T11:50:15.715Z",
     "versions": [
+      {
+        "tag": "v1.2",
+        "prerelease": false,
+        "files": [
+          {
+            "name": "QR-v1.2-github.png",
+            "count": 715
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "count": 71
+          },
+          {
+            "name": "Twilight-Princess-3D-v1.2.cia",
+            "count": 187
+          }
+        ]
+      },
       {
         "tag": "v1.1",
         "prerelease": false,
         "files": [
           {
             "name": "QR-v1.1-github.png",
-            "count": 3583
+            "count": 4684
           },
           {
             "name": "SHA256SUMS.txt",
-            "count": 173
+            "count": 234
           },
           {
             "name": "Twilight-Princess-3D-v1.1.cia",
-            "count": 734
+            "count": 1034
           }
         ]
       },
@@ -625,15 +643,15 @@
         "files": [
           {
             "name": "QR-v1.0-github.png",
-            "count": 5357
+            "count": 6361
           },
           {
             "name": "SHA256SUMS.txt",
-            "count": 423
+            "count": 427
           },
           {
             "name": "Twilight-Princess-3D-v1.0.cia",
-            "count": 2466
+            "count": 2523
           }
         ]
       },
@@ -643,15 +661,15 @@
         "files": [
           {
             "name": "DuskLight-Public-Beta-03.cia",
-            "count": 1289
+            "count": 1290
           },
           {
             "name": "QR-beta-03-github.png",
-            "count": 4385
+            "count": 5359
           },
           {
             "name": "SHA256SUMS.txt",
-            "count": 728
+            "count": 731
           }
         ]
       },
@@ -661,11 +679,11 @@
         "files": [
           {
             "name": "DuskLight-Public-Beta-02.cia",
-            "count": 1863
+            "count": 1867
           },
           {
             "name": "QR-beta-02-github.png",
-            "count": 5458
+            "count": 6432
           },
           {
             "name": "SHA256SUMS.txt",
@@ -683,7 +701,7 @@
           },
           {
             "name": "QR-beta-01-github.png",
-            "count": 5028
+            "count": 5999
           },
           {
             "name": "SHA256SUMS.txt",
@@ -694,7 +712,7 @@
     ]
   },
   "sm64ds": {
-    "checkedAt": "2026-12-26T05:01:05.796Z",
+    "checkedAt": "2026-12-26T11:50:16.067Z",
     "versions": [
       {
         "tag": "v1.0",
@@ -702,15 +720,15 @@
         "files": [
           {
             "name": "QR-v1.0-github.png",
-            "count": 10127
+            "count": 10165
           },
           {
             "name": "SHA256SUMS.txt",
-            "count": 2025
+            "count": 2047
           },
           {
             "name": "Super-Mario-64-3DS-v1.0.cia",
-            "count": 2892
+            "count": 2938
           }
         ]
       },
@@ -720,7 +738,7 @@
         "files": [
           {
             "name": "QR-beta-02-github.png",
-            "count": 623
+            "count": 627
           },
           {
             "name": "SHA256SUMS.txt",
@@ -738,11 +756,11 @@
         "files": [
           {
             "name": "QR-beta-01-github.png",
-            "count": 2071
+            "count": 2087
           },
           {
             "name": "SHA256SUMS.txt",
-            "count": 1571
+            "count": 1572
           },
           {
             "name": "SM64DS-Public-Beta-01.3dsx",
@@ -750,14 +768,14 @@
           },
           {
             "name": "SM64DS-Public-Beta-01.cia",
-            "count": 1684
+            "count": 1685
           }
         ]
       }
     ]
   },
   "worms": {
-    "checkedAt": "2026-12-26T05:01:06.170Z",
+    "checkedAt": "2026-12-26T11:50:16.571Z",
     "versions": [
       {
         "tag": "beta-02",
@@ -765,26 +783,26 @@
         "files": [
           {
             "name": "QR-beta-02-github.png",
-            "count": 96
+            "count": 103
           },
           {
             "name": "SHA256SUMS.txt",
-            "count": 367
+            "count": 370
           },
           {
             "name": "Worms-3D-beta-02.3dsx",
-            "count": 25
+            "count": 26
           },
           {
             "name": "Worms-3D-beta-02.cia",
-            "count": 405
+            "count": 409
           }
         ]
       }
     ]
   },
   "viper": {
-    "checkedAt": "2026-12-26T05:01:06.560Z",
+    "checkedAt": "2026-12-26T11:50:17.034Z",
     "versions": [
       {
         "tag": "beta-01",
@@ -792,7 +810,7 @@
         "files": [
           {
             "name": "QR-beta-01-github.png",
-            "count": 35
+            "count": 40
           },
           {
             "name": "Red-Viper-Color-beta-01.3dsx",
@@ -800,22 +818,22 @@
           },
           {
             "name": "Red-Viper-Color-beta-01.cia",
-            "count": 664
+            "count": 673
           },
           {
             "name": "Red-Viper-Color-SD-Palettes.zip",
-            "count": 692
+            "count": 698
           },
           {
             "name": "SHA256SUMS.txt",
-            "count": 834
+            "count": 841
           }
         ]
       }
     ]
   },
   "mutiny": {
-    "checkedAt": "2026-12-26T05:01:06.938Z",
+    "checkedAt": "2026-12-26T11:50:17.489Z",
     "versions": [
       {
         "tag": "v1.0",
@@ -823,19 +841,19 @@
         "files": [
           {
             "name": "mutiny-3ds-v1.0.3dsx",
-            "count": 40
+            "count": 41
           },
           {
             "name": "mutiny-3ds-v1.0.cia",
-            "count": 532
+            "count": 537
           },
           {
             "name": "QR-v1.0-github.png",
-            "count": 40
+            "count": 44
           },
           {
             "name": "SHA256SUMS.txt",
-            "count": 487
+            "count": 491
           }
         ]
       }

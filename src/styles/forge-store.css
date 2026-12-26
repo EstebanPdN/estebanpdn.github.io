@@ -666,11 +666,34 @@ a.store-app-link:hover {
   font-weight: 800;
   line-height: 1.25;
 }
-.store-app-stars {
-  flex: none;
-  color: var(--fs-amber);
+.store-app-numbers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
   font-size: 13px;
   font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.store-app-numbers > [hidden] {
+  display: none;
+}
+.store-app-stars {
+  color: var(--fs-amber);
+}
+.store-app-downloads {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--fs-ink-soft);
+}
+.store-app-downloads svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 .store-app-meta {
   color: var(--fs-ink-soft);

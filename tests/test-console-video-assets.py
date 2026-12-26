@@ -7,7 +7,7 @@ import subprocess
 root = Path(__file__).resolve().parents[1]
 source = (root / 'src/features/collection/dual.js').read_text()
 files = sorted(set(re.findall(r"'(captures/[^']+\.mp4)'", source)))
-assert len(files) == 6
+assert len(files) == 7
 for name in files:
     paired = root / 'public/assets' / name
     poster = paired.with_suffix('.webp')
@@ -32,4 +32,4 @@ for name in files:
     assert len(timelines) == 1, f'{name}: frame count, rate or duration differ'
     assert len(scales) == 1, f'{name}: mismatched pair scale'
     assert abs(durations[0] - durations[1]) < .04, name
-print('PASS: six synchronized pairs, separate 400×240 / 320×240 frames (or 2×), square pixels, no audio.')
+print('PASS: seven synchronized pairs, separate 400×240 / 320×240 frames (or 2×), square pixels, no audio.')
