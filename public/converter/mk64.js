@@ -17,8 +17,18 @@ export async function normalizeRom(file) {
   const source = new Uint8Array(await file.arrayBuffer());
   const order = ORDERS[new DataView(source.buffer).getUint32(0)];
   require(order, 'This file is not a Nintendo 64 ROM.');
-  const rom = new Uint8Array(SIZE);
-  for (let i = 0; i < SIZE; i += 1) rom[i] = source[i - (i % order) + (order - 1 - (i % order))];
+  // This buffer is private to the worker. Normalize in place.
+  const rom = source;
+  if (order !== 1) {
+    for (let at = 0; at < SIZE; at += order) {
+      for (let i = 0; i < order / 2; i++) {
+        const j = at + order - i - 1;
+        const saved = rom[j];
+        rom[j] = rom[at + i];
+        rom[at + i] = saved;
+      }
+    }
+  }
   require(hex(await crypto.subtle.digest('SHA-1', rom)) ===
     ROM, 'An unmodified USA Mario Kart 64 ROM is needed. Japanese, European and modified ROMs do not work.');
   return { rom, swapped: order !== 1 };

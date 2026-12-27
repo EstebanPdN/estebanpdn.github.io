@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "project": "Esteban’s Forge · v1.0.0",
   "generatedBy": "tools/build-provenance.mjs",
-  "assetFileCount": 593,
+  "assetFileCount": 597,
   "counts": {
-    "context-only-permission-not-established": 216,
+    "context-only-permission-not-established": 217,
     "license-named-in-source-record-recheck-rights-holder": 7,
     "source-and-permission-not-documented": 82,
-    "source-recorded-permission-not-established": 288
+    "source-recorded-permission-not-established": 291
   },
   "reviewScope": "This inventory records bundled evidence and file hashes. It does not independently verify copyright ownership, the continued availability of source pages, or permissions beyond the terms recorded in source manifests.",
   "attributionNotice": "A credit or source link does not by itself grant permission to copy, adapt, or redistribute a work. Unknown permissions remain unknown.",
@@ -4825,6 +4825,80 @@
         }
       ],
       "permissionStatus": "context-only-permission-not-established"
+    },
+    {
+      "path": "public/assets/forge-converter/sources.json",
+      "bytes": 1217,
+      "sha256": "882f24b6a2d3d8dc050d16522c49df572fba9e0a3b87a02a457d072e2fef47f0",
+      "evidence": [
+        {
+          "record": "public/assets/forge-converter/sources.json",
+          "match": "directory",
+          "details": {
+            "scope": "forge.converter"
+          }
+        }
+      ],
+      "permissionStatus": "context-only-permission-not-established"
+    },
+    {
+      "path": "public/assets/forge-converter/windwaker-art.webp",
+      "bytes": 212380,
+      "sha256": "fcfeaa2aa41a13619401c3e25117ce12d2742a5a58d2eb0bd01567670cda1fdb",
+      "evidence": [
+        {
+          "record": "public/assets/forge-converter/sources.json",
+          "match": "path",
+          "field": "files.0.file",
+          "details": {
+            "file": "windwaker-art.webp",
+            "title": "Outset Island artwork",
+            "source": "Zelda Temple, official GameCube artwork",
+            "source_url": "https://zelda-temple.net/wp-content/uploads/2017/07/Outset_scene-1341.webp",
+            "notes": "The Wind Waker imagery belongs to Nintendo. Used to identify the game."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/forge-converter/windwaker-logo.webp",
+      "bytes": 55206,
+      "sha256": "df4e7c3f66d0b71daa5e3fe2d1da9ee76f1ef7d0111659c8799725264651ac27",
+      "evidence": [
+        {
+          "record": "public/assets/forge-converter/sources.json",
+          "match": "path",
+          "field": "files.1.file",
+          "details": {
+            "file": "windwaker-logo.webp",
+            "title": "The Wind Waker GameCube logo",
+            "source": "Zelda Temple, official GameCube artwork",
+            "source_url": "https://zelda-temple.net/wp-content/uploads/2017/07/TWW_logo-1371.webp",
+            "notes": "The Wind Waker imagery belongs to Nintendo. Used to identify the game."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
+      "path": "public/assets/forge-converter/windwaker.webp",
+      "bytes": 70622,
+      "sha256": "ae7232a39dec7c81e38aee7439b2195007026aa4ceb524115f836242129e0810",
+      "evidence": [
+        {
+          "record": "public/assets/forge-converter/sources.json",
+          "match": "path",
+          "field": "files.2.file",
+          "details": {
+            "file": "windwaker.webp",
+            "title": "The Wind Waker converter icon",
+            "source": "Supplied by EstebanPdN for forge.converter",
+            "notes": "The Wind Waker imagery belongs to Nintendo. Used to identify the game."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
     },
     {
       "path": "public/assets/forge-store/banners/3dsdl-art.webp",

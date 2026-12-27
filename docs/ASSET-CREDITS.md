@@ -2,7 +2,7 @@
 
 This register is generated from `public/assets/` and its source manifests by `npm run provenance`. It includes every media, font, manifest, and JSON file in that directory, with its SHA-256 digest, available evidence, and permission status based on that evidence.
 
-Inventoried files: **593**.
+Inventoried files: **597**.
 
 ## Understanding the status
 
@@ -302,6 +302,10 @@ Inventoried files: **593**.
 | `public/assets/fonts/starfox/pixelify-sans-sources.json` | https://github.com/google/fonts/tree/main/ofl/pixelifysans · Recorded license: SIL Open Font License 1.1 | Only project context is recorded; no file-specific source or permission is confirmed. | `6f36dbe52ac7910147384fa3a12cde6faf51bdf2d8f0934f7517e0168e4c1333` |
 | `public/assets/fonts/starfox/pixelify-sans.woff2` | https://github.com/google/fonts/tree/main/ofl/pixelifysans · Recorded license: SIL Open Font License 1.1 | Only project context is recorded; no file-specific source or permission is confirmed. | `0b52fc16f16893a7a90b42c5c3572e7600e5cf76d968cc8731c9061ec5857541` |
 | `public/assets/fonts/starfox/roboto-condensed-OFL.txt` | https://github.com/google/fonts/tree/main/ofl/pixelifysans · Recorded license: SIL Open Font License 1.1 | Only project context is recorded; no file-specific source or permission is confirmed. | `0e4cc6ece88573545be2ed25835363662a6182ba4a4c1b5c8feda52add30e8a6` |
+| `public/assets/forge-converter/sources.json` | No individual source is identified for this file in the records. | Only project context is recorded; no file-specific source or permission is confirmed. | `882f24b6a2d3d8dc050d16522c49df572fba9e0a3b87a02a457d072e2fef47f0` |
+| `public/assets/forge-converter/windwaker-art.webp` | https://zelda-temple.net/wp-content/uploads/2017/07/Outset_scene-1341.webp | A source or provenance record exists, but no reuse license was found for this file. | `fcfeaa2aa41a13619401c3e25117ce12d2742a5a58d2eb0bd01567670cda1fdb` |
+| `public/assets/forge-converter/windwaker-logo.webp` | https://zelda-temple.net/wp-content/uploads/2017/07/TWW_logo-1371.webp | A source or provenance record exists, but no reuse license was found for this file. | `df4e7c3f66d0b71daa5e3fe2d1da9ee76f1ef7d0111659c8799725264651ac27` |
+| `public/assets/forge-converter/windwaker.webp` | Supplied by EstebanPdN for forge.converter | A source or provenance record exists, but no reuse license was found for this file. | `ae7232a39dec7c81e38aee7439b2195007026aa4ceb524115f836242129e0810` |
 | `public/assets/forge-store/banners/3dsdl-art.webp` | ankushKun · https://github.com/ankushKun/3dsDL | A source or provenance record exists, but no reuse license was found for this file. | `4fdc906c06260661b9c9c265a0b06ce992b8f5bb09031dac4ee347a9cb499afc` |
 | `public/assets/forge-store/banners/3dsdl-logo.webp` | ankushKun · https://github.com/ankushKun/3dsDL | A source or provenance record exists, but no reuse license was found for this file. | `7a85603e8b9e833889e4e91769c09064d141b45acee2bb5789bbe774ec86a433` |
 | `public/assets/forge-store/banners/alttp-art.webp` | EstebanPdN · https://github.com/EstebanPdN/zelda-alttp-3ds | A source or provenance record exists, but no reuse license was found for this file. | `1c8a5fd87a2e9805e409a8d8fe89e31eb1151869497265a8cf3c3e8e9f4d8a1a` |

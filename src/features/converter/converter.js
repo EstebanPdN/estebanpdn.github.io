@@ -14,6 +14,53 @@
   let worker = null;
   let started = 0;
   let release = null;
+  let generation = 0;
+  let wakeLock;
+  const memory = part('memory');
+  const phone =
+    /iPhone|iPad|iPod|Android|Mobile/i.test(navigator.userAgent) ||
+    (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  // deviceMemory is rounded installed RAM, never free RAM. Safari often omits it.
+  function profile() {
+    const ram = navigator.deviceMemory;
+    const cpu = Math.max(1, (navigator.hardwareConcurrency || 2) - 1);
+    const safe = ram ? Math.max(1, Math.floor(ram / 2)) : phone ? 1 : 2;
+    const limits = { automatic: phone ? 1 : 4, low: 1, balanced: 2, fast: phone ? 2 : 6 };
+    return Math.min(cpu, safe, limits[memory.value]);
+  }
+  function advise() {
+    part('settings').hidden = !['zeldatp', 'windwaker', 'worms'].includes(port.port);
+    const workers = profile();
+    const light = workers === 1;
+    const message =
+      port.port === 'zeldatp'
+        ? light
+          ? 'One worker saves RAM and can take longer.'
+          : workers + ' workers for model conversion.'
+        : light
+          ? 'Small RVZ cache to save memory. Conversion can take longer.'
+          : 'Files are processed in batches. Extra RAM helps with RVZ discs.';
+    part('advice').textContent = message + (phone ? ' Keep this tab open.' : '');
+  }
+  memory.addEventListener('change', advise);
+  async function stayAwake() {
+    if (state !== 'working' || document.hidden || wakeLock || !navigator.wakeLock) return;
+    const current = generation;
+    try {
+      const lock = await navigator.wakeLock.request('screen');
+      if (current !== generation || state !== 'working') {
+        await lock.release();
+        return;
+      }
+      wakeLock = lock;
+      lock.addEventListener('release', () => {
+        if (wakeLock === lock) wakeLock = null;
+      });
+    } catch {
+      /* Not every browser grants a wake lock. */
+    }
+  }
+  document.addEventListener('visibilitychange', stayAwake, { signal: scope.signal });
 
   // One tab at a time uses the working folder; what an earlier visit left goes away.
   const alone = new Promise((resolve) => {
@@ -25,7 +72,13 @@
       })
       .catch(() => resolve(true));
   });
-  async function clear() {
+  // Queue deletions so a cancelled run cannot delete files from the next one.
+  let cleanup = Promise.resolve();
+  function clear() {
+    cleanup = cleanup.then(clearNow);
+    return cleanup;
+  }
+  async function clearNow() {
     try {
       await (await navigator.storage.getDirectory()).removeEntry(FOLDER, { recursive: true });
     } catch {
@@ -38,6 +91,9 @@
     for (const url of urls.splice(0)) URL.revokeObjectURL(url);
   }
   function stop() {
+    generation++;
+    wakeLock?.release().catch(() => {});
+    wakeLock = null;
     worker?.terminate();
     worker = null;
   }
@@ -52,6 +108,7 @@
   function show(next, title, note) {
     state = panel.dataset.state = next;
     const busy = next === 'working';
+    memory.disabled = busy;
     part('title').textContent = title;
     part('note').textContent = note;
     part('progress').hidden = !busy;
@@ -68,6 +125,8 @@
   function select(button) {
     if (state === 'working') return;
     port = button.dataset;
+    advise();
+    forget();
     for (const other of ports) other.setAttribute('aria-pressed', String(other === button));
     input.accept = port.accept;
     part('art').src = port.art;
@@ -92,16 +151,26 @@
     element.textContent = `Save ${name}`;
     element.hidden = false;
   }
-  function done({ name, file, extra }) {
+  function done({ name, file, extra, region }) {
     stop();
-    show('done', 'Ready', `${size(file.size)}, in ${clock()}. Save it before you leave the page.`);
+    show(
+      'done',
+      region
+        ? port.port === 'windwaker'
+          ? 'Ready for the ' + region + ' build'
+          : region + ' ROM verified'
+        : 'Ready',
+      `${size(file.size)}, in ${clock()}. Save it before you leave the page.`,
+    );
     link(part('save'), name, file);
     if (extra) link(part('extra'), extra.name, extra.file);
     part('save').focus({ preventScroll: true });
   }
   function fail(message) {
     stop();
+    forget();
     show('error', 'It could not be converted', message);
+    alone.then((free) => free && state === 'error' && clear());
   }
 
   async function convert(file) {
@@ -111,26 +180,38 @@
       return fail(`${port.name} needs a file in ${port.formats}.`);
     }
     forget();
+    const current = ++generation;
     show('working', 'Starting', file.name);
+    stayAwake();
     progress('Starting', 0);
     started = Date.now();
     part('time').textContent = clock();
-    if (!(await alone)) {
+    const free = await alone;
+    if (current !== generation) return;
+    if (!free) {
       return fail('Another tab is converting. Close it and load this page again.');
     }
     await clear();
-    if (state !== 'working') return;
-    worker = new Worker(new URL('converter/worker.js', document.baseURI), { type: 'module' });
+    if (state !== 'working' || current !== generation) return;
+    try {
+      worker = new Worker(new URL('converter/worker.js?v=2.4', document.baseURI), {
+        type: 'module',
+      });
+    } catch {
+      return fail('Cannot start a worker. Update your browser or use the app.');
+    }
     worker.onmessage = ({ data }) => {
+      if (current !== generation) return;
       if (data.type === 'progress') progress(data.phase, data.percent);
       else if (data.type === 'done') done(data);
       else fail(data.message);
     };
     worker.onerror = (event) => {
+      if (current !== generation) return;
       event.preventDefault();
       fail('This browser could not start the converter. Update it, or use the app.');
     };
-    worker.postMessage({ port: port.port, file });
+    worker.postMessage({ port: port.port, file, options: { workers: profile() } });
   }
 
   for (const button of ports) button.addEventListener('click', () => select(button));
@@ -141,12 +222,12 @@
   });
   part('cancel').addEventListener('click', () => {
     stop();
-    clear();
+    alone.then((free) => free && state === 'ready' && clear());
     ready();
   });
   part('again').addEventListener('click', () => {
     forget();
-    clear();
+    alone.then((free) => free && state === 'ready' && clear());
     ready();
   });
   // The page itself must not open a file that lands beside the zone.

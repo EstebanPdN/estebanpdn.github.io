@@ -206,6 +206,22 @@ for (const [engineName, browserType] of engines) {
         engineName + ' converter overflow at ' + width + ': ' + JSON.stringify(layout),
       );
     }
+    await collection.locator('.cv-version').getByText('v2.4').waitFor();
+    assert.equal(await collection.locator('.cv-port').count(), 6);
+    await collection.locator('#cv-memory').selectOption('low');
+    await collection.getByText('One worker saves RAM', { exact: false }).waitFor();
+    await collection.locator('.cv-port[data-port="windwaker"]').click();
+    assert.match(await collection.locator('#cv-target').textContent(), /data\.waker/);
+    await collection.locator('.cv-port[data-port="minish"]').click();
+    assert.equal(await collection.locator('#cv-file').getAttribute('accept'), '.gba');
+    await collection.locator('#cv-file').setInputFiles({
+      name: 'invalid.gba',
+      mimeType: 'application/octet-stream',
+      buffer: Buffer.alloc(32),
+    });
+    await collection
+      .getByText('Choose an unmodified USA or European .gba ROM of The Minish Cap.')
+      .waitFor();
     // Both refusals: the page's own, and the one of the worker once it has read the file.
     await collection.locator('.cv-port[data-port="mk64"]').click();
     const game = { mimeType: 'application/octet-stream', buffer: Buffer.alloc(12 << 20) };

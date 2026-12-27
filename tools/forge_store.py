@@ -213,12 +213,18 @@ CONVERTED = (
     ('worms', 'GameCube', 'assets.worms', '/3ds/worms3ds/'),
     ('mk64', 'Nintendo 64', 'mk64.o2r', '/3ds/MK64/'),
     ('sm64ds', 'Nintendo DS', 'data.sm64ds', '/3ds/sm64ds/'),
+    ('minish', 'Game Boy Advance', 'minish.gba', '/3ds/The Minish Cap 3DS/'),
+    ('windwaker', 'GameCube', 'data.waker', '/3ds/WindWaker/'),
 )
 
 
 def converter_showcase(data):
     """The converter at work: each game in turn above, the SD card below. All of it is CSS."""
     apps = {app['id']: app for app in data['apps']}
+    # The converter can prepare Wind Waker before the port is listed in the store.
+    apps['windwaker'] = {'icon': 'assets/forge-converter/windwaker.webp',
+                         'banner': {'art': 'assets/forge-converter/windwaker-art.webp',
+                                    'logo': 'assets/forge-converter/windwaker-logo.webp', 'position': '50% 52%'}}
     slides, rows = [], []
     for index, (name, console, output, folder) in enumerate(CONVERTED):
         banner, icon = apps[name]['banner'], escape(apps[name]['icon'], quote=True)
@@ -230,7 +236,7 @@ def converter_showcase(data):
             '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.3 3 3 6-6.2"/></svg></li>')
     return f'''<div class="fs-device fc-device is-playing" aria-hidden="true">
 <div class="fs-screen fs-top"><div class="fs-top-ui">{"".join(slides)}
-<div class="fc-work"><span>Converting on this computer</span><div class="fc-bar"><i></i></div></div></div></div>
+<div class="fc-work"><span>Converting on this device</span><div class="fc-bar"><i></i></div></div></div></div>
 <div class="fs-screen fs-bottom"><div class="fs-bottom-ui"><p class="fc-card">{glyph("sd")}SD card</p><ul class="fc-files">{"".join(rows)}</ul></div></div>
 </div>'''
 

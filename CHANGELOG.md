@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- forge.converter v2.4 adds The Minish Cap and The Wind Waker, shows the converter version during conversion, and starts with one worker on phones. Twilight Princess now prepares and packs each model in the same pass when possible.
+
 - forge.converter: a page that converts Twilight Princess, Worms 3D, Mario Kart 64 and Super Mario 64 DS in the browser, on the visitor's computer, and offers the desktop app. It shares the homepage row with forge.store.
 - Carousel: all ten ports, with full names in a strip that scrolls sideways.
 - forge.store: current stars and downloads for each port, refreshed every hour.

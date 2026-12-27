@@ -35,13 +35,20 @@ def shared(path, data):
         path.write_bytes(data)
 
 
-def start(engine, bridge):
+def start(engine, bridge, core):
     forge_process.install(bridge)
     sys.path.insert(0, engine + '/Tools/3ds')
-    for folder in ('tmp', 'tools', 'banks', 'bare', 'levels', 'packs', 'models', 'small'):
+    for folder in ('tmp', 'ready', 'tools', 'banks', 'bare', 'levels', 'packs', 'models', 'small'):
         (WORK / folder).mkdir(parents=True, exist_ok=True)
     global steps
     import data_twilight_steps as steps
+    import forge_core
+    import zlib
+    forge_core.use(core)
+    forge_core.IMAGES = 4 << 20
+    if not forge_core.known(zlib.decompress(steps.KNOWN.read_bytes())):
+        raise RuntimeError("Could not load the model table. Reload the page.")
+    steps.KNOWN.unlink()
     for name in steps.READY:
         (TOOLS / name).write_text(forge_process.MARK + name)
     steps.WORK, steps.ISO, steps.JOBS, steps.SEEN, steps.TOOLS = WORK, ISO, 1, set(), TOOLS
@@ -57,7 +64,7 @@ def disc():
     """Checks the disc. Its archives with their sizes, the longest first."""
     import data_twilight
     try:
-        files, _ = data_twilight.open_disc(ISO, False)
+        files, _, _ = data_twilight.open_disc(ISO, False, fingerprint=False)
     except SystemExit as error:
         raise ValueError(str(error.code).removeprefix('data_twilight.py: ')) from None
     names = [name for name in files if name.lower().endswith('.arc')]
@@ -73,7 +80,7 @@ def small(step):
 def archive(name):
     """The banks of an archive's models, read back by the game's own reader."""
     rows, _ = steps.archive(name)
-    if any('bank_key' in row for row in rows):
+    if any(not form.get('finished') for form in steps.forms(rows)):
         steps.inspect({name: rows})
     return rows
 
@@ -81,7 +88,14 @@ def archive(name):
 def level_steps(rows):
     """{archive: {bank key: what the step `levels` asks of it}}."""
     import native_mesh_levels
-    return native_mesh_levels.owners(rows)
+    unfinished = {form['bank_key'] for form in steps.forms(rows) if not form.get('finished')}
+    if not unfinished:
+        return {}
+    wanted = {}
+    for name, entries in native_mesh_levels.owners(rows).items():
+        if pending := {key: job for key, job in entries.items() if key in unfinished}:
+            wanted[name] = pending
+    return wanted
 
 
 def levels(name, banks):
@@ -95,7 +109,9 @@ def model_jobs(rows, keys):
     for key in keys:
         (packs / (key + '.dna')).touch()
     report = WORK / 'report.json'
-    report.write_text(json.dumps(dict(models=rows)))
+    report.write_text(json.dumps(dict(models=[dict(archive=row['archive'], model=row['model'],
+        source_sha256=row['source_sha256'], bank_key=form['bank_key'])
+        for row in rows for form in steps.forms([row]) if form['bank_key'] in keys])))
     try:
         return cook_models.jobs(packs, ISO, [report])
     except SystemExit as error:
@@ -122,6 +138,13 @@ def cook(lines):
 def plan(rows, made, banks):
     """The plan that data_twilight reads (the end of convert() in data_twilight.py)."""
     import cook_models
+    packed = set()
+    for form in steps.forms(rows):
+        if form.get('finished'):
+            key = form['bank_key']
+            if key not in packed:
+                made.append(dict(key=key, refused=form['refused']) if form.get('refused') else dict(key=key, bytes=form['bytes']))
+            packed.add(key)
     wrong = [row for row in made if 'refused' in row and
              (row['key'] not in cook_models.TOO_LARGE or row['refused'] != 'Mesh handles')]
     if wrong:
@@ -130,7 +153,9 @@ def plan(rows, made, banks):
     header = (steps.NATIVE / 'native/cooked_model.hpp').read_text()
     version = int(re.search(r'inline constexpr std::uint32_t version=(\d+);', header)[1])
     lines = [('iso', ISO), ('model-version', version)]
-    lines += [('model', key, size[key], f'/models/{key}.cpu', f'/models/{key}.gpu') for key in sorted(size)]
+    for key in sorted(size):
+        stem = f'/models/{key}.pack|' if key in packed else f'/models/{key}.'
+        lines.append(('model', key, size[key], stem+'cpu', stem+'gpu'))
     variants, borrowers = set(), {}
     for row in rows:
         forms = [(v['provider'], v.get('bank_key')) for v in row.get('variants', ())]

@@ -16,8 +16,7 @@ export const OUTPUT = 'data.twilight';
 
 /** How many workers this computer can feed: each takes a core and some hundred MB. */
 export function poolSize({ hardwareConcurrency = 4, deviceMemory } = navigator) {
-  const memory = deviceMemory === undefined ? 5 : Math.floor(deviceMemory * 0.9);
-  return Math.max(1, Math.min(8, hardwareConcurrency - 1, memory));
+  return Math.max(1, Math.min(4, hardwareConcurrency - 1, Math.floor((deviceMemory || 2) / 2)));
 }
 
 class Pool {
@@ -115,7 +114,7 @@ export async function convertTwilight({ file, disc, load, report, workers = pool
   const engine = await load('engine/zeldatp.zip');
   const modules = Object.fromEntries(
     await Promise.all(
-      [...PROGRAMS, 'data_twilight'].map(async (name) => [
+      [...PROGRAMS, 'forge_core', 'data_twilight'].map(async (name) => [
         name,
         await WebAssembly.compile(await load(`engine/${name}.wasm`)),
       ]),
@@ -133,12 +132,12 @@ export async function convertTwilight({ file, disc, load, report, workers = pool
     const made = await pool.run(
       [
         ...small.map((step, i) => ({
-          weight: i ? 1 : total / 16,
+          weight: i ? 1 : total / 150,
           message: { step: 'small', name: step },
         })),
         ...archives.map(([name, size]) => ({ weight: size, message: { step: 'archive', name } })),
       ],
-      (part) => report('Converting the models', 5 + 50 * part),
+      (part) => report('Converting the models', 5 + 65 * part),
     );
     const screens = Object.assign({}, ...made.slice(0, small.length));
     const converted = made.slice(small.length);
@@ -170,17 +169,19 @@ export async function convertTwilight({ file, disc, load, report, workers = pool
       };
     });
     owned.sort((a, b) => b.weight - a.weight);
-    const levels = await pool.run(owned, (part) =>
-      report('Preparing distant models', 55 + 27 * part),
-    );
+    const levels = !owned.length
+      ? []
+      : await pool.run(owned, (part) => report('Preparing distant models', 70 + 8 * part));
     const packs = Object.assign({}, banks, ...levels.map((one) => one.places));
 
     // In groups, those of an archive together.
-    const lines = await python(
-      'model_jobs',
-      rows,
-      Object.keys(packs).map((name) => name.slice(0, -4)),
-    );
+    const lines = !Object.keys(packs).length
+      ? []
+      : await python(
+          'model_jobs',
+          rows,
+          Object.keys(packs).map((name) => name.slice(0, -4)),
+        );
     const count = Math.max(1, Math.ceil(lines.length / (workers * 8)));
     const groups = [];
     for (let at = 0; at < lines.length; at += count) {
@@ -190,10 +191,16 @@ export async function convertTwilight({ file, disc, load, report, workers = pool
       );
       groups.push({ weight: some.length, message: { step: 'cook', lines: some, places } });
     }
-    const cooked = await pool.run(groups, (part) =>
-      report('Preparing the models for the console', 82 + 5 * part),
+    const cooked = !groups.length
+      ? []
+      : await pool.run(groups, (part) =>
+          report('Preparing the models for the console', 78 + 3 * part),
+        );
+    const models = Object.assign(
+      {},
+      ...converted.map((one) => one.packed),
+      ...cooked.map((one) => one.places),
     );
-    const models = Object.assign({}, ...cooked.map((one) => one.places));
     const plan = await python(
       'plan',
       rows,
@@ -207,8 +214,9 @@ export async function convertTwilight({ file, disc, load, report, workers = pool
       ...Object.entries(screens).map(([name, place]) => ({ path: '/small/' + name, place })),
     ];
     const message = { iso, plan, mounts, output: OUTPUT, module: modules.data_twilight };
+    report('Writing data.twilight', 81);
     await write({ ...message, mode: 'build' }, (megabytes) =>
-      report('Writing data.twilight', 87 + Math.min(8, (8 * megabytes) / 1230)),
+      report('Writing data.twilight', 81 + (14 * megabytes) / 100),
     );
     report('Comparing it with your disc', 95);
     await write({ ...message, mode: 'check' }, () => {});

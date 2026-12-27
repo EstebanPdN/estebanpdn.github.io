@@ -12,7 +12,7 @@ export function pythonReason(error) {
 /** Starts Python with an engine (a zip made by tools/converter-web/pack.py) in /engine. */
 export async function startPython(engine, loadPyodide) {
   loadPyodide ??= (await import('./pyodide/pyodide.mjs')).loadPyodide;
-  const py = await loadPyodide();
+  const py = await loadPyodide({ stdout: () => {}, stderr: (message) => console.warn(message) });
   py.FS.mkdirTree('/engine');
   py.unpackArchive(engine, 'zip', { extractDir: '/engine' });
   py.runPython("import sys; sys.path.insert(0, '/engine')");

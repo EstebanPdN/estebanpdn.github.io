@@ -1,0 +1,28 @@
+{
+  "scope": "forge.converter",
+  "files": [
+    {
+      "file": "windwaker-art.webp",
+      "title": "Outset Island artwork",
+      "source": "Zelda Temple, official GameCube artwork",
+      "source_url": "https://zelda-temple.net/wp-content/uploads/2017/07/Outset_scene-1341.webp",
+      "notes": "The Wind Waker imagery belongs to Nintendo. Used to identify the game.",
+      "sha256": "fcfeaa2aa41a13619401c3e25117ce12d2742a5a58d2eb0bd01567670cda1fdb"
+    },
+    {
+      "file": "windwaker-logo.webp",
+      "title": "The Wind Waker GameCube logo",
+      "source": "Zelda Temple, official GameCube artwork",
+      "source_url": "https://zelda-temple.net/wp-content/uploads/2017/07/TWW_logo-1371.webp",
+      "notes": "The Wind Waker imagery belongs to Nintendo. Used to identify the game.",
+      "sha256": "df4e7c3f66d0b71daa5e3fe2d1da9ee76f1ef7d0111659c8799725264651ac27"
+    },
+    {
+      "file": "windwaker.webp",
+      "title": "The Wind Waker converter icon",
+      "source": "Supplied by EstebanPdN for forge.converter",
+      "notes": "The Wind Waker imagery belongs to Nintendo. Used to identify the game.",
+      "sha256": "ae7232a39dec7c81e38aee7439b2195007026aa4ceb524115f836242129e0810"
+    }
+  ]
+}

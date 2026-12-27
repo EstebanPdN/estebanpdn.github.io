@@ -871,7 +871,7 @@
 /* The converter at work (tools/forge_store.py): one game every four seconds. */
 .fc-device {
   --fc-turn: 4s;
-  --fc-round: 16s;
+  --fc-round: 24s;
 }
 .fc-slide {
   position: absolute;
@@ -888,11 +888,11 @@
 }
 @keyframes fc-slide {
   0%,
-  23% {
+  15% {
     opacity: 1;
   }
-  26%,
-  97% {
+  17%,
+  98% {
     opacity: 0;
   }
   100% {
@@ -957,12 +957,12 @@
   }
 }
 .fc-device .fs-bottom-ui {
-  padding: calc(14 * var(--u)) calc(16 * var(--u));
+  padding: calc(10 * var(--u)) calc(14 * var(--u));
 }
 .fc-card {
   display: flex;
   align-items: center;
-  gap: calc(6 * var(--u));
+  gap: calc(4 * var(--u));
   margin: 0 0 calc(8 * var(--u));
   color: var(--fs-ink-soft);
   font-size: calc(12 * var(--u));
@@ -970,7 +970,7 @@
 }
 .fc-files {
   display: grid;
-  gap: calc(6 * var(--u));
+  gap: calc(4 * var(--u));
   margin: 0;
   padding: 0;
   list-style: none;
@@ -979,7 +979,7 @@
   display: flex;
   align-items: center;
   gap: calc(9 * var(--u));
-  height: calc(42 * var(--u));
+  height: calc(29 * var(--u));
   padding: 0 calc(10 * var(--u)) 0 calc(6 * var(--u));
   border: 1px solid var(--fs-line);
   border-radius: calc(10 * var(--u));
@@ -987,15 +987,15 @@
   color: var(--fs-ink);
 }
 .fc-files img {
-  width: calc(30 * var(--u));
-  height: calc(30 * var(--u));
+  width: calc(23 * var(--u));
+  height: calc(23 * var(--u));
   border-radius: calc(7 * var(--u));
 }
 .fc-files span {
   flex: 1;
   min-width: 0;
   display: grid;
-  line-height: 1.2;
+  line-height: 1.04;
 }
 .fc-files b {
   font-size: calc(12.5 * var(--u));
@@ -1022,11 +1022,11 @@
 }
 @keyframes fc-check {
   0%,
-  21% {
+  14% {
     opacity: 0;
     scale: 0.4;
   }
-  24%,
+  16%,
   90% {
     opacity: 1;
     scale: 1;

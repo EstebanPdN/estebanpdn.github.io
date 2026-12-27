@@ -11,7 +11,38 @@ const PROGRAMS = [
   'cook_models',
   'image_bank_build',
 ];
+import createCore from './engine/forge_core.mjs';
 let py;
+let callPython;
+
+// The C++ library owns its reply until the next call. Copy once directly into Python.
+async function openCore(module) {
+  const lib = await createCore({
+    instantiateWasm(imports, done) {
+      const instance = new WebAssembly.Instance(module, imports);
+      done(instance, module);
+      return instance.exports;
+    },
+  });
+  const result = lib._malloc(4);
+  return (what, input) => {
+    const buffer = input.getBuffer('u8');
+    let at = 0;
+    try {
+      const n = buffer.data.byteLength;
+      at = lib._malloc(n || 1);
+      if (!at) throw new Error('Not enough memory. Choose Low RAM and try again.');
+      lib.HEAPU8.set(buffer.data, at);
+      const length = Number(lib._forge_call(what, at, BigInt(n), result));
+      if (length < 0) return undefined;
+      const start = new DataView(lib.HEAPU8.buffer).getUint32(result, true);
+      return lib.HEAPU8.subarray(start, start + length);
+    } finally {
+      lib._free(at);
+      buffer.release();
+    }
+  };
+}
 let folder;
 let index;
 let sink = null;
@@ -19,8 +50,7 @@ let opened = 0;
 const stored = new Set();
 const files = new Map();
 
-const call = (step, ...args) =>
-  JSON.parse(py.globals.get('forge_twilight').call(step, JSON.stringify(args)));
+const call = (step, ...args) => JSON.parse(callPython(step, JSON.stringify(args)));
 
 /** Moves files of a folder of Python to the disk. {name: place} */
 async function store(path, wanted = () => true) {
@@ -72,12 +102,18 @@ const steps = {
     }
     mountBlob(py.FS, '/disc/game.iso', iso);
     py.FS.mkdirTree('/w');
+    self.forgeCore = await openCore(modules.forge_core);
     self.forgeBridge = await programBridge(py, programs, ['/w', '/disc']);
     py.runPython(`
 import forge_twilight, js
 from pyodide.ffi import to_js
-forge_twilight.start('/engine', lambda name, argv, data, cwd: js.forgeBridge(name, argv, to_js(data), cwd))
+def core(what, data):
+    reply = js.forgeCore(what, data)
+    return None if reply is None else reply.to_bytes()
+forge_twilight.start('/engine', lambda name, argv, data, cwd: js.forgeBridge(name, argv, to_js(data), cwd), core)
+forge_call = forge_twilight.call
 `);
+    callPython = py.globals.get('forge_call');
   },
   call: ({ name, args }) => call(name, ...args),
   async small({ name }) {
@@ -86,7 +122,7 @@ forge_twilight.start('/engine', lambda name, argv, data, cwd: js.forgeBridge(nam
   },
   async archive({ name }) {
     const rows = call('archive', name);
-    return { rows, places: await store('/w/banks') };
+    return { rows, places: await store('/w/banks'), packed: await store('/w/ready') };
   },
   async levels({ name, banks, places }) {
     await fetchFiles('/w/bare', places);

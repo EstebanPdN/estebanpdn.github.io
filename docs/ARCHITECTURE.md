@@ -71,6 +71,9 @@ those of the desktop app (forge-3ds-converter), because the same code makes them
 - Twilight Princess and Super Mario 64 DS run the app's Python in Pyodide. `tools/converter-web/py/`
   replaces what a browser lacks, above all processes. Twilight Princess shares its steps among
   several workers (`twilight.js`) and keeps its working files in the origin private file system.
+- The Minish Cap checks the SHA-1 of the unmodified GBA ROM and returns the original file with a suggested name.
+- The Wind Waker packer runs on one worker. It reads the ISO in ranges and writes data.waker into private browser storage. The worker checks the game revision, program, table, resource extents and region before offering the file.
+- The v2.4 Twilight library validates reduction decisions against the model built from the visitor's disc. The original search handles unknown banks. The writer accepts both kinds of models. Run the desktop repository's `native/build.py web` after the original helper build to generate `forge_core` and replace `data_twilight` before packing. Use the matching Wind Waker WebAssembly build.
 - Mario Kart 64 and the programs of Twilight Princess are WebAssembly builds of the C++ sources
   (`tools/converter-web/mk64/CMakeLists.txt`, `tools/converter-web/twilight/build.sh`, Emscripten 7.0.5).
 - Worms 3D (`worms.js`) and RVZ discs (`disc.js`, `disc.wasm` from `tools/converter-web/disc/disc.c`)

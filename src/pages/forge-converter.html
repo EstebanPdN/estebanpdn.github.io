@@ -49,6 +49,7 @@
     /><link rel="manifest" href="/manifest.webmanifest?v=hub-20261014" /> </head
   ><body class="forge-surface store-page converter-page"
     ><!-- forge-header -->
+    <span class="cv-version" aria-label="Converter version 2.4">forge.converter <b>v2.4</b></span>
     <main class="store-main" aria-labelledby="converter-title">
       <section class="store-hero converter-hero fs-theme" aria-labelledby="converter-title">
         <div class="store-hero-inner">
@@ -73,7 +74,7 @@
             >
             <p class="store-hero-lede"
               >Some ports need the game data from your own disc or ROM. Convert it here, in your
-              browser, or with the app. Both work on your computer and make the same data.</p
+              browser, or with the app. Both work locally on your device.</p
             >
             <div class="fs-actions"
               ><a class="fs-button is-primary" href="#online"
@@ -92,8 +93,8 @@
           <div class="store-heading"
             ><p class="store-eyebrow">Online</p><h2 id="online-title">Convert in your browser</h2
             ><p
-              >Pick a port and choose your file. The page does the work on your computer: your game
-              is never uploaded.</p
+              >Pick a port and choose your file. Your game stays on your device. On a phone, keep
+              this page open and your screen awake.</p
             ></div
           >
           <div class="cv-panel" id="converter" data-state="ready">
@@ -175,8 +176,60 @@
                 /><span
                   ><strong>Super Mario 64 DS</strong><small>Nintendo DS · NDS</small></span
                 ></button
+              ><button
+                type="button"
+                class="cv-port"
+                data-port="minish"
+                data-name="The Minish Cap"
+                data-formats="GBA ROM"
+                data-accept=".gba"
+                data-output="minish.gba"
+                data-folder="/3ds/The Minish Cap 3DS/"
+                data-note="USA or European ROM. The converter verifies the ROM and leaves it unchanged."
+                data-art="assets/forge-store/banners/minish-art.webp"
+                data-logo="assets/forge-store/banners/minish-logo.webp"
+                aria-pressed="false"
+                ><img
+                  src="assets/forge-store/icons/minish.webp"
+                  alt=""
+                  width="64"
+                  height="64"
+                /><span
+                  ><strong>The Minish Cap</strong><small>Game Boy Advance · GBA ROM</small></span
+                ></button
+              ><button
+                type="button"
+                class="cv-port"
+                data-port="windwaker"
+                data-name="The Wind Waker"
+                data-formats="ISO or RVZ"
+                data-accept=".iso,.rvz"
+                data-output="data.waker"
+                data-folder="/3ds/WindWaker/"
+                data-note="USA or European disc, revision 0. Use the matching regional build. Allow 1.6 GB for ISO or 3.2 GB for RVZ."
+                data-art="assets/forge-converter/windwaker-art.webp"
+                data-logo="assets/forge-converter/windwaker-logo.webp"
+                aria-pressed="false"
+                ><img
+                  src="assets/forge-converter/windwaker.webp"
+                  alt=""
+                  width="64"
+                  height="64"
+                /><span
+                  ><strong>The Wind Waker</strong><small>GameCube · ISO or RVZ</small></span
+                ></button
               ></div
             >
+            <div id="cv-settings" class="cv-settings">
+              <label for="cv-memory">Memory</label>
+              <select id="cv-memory"
+                ><option value="automatic">Automatic</option
+                ><option value="low">Low RAM</option
+                ><option value="balanced">Balanced</option
+                ><option value="fast">Fast</option></select
+              >
+              <span id="cv-advice" role="status"></span>
+            </div>
             <div class="cv-stage">
               <img
                 class="cv-art"
@@ -251,18 +304,6 @@
                 ></li
               ><li
                 ><img
-                  src="assets/forge-store/icons/minish.webp"
-                  alt=""
-                  width="52"
-                  height="52"
-                /><span
-                  ><a href="the-minish-cap.html">The Minish Cap</a
-                  ><small
-                    >Your USA or European .gba goes in <code>/3ds/The Minish Cap 3DS/</code></small
-                  ></span
-                ></li
-              ><li
-                ><img
                   src="assets/forge-store/icons/starwing.webp"
                   alt=""
                   width="52"
@@ -280,8 +321,8 @@
           <div class="store-heading"
             ><p class="store-eyebrow">Download</p><h2 id="download-title">Get the app</h2
             ><p
-              >It converts the same four games without a connection, resumes Twilight Princess if
-              you stop it, and also converts Twilight Princess saves.</p
+              >It supports the same six games offline, resumes Twilight Princess if you stop it, and
+              also converts Twilight Princess saves.</p
             ></div
           >
           <ul class="cv-systems"
@@ -353,15 +394,17 @@
             <details open
               ><summary>Is my ROM uploaded?</summary
               ><p
-                >No. The page downloads the converter and runs it on your computer. Your game and
-                the result stay there.</p
+                >No. The page downloads the converter and runs it on your device. Your game and the
+                result stay there.</p
               ></details
             >
             <details
               ><summary>Which browser do I need?</summary
               ><p
-                >A current Chrome, Edge, Firefox or Safari. Twilight Princess needs a computer and a
-                normal window, because private windows have too little disk space.</p
+                >Use a current Chrome, Edge, Firefox or Safari in a regular window. On iPhone, iPad
+                and Android, Automatic uses one worker. For large discs, keep the tab in front and
+                leave enough storage for both the conversion and the download. If the browser closes
+                the page, try the desktop app.</p
               ></details
             >
             <details

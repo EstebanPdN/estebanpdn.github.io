@@ -72,7 +72,7 @@ export async function loadTools(wasm) {
   };
 }
 
-async function openRvz(file, tools) {
+async function openRvz(file, tools, workers) {
   const bad = 'The RVZ file is damaged.';
   const head = await bytesOf(file, 0, HEADER_BYTES);
   const h = new DataView(head.buffer);
@@ -120,6 +120,7 @@ async function openRvz(file, tools) {
     const flagged = groupTable.getUint32(id * 12 + 4);
     const stored = flagged & 0x7fffffff;
     const packed = groupTable.getUint32(id * 12 + 8);
+    require(packed <= chunk * 2, bad);
     let data;
     if (!stored) data = new Uint8Array(want);
     else {
@@ -130,7 +131,7 @@ async function openRvz(file, tools) {
       require(data.length >= want, bad);
     }
     cache.set(id, data);
-    if (cache.size > 24) cache.delete(cache.keys().next().value);
+    if (cache.size > (workers === 1 ? 2 : 8)) cache.delete(cache.keys().next().value);
     return data;
   };
   return {
@@ -162,11 +163,11 @@ async function openRvz(file, tools) {
   };
 }
 
-export async function openDisc(file, tools) {
+export async function openDisc(file, tools, workers) {
   require(file.size >= HEADER_BYTES, 'This is not a GameCube disc image.');
   const magic = await bytesOf(file, 0, 4);
   if (magic[0] === 0x52 && magic[1] === 0x56 && magic[2] === 0x5a && magic[3] === 1) {
-    return { ...(await openRvz(file, tools)), rvz: true };
+    return { ...(await openRvz(file, tools, workers)), rvz: true };
   }
   return { size: file.size, read: (offset, size) => bytesOf(file, offset, size), rvz: false };
 }
@@ -236,7 +237,7 @@ export async function expandDisc(disc, folder, progress) {
   const { createSink } = await import('./storage.js');
   const sink = await createSink(folder, 'disc.iso');
   require(sink.onDisk, 'This browser gave no space on the disk. Use an ISO, or the desktop app.');
-  const step = 8 << 20;
+  const step = 2 << 20;
   for (let at = 0; at < disc.size; at += step) {
     sink.write(await disc.read(at, Math.min(step, disc.size - at)));
     progress(Math.min(1, (at + step) / disc.size));

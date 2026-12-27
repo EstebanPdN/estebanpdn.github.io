@@ -67,6 +67,8 @@ export function mountBlob(FS, path, blob) {
   FS.mkdirTree(path.slice(0, slash) || '/');
   const node = FS.createFile(path.slice(0, slash) || '/', path.slice(slash + 1), {}, true, false);
   const reader = new FileReaderSync();
+  // Thousands of small packed models can be mounted at once. Never cache a page per file.
+  const cache = !path.startsWith('/models/');
   let held = new Uint8Array(0);
   let heldAt = 0;
   const bytes = (at, count) => new Uint8Array(reader.readAsArrayBuffer(blob.slice(at, at + count)));
@@ -76,7 +78,7 @@ export function mountBlob(FS, path, blob) {
     read(_, buffer, offset, length, position) {
       const count = Math.min(length, blob.size - position);
       if (count <= 0) return 0;
-      if (count >= READ_AHEAD) {
+      if (!cache || count >= READ_AHEAD) {
         buffer.set(bytes(position, count), offset);
         return count;
       }

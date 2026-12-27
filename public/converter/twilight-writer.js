@@ -35,13 +35,15 @@ self.onmessage = async ({ data: { mode, iso, plan, mounts, output, module } }) =
       ],
       stdout(code) {
         if (code !== 10) return void (lines.out += String.fromCharCode(code ?? 0));
-        const megabytes = /^\s*(\d+) MB$/.exec(lines.out);
+        const megabytes = /^progress (\d+)$/.exec(lines.out);
         lines.out = '';
         if (megabytes) self.postMessage({ megabytes: Number(megabytes[1]) });
       },
       stderr: (code) => (lines.err += String.fromCharCode(code ?? 0)),
     });
-    if (program.callMain([mode, '/plan.txt', output, '1']) !== 0) {
+    if (
+      program.callMain([mode, '/plan.txt', output, '1', ...(mode === 'build' ? ['32'] : [])]) !== 0
+    ) {
       throw new Error(lines.err.trim() || 'The writer stopped.');
     }
     handle.flush();
