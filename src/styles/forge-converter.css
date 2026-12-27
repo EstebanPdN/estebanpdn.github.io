@@ -279,6 +279,10 @@
   gap: 12px;
 }
 .cv-direct code {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 3px;
   white-space: normal;
   overflow-wrap: anywhere;
 }
