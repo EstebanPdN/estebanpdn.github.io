@@ -2,9 +2,7 @@
 
 ## Unreleased
 
-- forge.converter v2.4 adds The Minish Cap and The Wind Waker, shows the converter version during conversion, and starts with one worker on phones. Twilight Princess now prepares and packs each model in the same pass when possible.
-
-- forge.converter: a page that converts Twilight Princess, Worms 3D, Mario Kart 64 and Super Mario 64 DS in the browser, on the visitor's computer, and offers the desktop app. It shares the homepage row with forge.store.
+- forge.converter v2.4 supports five games, including the GameCube editions of Twilight Princess and The Wind Waker. The page animates game changes and the jump to the converter. The Minish Cap is listed with the ports that read the original ROM directly. Memory use adjusts automatically.
 - Carousel: all ten ports, with full names in a strip that scrolls sideways.
 - forge.store: current stars and downloads for each port, refreshed every hour.
 - Twilight Princess 3D v1.0: the DuskLight page is written again under its new name and address (`twilight-princess-3d.html`), with the official logo, stereoscopic 3D with an eye-swap switch, gyroscope aiming, the three pages of the lower screen, a gallery of 24 captures from a real console, one performance chart that moves from version to version, the v1.0 installation with Forge 3DS Converter 2.2, how to convert a save that does not appear, and the road from Beta 01. The old DuskLight addresses lead to it and keep their section anchors.

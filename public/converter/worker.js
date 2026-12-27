@@ -7,7 +7,6 @@ const OUTPUTS = {
   zeldatp: 'data.twilight',
   worms: 'assets.worms',
   windwaker: 'data.waker',
-  minish: 'minish.gba',
   mk64: 'mk64.o2r',
   sm64ds: 'data.sm64ds',
 };
@@ -29,19 +28,7 @@ function report(phase, percent) {
 
 async function convert(port, file, options) {
   const name = OUTPUTS[port];
-  if (port === 'minish') {
-    report('Checking your GBA ROM', 10);
-    const regions = {
-      b4bd50e4131b027c334547b4524e2dbbd4227130: 'USA',
-      cff199b36ff173fb6faf152653d1bccf87c26fb7: 'Europe',
-    };
-    if (file.size === 16 << 20) {
-      const { digest } = await import('./windwaker.js');
-      const region = regions[await digest(await file.arrayBuffer())];
-      if (region) return { name, file, region };
-    }
-    throw new ConvertError('Choose an unmodified USA or European .gba ROM of The Minish Cap.');
-  }
+  if (!Object.hasOwn(OUTPUTS, port)) throw new ConvertError('Choose a supported game.');
   if (port === 'windwaker') {
     const { convertWindWaker } = await import('./windwaker.js');
     const disc = await openDisc(file, await loadTools(await load('disc.wasm')), options?.workers);

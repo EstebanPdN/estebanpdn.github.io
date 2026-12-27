@@ -31,7 +31,7 @@ async function openCore(module) {
     try {
       const n = buffer.data.byteLength;
       at = lib._malloc(n || 1);
-      if (!at) throw new Error('Not enough memory. Choose Low RAM and try again.');
+      if (!at) throw new Error('Not enough memory. Close other tabs and try again, or use the desktop app.');
       lib.HEAPU8.set(buffer.data, at);
       const length = Number(lib._forge_call(what, at, BigInt(n), result));
       if (length < 0) return undefined;

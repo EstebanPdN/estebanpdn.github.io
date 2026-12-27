@@ -16,7 +16,7 @@
   let release = null;
   let generation = 0;
   let wakeLock;
-  const memory = part('memory');
+  const advice = part('advice');
   const phone =
     /iPhone|iPad|iPod|Android|Mobile/i.test(navigator.userAgent) ||
     (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
@@ -25,24 +25,18 @@
     const ram = navigator.deviceMemory;
     const cpu = Math.max(1, (navigator.hardwareConcurrency || 2) - 1);
     const safe = ram ? Math.max(1, Math.floor(ram / 2)) : phone ? 1 : 2;
-    const limits = { automatic: phone ? 1 : 4, low: 1, balanced: 2, fast: phone ? 2 : 6 };
-    return Math.min(cpu, safe, limits[memory.value]);
+    return phone ? 1 : Math.min(4, cpu, safe);
   }
-  function advise() {
-    part('settings').hidden = !['zeldatp', 'windwaker', 'worms'].includes(port.port);
-    const workers = profile();
-    const light = workers === 1;
-    const message =
-      port.port === 'zeldatp'
-        ? light
-          ? 'One worker saves RAM and can take longer.'
-          : workers + ' workers for model conversion.'
-        : light
-          ? 'Small RVZ cache to save memory. Conversion can take longer.'
-          : 'Files are processed in batches. Extra RAM helps with RVZ discs.';
-    part('advice').textContent = message + (phone ? ' Keep this tab open.' : '');
+  function advise(workers, file) {
+    const largeDisc =
+      port.port === 'zeldatp' ||
+      (['windwaker', 'worms'].includes(port.port) && /\.rvz$/i.test(file.name));
+    advice.hidden = !largeDisc || workers > 1;
+    advice.textContent = advice.hidden
+      ? ''
+      : 'Using less memory automatically. Conversion may take longer.' +
+        (phone ? ' Keep this tab open.' : '');
   }
-  memory.addEventListener('change', advise);
   async function stayAwake() {
     if (state !== 'working' || document.hidden || wakeLock || !navigator.wakeLock) return;
     const current = generation;
@@ -108,7 +102,7 @@
   function show(next, title, note) {
     state = panel.dataset.state = next;
     const busy = next === 'working';
-    memory.disabled = busy;
+    if (!busy) advice.hidden = true;
     part('title').textContent = title;
     part('note').textContent = note;
     part('progress').hidden = !busy;
@@ -122,15 +116,155 @@
   function ready() {
     show('ready', `Drop your ${port.formats} here`, port.note);
   }
-  function select(button) {
-    if (state === 'working') return;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const stage = panel.querySelector('.cv-stage');
+  const online = document.getElementById('online');
+  const active = new Set();
+  let frame = 0;
+  let choice = 0;
+
+  function play(element, frames, duration, delay = 0, cleanup) {
+    if (reduced.matches || !element.animate) return cleanup?.();
+    const animation = element.animate(frames, {
+      duration,
+      delay,
+      easing: 'cubic-bezier(.22,1,.36,1)',
+      fill: 'backwards',
+    });
+    active.add(animation);
+    animation.onfinish = animation.oncancel = () => {
+      active.delete(animation);
+      cleanup?.();
+    };
+  }
+  function rise(element, delay) {
+    play(
+      element,
+      [
+        { opacity: 0, transform: 'translateY(18px)' },
+        { opacity: 1, transform: 'none' },
+      ],
+      480,
+      delay,
+    );
+  }
+  function stopGlide() {
+    cancelAnimationFrame(frame);
+    frame = 0;
+  }
+  function settle() {
+    stopGlide();
+    for (const animation of active) animation.cancel();
+    active.clear();
+    stage.querySelector('.cv-outgoing')?.remove();
+  }
+  reduced.addEventListener('change', settle, { signal: scope.signal });
+  scope.signal.addEventListener('abort', settle, { once: true });
+  for (const type of ['wheel', 'touchstart', 'keydown', 'popstate']) {
+    window.addEventListener(type, stopGlide, { passive: true, signal: scope.signal });
+  }
+  document.querySelector('.converter-hero a[href="#online"]').addEventListener('click', (event) => {
+    if (
+      event.defaultPrevented ||
+      event.button !== 0 ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.altKey ||
+      event.shiftKey ||
+      reduced.matches
+    )
+      return;
+    event.preventDefault();
+    settle();
+    const root = document.scrollingElement || document.documentElement;
+    const start = root.scrollTop;
+    const padding = parseFloat(getComputedStyle(root).scrollPaddingTop) || 0;
+    const distance = online.getBoundingClientRect().top - padding;
+    if (location.hash !== '#online') {
+      history.replaceState({ ...history.state, forgeScroll: [0, start] }, '', location.href);
+      history.pushState({ forgeScroll: [0, start + distance] }, '', '#online');
+    }
+    online.focus({ preventScroll: true });
+    const began = performance.now();
+    const duration = Math.min(860, Math.max(460, Math.abs(distance) * 0.85));
+    let revealed = false;
+    function step(now) {
+      const t = Math.min(1, Math.max(0, (now - began) / duration));
+      root.scrollTop = start + distance * (t < 0.5 ? 4 * t * t * t : 1 - 4 * (1 - t) ** 3);
+      if (!revealed && t >= 0.52) {
+        revealed = true;
+        rise(online.querySelector('.store-heading'), 0);
+        ports.forEach((card, i) => rise(card, 60 + 45 * i));
+        rise(stage, 220);
+      }
+      frame = t < 1 ? requestAnimationFrame(step) : 0;
+    }
+    frame = requestAnimationFrame(step);
+  });
+
+  // Keep the previous illustration in place until both new images are ready.
+  async function swapArt(next, direction, token) {
+    const art = part('art');
+    const logo = part('logo');
+    const incoming = [next.art, next.logo].map((src) => {
+      const image = new Image();
+      image.src = src;
+      return image;
+    });
+    await Promise.allSettled(incoming.map((image) => image.decode()));
+    if (token !== choice || scope.signal.aborted) return;
+    if (!reduced.matches && art.naturalWidth) {
+      const previous = art.cloneNode();
+      previous.removeAttribute('id');
+      previous.classList.add('cv-outgoing');
+      art.after(previous);
+      play(previous, [{ opacity: 1 }, { opacity: 0, transform: 'scale(1.06)' }], 500, 0, () =>
+        previous.remove(),
+      );
+    }
+    art.src = next.art;
+    logo.src = next.logo;
+    play(art, [{ transform: 'scale(1.09)' }, { transform: 'none' }], 720);
+    play(
+      logo,
+      [
+        { opacity: 0, transform: 'translateX(' + direction * 32 + 'px) scale(.89)' },
+        { opacity: 1, transform: 'scale(1.035)', offset: 0.72 },
+        { opacity: 1, transform: 'none' },
+      ],
+      550,
+      50,
+    );
+  }
+
+  function select(button, animate = true) {
+    if (state === 'working' || (animate && port === button.dataset)) return;
+    settle();
+    const token = ++choice;
+    const direction = Math.sign(
+      ports.indexOf(button) - ports.findIndex((item) => item.dataset === port),
+    );
     port = button.dataset;
-    advise();
     forget();
     for (const other of ports) other.setAttribute('aria-pressed', String(other === button));
     input.accept = port.accept;
-    part('art').src = port.art;
-    part('logo').src = port.logo;
+    if (animate) {
+      swapArt(port, direction, token);
+      play(
+        button.querySelector('img'),
+        [
+          { transform: 'scale(.88)' },
+          { transform: 'scale(1.12) rotate(-5deg)', offset: 0.55 },
+          { transform: 'none' },
+        ],
+        440,
+      );
+      rise(zone, 0);
+      rise(part('target'), 60);
+    } else {
+      part('art').src = port.art;
+      part('logo').src = port.logo;
+    }
     const codes = part('target').querySelectorAll('code');
     codes[0].textContent = port.output;
     codes[1].textContent = port.folder;
@@ -155,11 +289,7 @@
     stop();
     show(
       'done',
-      region
-        ? port.port === 'windwaker'
-          ? 'Ready for the ' + region + ' build'
-          : region + ' ROM verified'
-        : 'Ready',
+      region ? 'Ready for the ' + region + ' build' : 'Ready',
       `${size(file.size)}, in ${clock()}. Save it before you leave the page.`,
     );
     link(part('save'), name, file);
@@ -182,6 +312,8 @@
     forget();
     const current = ++generation;
     show('working', 'Starting', file.name);
+    const workers = profile();
+    advise(workers, file);
     stayAwake();
     progress('Starting', 0);
     started = Date.now();
@@ -194,7 +326,7 @@
     await clear();
     if (state !== 'working' || current !== generation) return;
     try {
-      worker = new Worker(new URL('converter/worker.js?v=2.4', document.baseURI), {
+      worker = new Worker(new URL('converter/worker.js?v=2.4-auto', document.baseURI), {
         type: 'module',
       });
     } catch {
@@ -211,7 +343,7 @@
       event.preventDefault();
       fail('This browser could not start the converter. Update it, or use the app.');
     };
-    worker.postMessage({ port: port.port, file, options: { workers: profile() } });
+    worker.postMessage({ port: port.port, file, options: { workers } });
   }
 
   for (const button of ports) button.addEventListener('click', () => select(button));
@@ -282,5 +414,10 @@
   }
 
   const wanted = new URLSearchParams(window.location.search).get('port');
-  select(ports.find((button) => button.dataset.port === wanted) ?? ports[0]);
+  if (wanted === 'minish' && !location.hash) {
+    requestAnimationFrame(() =>
+      document.getElementById('direct-roms').scrollIntoView({ block: 'center' }),
+    );
+  }
+  select(ports.find((button) => button.dataset.port === wanted) ?? ports[0], false);
 })();

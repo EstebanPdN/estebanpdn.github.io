@@ -89,7 +89,12 @@
       </section>
 
       <div class="store-body">
-        <section class="store-section cv-online" id="online" aria-labelledby="online-title">
+        <section
+          class="store-section cv-online"
+          id="online"
+          tabindex="-1"
+          aria-labelledby="online-title"
+        >
           <div class="store-heading"
             ><p class="store-eyebrow">Online</p><h2 id="online-title">Convert in your browser</h2
             ><p
@@ -108,7 +113,7 @@
                 data-accept=".iso,.rvz"
                 data-output="data.twilight"
                 data-folder="/3ds/zeldatp/"
-                data-note="USA or European disc, revision 0. Needs 6 GB of free disk space, and takes a while: keep this page open."
+                data-note="GameCube only. Use a USA or European disc, revision 0. Allow 6 GB of free space and keep this page open."
                 data-art="assets/forge-store/banners/dusklight-art.webp"
                 data-logo="assets/forge-store/banners/dusklight-logo.webp"
                 aria-pressed="true"
@@ -179,34 +184,13 @@
               ><button
                 type="button"
                 class="cv-port"
-                data-port="minish"
-                data-name="The Minish Cap"
-                data-formats="GBA ROM"
-                data-accept=".gba"
-                data-output="minish.gba"
-                data-folder="/3ds/The Minish Cap 3DS/"
-                data-note="USA or European ROM. The converter verifies the ROM and leaves it unchanged."
-                data-art="assets/forge-store/banners/minish-art.webp"
-                data-logo="assets/forge-store/banners/minish-logo.webp"
-                aria-pressed="false"
-                ><img
-                  src="assets/forge-store/icons/minish.webp"
-                  alt=""
-                  width="64"
-                  height="64"
-                /><span
-                  ><strong>The Minish Cap</strong><small>Game Boy Advance · GBA ROM</small></span
-                ></button
-              ><button
-                type="button"
-                class="cv-port"
                 data-port="windwaker"
                 data-name="The Wind Waker"
                 data-formats="ISO or RVZ"
                 data-accept=".iso,.rvz"
                 data-output="data.waker"
                 data-folder="/3ds/WindWaker/"
-                data-note="USA or European disc, revision 0. Use the matching regional build. Allow 1.6 GB for ISO or 3.2 GB for RVZ."
+                data-note="GameCube only. Use a USA or European disc, revision 0. Allow 1.6 GB for ISO or 3.2 GB for RVZ. Keep this page open."
                 data-art="assets/forge-converter/windwaker-art.webp"
                 data-logo="assets/forge-converter/windwaker-logo.webp"
                 aria-pressed="false"
@@ -220,16 +204,6 @@
                 ></button
               ></div
             >
-            <div id="cv-settings" class="cv-settings">
-              <label for="cv-memory">Memory</label>
-              <select id="cv-memory"
-                ><option value="automatic">Automatic</option
-                ><option value="low">Low RAM</option
-                ><option value="balanced">Balanced</option
-                ><option value="fast">Fast</option></select
-              >
-              <span id="cv-advice" role="status"></span>
-            </div>
             <div class="cv-stage">
               <img
                 class="cv-art"
@@ -246,9 +220,10 @@
               <div class="cv-zone" id="cv-zone">
                 <p class="cv-title" id="cv-title" role="status">Drop your ISO or RVZ here</p>
                 <p class="cv-note" id="cv-note"
-                  >USA or European disc, revision 0. Needs 6 GB of free disk space, and takes a
-                  while: keep this page open.</p
+                  >GameCube only. Use a USA or European disc, revision 0. Allow 6 GB of free space
+                  and keep this page open.</p
                 >
+                <p id="cv-advice" role="status" hidden></p>
                 <div class="cv-progress" id="cv-progress" hidden
                   ><div
                     class="cv-bar"
@@ -287,7 +262,7 @@
               card.</p
             >
           </div>
-          <div class="cv-direct"
+          <div id="direct-roms" class="cv-direct"
             ><h3>These ports read your ROM as it is</h3
             ><ul
               ><li
@@ -302,6 +277,15 @@
                     >Your clean USA .sfc or .smc goes in <code>/3ds/Zelda 3DS/</code></small
                   ></span
                 ></li
+              ><li
+                ><img src="assets/forge-store/icons/minish.webp" alt="" width="52" height="52" />
+                <span
+                  ><a href="the-minish-cap.html">The Minish Cap</a>
+                  <small
+                    >The port reads your original USA or European <code>.gba</code> ROM directly
+                    from <code>/3ds/The Minish Cap 3DS/</code>. Any filename works.</small
+                  ></span
+                > </li
               ><li
                 ><img
                   src="assets/forge-store/icons/starwing.webp"
@@ -321,8 +305,8 @@
           <div class="store-heading"
             ><p class="store-eyebrow">Download</p><h2 id="download-title">Get the app</h2
             ><p
-              >It supports the same six games offline, resumes Twilight Princess if you stop it, and
-              also converts Twilight Princess saves.</p
+              >It supports the same five games offline, resumes Twilight Princess if you stop it,
+              and also converts Twilight Princess saves.</p
             ></div
           >
           <ul class="cv-systems"
@@ -402,9 +386,9 @@
               ><summary>Which browser do I need?</summary
               ><p
                 >Use a current Chrome, Edge, Firefox or Safari in a regular window. On iPhone, iPad
-                and Android, Automatic uses one worker. For large discs, keep the tab in front and
-                leave enough storage for both the conversion and the download. If the browser closes
-                the page, try the desktop app.</p
+                and Android, the converter automatically uses one worker to save RAM. For large
+                discs, keep the tab in front and leave enough storage for both the conversion and
+                the download. If the browser closes the page, try the desktop app.</p
               ></details
             >
             <details

@@ -213,7 +213,6 @@ CONVERTED = (
     ('worms', 'GameCube', 'assets.worms', '/3ds/worms3ds/'),
     ('mk64', 'Nintendo 64', 'mk64.o2r', '/3ds/MK64/'),
     ('sm64ds', 'Nintendo DS', 'data.sm64ds', '/3ds/sm64ds/'),
-    ('minish', 'Game Boy Advance', 'minish.gba', '/3ds/The Minish Cap 3DS/'),
     ('windwaker', 'GameCube', 'data.waker', '/3ds/WindWaker/'),
 )
 

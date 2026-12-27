@@ -193,6 +193,22 @@ for (const [engineName, browserType] of engines) {
             requestAnimationFrame(() => requestAnimationFrame(() => resolve())),
           ),
       );
+      const rows = await collection.locator('.cv-port').evaluateAll((items) =>
+        items.map((item) => {
+          const { left, width, top, bottom } = item.getBoundingClientRect();
+          return { left, width, top, bottom };
+        }),
+      );
+      assert.equal(rows.length, 5);
+      assert.ok(
+        rows.every(
+          (row, index) =>
+            row.left === rows[0].left &&
+            row.width === rows[0].width &&
+            (!index || row.top >= rows[index - 1].bottom - 1),
+        ),
+        'Converter games must form a single list',
+      );
       const layout = await collection.evaluate(() => ({
         page: document.documentElement.scrollWidth,
         window: innerWidth,
@@ -207,21 +223,18 @@ for (const [engineName, browserType] of engines) {
       );
     }
     await collection.locator('.cv-version').getByText('v2.4').waitFor();
-    assert.equal(await collection.locator('.cv-port').count(), 6);
-    await collection.locator('#cv-memory').selectOption('low');
-    await collection.getByText('One worker saves RAM', { exact: false }).waitFor();
-    await collection.locator('.cv-port[data-port="windwaker"]').click();
+    assert.equal(await collection.locator('.cv-port').count(), 5);
+    assert.equal(
+      await collection.locator('#converter select, .cv-port[data-port="minish"]').count(),
+      0,
+    );
+    assert.match(await collection.locator('#direct-roms').textContent(), /The Minish Cap 3DS/);
+    for (const id of ['windwaker', 'zeldatp', 'windwaker']) {
+      await collection.locator(`.cv-port[data-port="${id}"]`).click();
+      assert.match(await collection.locator('#cv-note').textContent(), /GameCube only/);
+      assert.equal(await collection.locator('#cv-file').getAttribute('accept'), '.iso,.rvz');
+    }
     assert.match(await collection.locator('#cv-target').textContent(), /data\.waker/);
-    await collection.locator('.cv-port[data-port="minish"]').click();
-    assert.equal(await collection.locator('#cv-file').getAttribute('accept'), '.gba');
-    await collection.locator('#cv-file').setInputFiles({
-      name: 'invalid.gba',
-      mimeType: 'application/octet-stream',
-      buffer: Buffer.alloc(32),
-    });
-    await collection
-      .getByText('Choose an unmodified USA or European .gba ROM of The Minish Cap.')
-      .waitFor();
     // Both refusals: the page's own, and the one of the worker once it has read the file.
     await collection.locator('.cv-port[data-port="mk64"]').click();
     const game = { mimeType: 'application/octet-stream', buffer: Buffer.alloc(12 << 20) };

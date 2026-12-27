@@ -871,7 +871,7 @@
 /* The converter at work (tools/forge_store.py): one game every four seconds. */
 .fc-device {
   --fc-turn: 4s;
-  --fc-round: 24s;
+  --fc-round: 20s;
 }
 .fc-slide {
   position: absolute;
@@ -888,10 +888,10 @@
 }
 @keyframes fc-slide {
   0%,
-  15% {
+  18% {
     opacity: 1;
   }
-  17%,
+  21%,
   98% {
     opacity: 0;
   }
@@ -979,7 +979,7 @@
   display: flex;
   align-items: center;
   gap: calc(9 * var(--u));
-  height: calc(29 * var(--u));
+  height: calc(35 * var(--u));
   padding: 0 calc(10 * var(--u)) 0 calc(6 * var(--u));
   border: 1px solid var(--fs-line);
   border-radius: calc(10 * var(--u));
@@ -987,8 +987,8 @@
   color: var(--fs-ink);
 }
 .fc-files img {
-  width: calc(23 * var(--u));
-  height: calc(23 * var(--u));
+  width: calc(27 * var(--u));
+  height: calc(27 * var(--u));
   border-radius: calc(7 * var(--u));
 }
 .fc-files span {
@@ -1022,11 +1022,11 @@
 }
 @keyframes fc-check {
   0%,
-  14% {
+  17% {
     opacity: 0;
     scale: 0.4;
   }
-  16%,
+  19%,
   90% {
     opacity: 1;
     scale: 1;

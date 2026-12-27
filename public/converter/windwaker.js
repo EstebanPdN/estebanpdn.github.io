@@ -9,7 +9,7 @@ const PROGRAM = {
 };
 const WRONG = 'Choose The Wind Waker for GameCube, revision 0, USA (GZLE01) or Europe (GZLP01).';
 
-export async function digest(data) {
+async function digest(data) {
   const sum = await crypto.subtle.digest('SHA-1', data);
   return Array.from(new Uint8Array(sum), (b) => b.toString(16).padStart(2, '0')).join('');
 }
