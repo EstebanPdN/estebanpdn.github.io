@@ -10028,17 +10028,17 @@
       "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
     },
     {
-      "path": "public/assets/wind-waker/hd-deck20.webp",
-      "bytes": 52410,
-      "sha256": "9662eafbf37606e57775dea5284da34ea03eb9d547663b40c49c6462029c5236",
+      "path": "public/assets/wind-waker/hd-island.webp",
+      "bytes": 79034,
+      "sha256": "dd91bd528fbc5ad4bd6ed451b0295edecfc99bc1922feaa9f61026118ce192e2",
       "evidence": [
         {
           "record": "public/assets/wind-waker/sources.json",
           "match": "path",
           "field": "files.8.file",
           "details": {
-            "file": "hd-deck20.webp",
-            "source": "Wind Waker 3D · hd-final-deck20.png",
+            "file": "hd-island.webp",
+            "source": "Wind Waker 3D · hd-final-initia.png",
             "author": "EstebanPdN / Nintendo",
             "license": "Copyright Nintendo. No open license verified for this editorial reference.",
             "processing": "Lossless WebP of the HD Mode frame or individual English touch panel."
@@ -10170,7 +10170,7 @@
     {
       "path": "public/assets/wind-waker/sources.json",
       "bytes": 5369,
-      "sha256": "b1e700237dde4c106f1a0720e69a9cff375165baa97953cec259f5c32806cdd9",
+      "sha256": "7092196c46037deaffd83fec4a7853ad4d0eb21077f823ccc977446d8d894545",
       "evidence": [],
       "permissionStatus": "source-and-permission-not-documented"
     },

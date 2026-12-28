@@ -70,12 +70,12 @@
       "sha256": "e21b6e43cf173fedd68fe6609878ebbcf1687be36d123b2aab0ed865194ad5f8"
     },
     {
-      "file": "hd-deck20.webp",
-      "source": "Wind Waker 3D · hd-final-deck20.png",
+      "file": "hd-island.webp",
+      "source": "Wind Waker 3D · hd-final-initia.png",
       "author": "EstebanPdN / Nintendo",
       "license": "Copyright Nintendo. No open license verified for this editorial reference.",
       "processing": "Lossless WebP of the HD Mode frame or individual English touch panel.",
-      "sha256": "9662eafbf37606e57775dea5284da34ea03eb9d547663b40c49c6462029c5236"
+      "sha256": "dd91bd528fbc5ad4bd6ed451b0295edecfc99bc1922feaa9f61026118ce192e2"
     },
     {
       "file": "hd-rail.webp",
