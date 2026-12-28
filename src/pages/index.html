@@ -118,7 +118,17 @@
                 height="480"
               /></svg
           ></div>
-        </div>
+          <div class="hero-backdrop-layer" data-backdrop="windwaker">
+            <svg viewBox="0 0 2000 1333" preserveAspectRatio="xMidYMid slice">
+              <image
+                data-src="assets/forge-converter/windwaker-art.webp"
+                width="2000"
+                height="1333"
+              /></svg></div
+          ><div class="hero-backdrop-layer" data-backdrop="skyward">
+            <svg viewBox="0 0 2400 1700" preserveAspectRatio="xMidYMid slice">
+              <image data-src="assets/skyward/skyloft.webp" width="2400" height="1700" /></svg></div
+        ></div>
 
         <div class="dual-pages" id="dual-pages"
           ><div id="dual-collection">
@@ -126,7 +136,7 @@
               <div class="feature-story"
                 ><div class="feature-position"
                   ><span id="feature-index">03</span><span class="position-line"></span
-                  ><span>10</span></div
+                  ><span>12</span></div
                 ><p class="feature-platform" id="feature-platform">NINTENDO 64 → NINTENDO 3DS</p>
                 <div class="feature-copy"
                   ><h1 class="sr-only selected-name">Mario Kart 64</h1
@@ -302,6 +312,28 @@
                     ><img src="assets/forge-store/icons/mutiny.webp" alt="" /></span
                   ><span class="rail-number">10</span><span>Mutiny</span
                   ><span class="rail-selected" aria-hidden="true">◂</span></button
+                ><button
+                  class="rail-project"
+                  data-console="windwaker"
+                  data-project="Wind Waker 3D"
+                  aria-pressed="false"
+                >
+                  <span class="rail-thumb game-icon"
+                    ><img src="assets/forge-converter/windwaker.webp" alt=""
+                  /></span>
+                  <span class="rail-number">11</span><span>Wind Waker 3D</span>
+                  <span class="rail-selected" aria-hidden="true">◂</span></button
+                ><button
+                  class="rail-project"
+                  data-console="skyward"
+                  data-project="Skyward Sword 3D"
+                  aria-pressed="false"
+                >
+                  <span class="rail-thumb game-icon"
+                    ><img src="assets/skyward/icon-48.png" alt=""
+                  /></span>
+                  <span class="rail-number">12</span><span>Skyward Sword 3D</span>
+                  <span class="rail-selected" aria-hidden="true">◂</span></button
                 ></nav
               >
             </div>
@@ -759,6 +791,84 @@
                     ><span class="channel-index" aria-hidden="true">09</span></span
                   ></a
                 >
+                <a
+                  class="game-channel game-windwaker"
+                  href="wind-waker-3d.html"
+                  data-project="Wind Waker 3D"
+                  ><span class="channel-art channel-art-windwaker"
+                    ><img
+                      class="channel-wallpaper"
+                      src="assets/forge-converter/windwaker-art.webp"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    /><span class="channel-status is-development"
+                      ><!-- port-status: windwaker --></span
+                    ><span class="channel-details"
+                      ><svg
+                        class="channel-logo"
+                        preserveAspectRatio="xMinYMax meet"
+                        viewBox="0 0 1015 579"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <image
+                          href="assets/forge-converter/windwaker-logo.webp"
+                          width="1015"
+                          height="579"
+                        /></svg
+                      ><span class="channel-platform">GameCube → New Nintendo 3DS</span
+                      ><strong class="sr-only">Wind Waker 3D</strong
+                      ><span class="channel-description"
+                        >Sail the Great Sea.<br />Chart your course below.</span
+                      ><span class="channel-action" aria-hidden="true"
+                        ><svg
+                          class="ui-icon"
+                          viewBox="0 0 24 24"
+                          aria-hidden="true"
+                          focusable="false"
+                        >
+                          <path d="M5 12h14m-6-6 6 6-6 6" /></svg></span></span
+                    ><span class="channel-index" aria-hidden="true">10</span></span
+                  ></a
+                >
+                <a
+                  class="game-channel game-skyward"
+                  href="skyward-sword-3d.html"
+                  data-project="Skyward Sword 3D"
+                  ><span class="channel-art channel-art-skyward"
+                    ><img
+                      class="channel-wallpaper"
+                      src="assets/skyward/skyloft.webp"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    /><span class="channel-status is-development"
+                      ><!-- port-status: skyward --></span
+                    ><span class="channel-details"
+                      ><svg
+                        class="channel-logo"
+                        preserveAspectRatio="xMinYMax meet"
+                        viewBox="0 0 632 446"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <image href="assets/skyward/crest.webp" width="632" height="446" /></svg
+                      ><span class="channel-platform">Wii → New Nintendo 3DS</span
+                      ><strong class="sr-only">Skyward Sword 3D</strong
+                      ><span class="channel-description"
+                        >Explore Skyloft.<br />Swing with the stylus.</span
+                      ><span class="channel-action" aria-hidden="true"
+                        ><svg
+                          class="ui-icon"
+                          viewBox="0 0 24 24"
+                          aria-hidden="true"
+                          focusable="false"
+                        >
+                          <path d="M5 12h14m-6-6 6 6-6 6" /></svg></span></span
+                    ><span class="channel-index" aria-hidden="true">11</span></span
+                  ></a
+                >
               </div>
             </section></div
           ><section id="dual-progress" class="dual-progress" aria-labelledby="progress-title" hidden
@@ -785,7 +895,7 @@
                   open
                   ><summary
                     ><span class="progress-group-label"
-                      >Completed ports <span class="progress-group-count">5</span
+                      >Completed ports <span class="progress-group-count">6</span
                       ><small>Ready for your Nintendo 3DS</small></span
                     ><span class="progress-disclosure-action"
                       ><span class="progress-action-hide"
@@ -945,12 +1055,44 @@
                         ></div>
                         <p class="port-note">Up to 60 FPS in 2D or 30 FPS in 3D.</p></div
                       ></article
-                    ></div
-                  ></details
+                    ><article class="progress-card port-starwing">
+                      <div class="progress-art game-icon"
+                        ><img
+                          src="assets/icons/starwing.webp"
+                          alt=""
+                          loading="lazy"
+                          decoding="async"
+                      /></div>
+                      <div class="progress-content"
+                        ><h3
+                          ><a href="star-fox.html"
+                            >Star Fox / Starwing 3DS<span
+                              class="progress-open"
+                              aria-hidden="true"
+                            ></span></a></h3
+                        ><p>Super Nintendo → Nintendo 3DS</p>
+                        <div class="progress-meta"
+                          ><span class="port-status is-complete"
+                            ><!-- port-status: starwing completed --></span
+                          ><strong>100<small>%</small></strong></div
+                        >
+                        <div
+                          class="port-progress"
+                          role="progressbar"
+                          aria-label="Star Fox / Starwing 3DS progress"
+                          aria-valuemin="0"
+                          aria-valuemax="100"
+                          aria-valuenow="100"
+                          ><span style="width:100%"></span
+                        ></div>
+                        <p class="port-note">Now runs on Old 3DS, too.</p></div
+                      ></article
+                    >
+                  </div></details
                 ><section class="progress-ongoing" aria-labelledby="ports-ongoing-title"
                   ><div class="progress-group-heading"
                     ><h2 id="ports-ongoing-title"
-                      >In development <span class="progress-group-count">4</span></h2
+                      >In development <span class="progress-group-count">5</span></h2
                     ><p>Closest to completion first</p></div
                   ><div class="progress-grid">
                     <article class="progress-card port-sm64ds">
@@ -971,7 +1113,7 @@
                         ><p>Nintendo DS → Nintendo 3DS</p>
                         <div class="progress-meta"
                           ><span class="port-status"><!-- port-status: sm64ds --></span
-                          ><strong>85<small>%</small></strong></div
+                          ><strong>80<small>%</small></strong></div
                         >
                         <div
                           class="port-progress"
@@ -979,42 +1121,10 @@
                           aria-label="Super Mario 64 DS progress"
                           aria-valuemin="0"
                           aria-valuemax="100"
-                          aria-valuenow="85"
-                          ><span style="width:85%"></span
+                          aria-valuenow="80"
+                          ><span style="width:80%"></span
                         ></div>
                         <p class="port-note">30 FPS on Old 3DS and 60 FPS on New 3DS.</p></div
-                      ></article
-                    >
-                    <article class="progress-card port-starwing">
-                      <div class="progress-art game-icon"
-                        ><img
-                          src="assets/icons/starwing.webp"
-                          alt=""
-                          loading="lazy"
-                          decoding="async"
-                      /></div>
-                      <div class="progress-content"
-                        ><h3
-                          ><a href="star-fox.html"
-                            >Star Fox / Starwing 3DS<span
-                              class="progress-open"
-                              aria-hidden="true"
-                            ></span></a></h3
-                        ><p>Super Nintendo → Nintendo 3DS</p>
-                        <div class="progress-meta"
-                          ><span class="port-status"><!-- port-status: starwing --></span
-                          ><strong>70<small>%</small></strong></div
-                        >
-                        <div
-                          class="port-progress"
-                          role="progressbar"
-                          aria-label="Star Fox / Starwing 3DS progress"
-                          aria-valuemin="0"
-                          aria-valuemax="100"
-                          aria-valuenow="70"
-                          ><span style="width:70%"></span
-                        ></div>
-                        <p class="port-note">Now runs on Old 3DS, too.</p></div
                       ></article
                     >
                     <article class="progress-card port-worms">
@@ -1028,7 +1138,7 @@
                         ><p>GameCube → New Nintendo 3DS</p>
                         <div class="progress-meta"
                           ><span class="port-status"><!-- port-status: worms --></span
-                          ><strong>70<small>%</small></strong></div
+                          ><strong>60<small>%</small></strong></div
                         >
                         <div
                           class="port-progress"
@@ -1036,13 +1146,43 @@
                           aria-label="Worms 3D progress"
                           aria-valuemin="0"
                           aria-valuemax="100"
-                          aria-valuenow="70"
-                          ><span style="width:70%"></span
+                          aria-valuenow="60"
+                          ><span style="width:60%"></span
                         ></div>
                         <p class="port-note">Playable at 20–25 fps. More mods on the way.</p></div
                       ></article
                     >
-                    <article class="progress-card port-viper"
+                    <article class="progress-card port-windwaker">
+                      <div class="progress-art game-icon"
+                        ><img
+                          src="assets/forge-converter/windwaker.webp"
+                          alt=""
+                          loading="lazy"
+                          decoding="async"
+                      /></div>
+                      <div class="progress-content"
+                        ><h3
+                          ><a href="wind-waker-3d.html"
+                            >Wind Waker 3D<span class="progress-open" aria-hidden="true"></span></a
+                        ></h3>
+                        <p>GameCube → New Nintendo 3DS</p>
+                        <div class="progress-meta"
+                          ><span class="port-status"><!-- port-status: windwaker --></span
+                          ><strong>60<small>%</small></strong></div
+                        ><div
+                          class="port-progress"
+                          role="progressbar"
+                          aria-label="Wind Waker 3D progress"
+                          aria-valuemin="0"
+                          aria-valuemax="100"
+                          aria-valuenow="60"
+                          ><span style="width:60%"></span
+                        ></div>
+                        <p class="port-note"
+                          >Touch inventory, sea charts and GC or HD graphics.</p
+                        ></div
+                      ></article
+                    ><article class="progress-card port-viper"
                       ><div class="progress-art game-icon"
                         ><img
                           src="assets/red-viper/icon.png"
@@ -1069,6 +1209,39 @@
                           aria-valuenow="50"
                           ><span style="width:50%"></span></div
                         ><p class="port-note">Hand-painted palettes and automatic color.</p></div
+                      ></article
+                    ><article class="progress-card port-skyward">
+                      <div class="progress-art game-icon"
+                        ><img
+                          src="assets/skyward/icon-48.png"
+                          alt=""
+                          loading="lazy"
+                          decoding="async"
+                      /></div>
+                      <div class="progress-content"
+                        ><h3
+                          ><a href="skyward-sword-3d.html"
+                            >Skyward Sword 3D<span
+                              class="progress-open"
+                              aria-hidden="true"
+                            ></span></a
+                        ></h3>
+                        <p>Wii → New Nintendo 3DS</p>
+                        <div class="progress-meta"
+                          ><span class="port-status"><!-- port-status: skyward --></span
+                          ><strong>20<small>%</small></strong></div
+                        ><div
+                          class="port-progress"
+                          role="progressbar"
+                          aria-label="Skyward Sword 3D progress"
+                          aria-valuemin="0"
+                          aria-valuemax="100"
+                          aria-valuenow="20"
+                          ><span style="width:20%"></span
+                        ></div>
+                        <p class="port-note"
+                          >Experimental build with eight-direction sword gestures.</p
+                        ></div
                       ></article
                     ></div
                   ></section

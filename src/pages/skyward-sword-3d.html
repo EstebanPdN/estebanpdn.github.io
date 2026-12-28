@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en"
+  ><head>
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" /><meta
+      name="theme-color"
+      content="#dfeef0" />
+    <meta
+      name="description"
+      content="See the experimental Wii port for New Nintendo 3DS, explore the Quest Log and try the eight sword directions." />
+    <title>Skyward Sword 3D · Esteban’s Forge</title>
+
+    <link rel="stylesheet" href="forge-header.css" /><link
+      rel="stylesheet"
+      href="adventure-guide.css" /><link rel="stylesheet" href="page-transitions.css" />
+    <script src="theme.js"></script
+    ><script src="page-transitions.js"></script
+    ><script src="interaction-motion.js"></script
+    ><script src="adventure-guide.js" defer></script
+    ><script src="forge-header.js" defer></script>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/icons/hub-20261014/estebans-forge/favicon.svg" /><link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/icons/hub-20261014/estebans-forge/favicon-32.png" /><link
+      rel="icon"
+      sizes="16x16 32x32 48x48"
+      href="/icons/hub-20261014/estebans-forge/favicon.ico" /><link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/icons/hub-20261014/estebans-forge/apple-touch-icon.png" /><link
+      rel="apple-touch-icon-precomposed"
+      sizes="180x180"
+      href="/icons/hub-20261014/estebans-forge/apple-touch-icon.png" /><link
+      rel="manifest"
+      href="/manifest.webmanifest?v=hub-20261014" />
+    <link rel="stylesheet" href="port-releases.css" /><link
+      rel="stylesheet"
+      href="skyward.css" /></head
+  ><body data-game="skyward">
+    <!-- forge-header -->
+    <a class="skip-link" href="#project-main">Skip to project</a>
+    <main id="project-main" class="adventure">
+      <section class="sky-cover" aria-labelledby="sky-title">
+        <img
+          class="sky-art"
+          src="assets/skyward/skyloft.webp"
+          alt=""
+          fetchpriority="high"
+          width="2400"
+          height="1700"
+        />
+        <div class="sky-intro">
+          <div class="sky-platform">Wii <span aria-hidden="true">✧</span> New Nintendo 3DS</div>
+          <h1 id="sky-title"
+            ><span class="adventure-sr">Skyward Sword 3D</span>
+            <img src="assets/skyward/crest.webp" alt="" width="632" height="446" />
+          </h1>
+          <!-- port-release: skyward -->
+          <p
+            >Explore Skyloft on the upper screen. Aim and swing your sword with the stylus below.</p
+          >
+          <nav aria-label="Skyward Sword guide">
+            <a class="sky-link" href="#quest-log">Quest Log</a>
+            <a class="sky-link" href="#controls">Controls</a>
+          </nav>
+          <a
+            class="source-link"
+            href="https://github.com/EstebanPdN/skyward-sword-3d"
+            target="_blank"
+            rel="noreferrer"
+            >View source on GitHub <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+      <section class="sky-log guide-width" id="quest-log" aria-labelledby="log-title">
+        <div>
+          <h2 id="log-title" class="sky-heading">Quest Log</h2>
+          <p class="sky-instruction">Select a file to see the port in development.</p>
+          <div class="save-files" role="group" aria-label="Development captures" data-scenes>
+            <button type="button" aria-pressed="true" aria-controls="file-one"
+              ><span>01</span>Skyloft</button
+            >
+            <button type="button" aria-pressed="false" aria-controls="file-two"
+              ><span>02</span>First flight</button
+            >
+            <button type="button" aria-pressed="false" aria-controls="file-three"
+              ><span>03</span>New adventure</button
+            >
+          </div>
+        </div>
+        <div class="save-screen" aria-live="polite">
+          <figure id="file-one"
+            ><img
+              src="assets/skyward/island.webp"
+              width="400"
+              height="240"
+              loading="lazy"
+              alt="Two Loftwings over the floating islands of Skyloft"
+            />
+            <figcaption
+              >Skyloft through the clouds, drawn by the 3DS graphics chip.</figcaption
+            ></figure
+          >
+          <figure id="file-two" hidden
+            ><img
+              src="assets/skyward/flight.webp"
+              width="400"
+              height="240"
+              loading="lazy"
+              alt="The crimson Loftwing flying in front of the sun"
+            />
+            <figcaption>The crimson Loftwing in the opening sequence.</figcaption></figure
+          >
+          <figure id="file-three" hidden
+            ><img
+              src="assets/skyward/quest.webp"
+              width="400"
+              height="240"
+              loading="lazy"
+              alt="The three save files on the Quest Log screen"
+            />
+            <figcaption
+              >Move the pointer with the stylus and press A to choose a file.</figcaption
+            ></figure
+          >
+        </div>
+      </section>
+      <section id="controls" class="sky-controls" aria-labelledby="controls-title">
+        <div class="guide-width">
+          <div>
+            <h2 class="sky-heading" id="controls-title">Sword controls</h2>
+            <p
+              >Open <strong>DATOS</strong> on the lower screen. When the sword is available, swipe
+              quickly across the stats in one of eight directions. Lift the stylus before the next
+              swing.</p
+            >
+            <dl class="sky-keys">
+              <div><dt>Circle Pad</dt><dd>Walk or steer in flight</dd></div>
+              <div><dt>C Stick</dt><dd>Flick to slash or hold up to raise the blade</dd></div>
+              <div><dt>X</dt><dd>Look around and aim with the stylus</dd></div>
+              <div><dt>Y</dt><dd>Thrust the sword</dd></div>
+              <div><dt>L / R</dt><dd>Lock on or raise the shield</dd></div>
+              <div><dt>START / SELECT</dt><dd>Open the map or your collection</dd></div>
+            </dl>
+          </div>
+          <div class="sky-dial" role="group" aria-label="Sword direction guide">
+            <div class="compass" data-compass>
+              <svg viewBox="0 0 240 240" aria-hidden="true">
+                <circle cx="120" cy="120" r="97" stroke-dasharray="1.5 6.12" stroke-width="6" />
+                <path d="M120 30 184 184 30 120 184 56 120 210 56 56 210 120 56 184Z" />
+                <circle cx="120" cy="120" r="74" />
+                <g class="blade">
+                  <path
+                    fill="#f4ffff"
+                    stroke="#f4ffff"
+                    d="M120 53 128 77 124 146 116 146 112 77Z"
+                  />
+                  <path fill="#78d5ed" d="M120 54 127 77 123 145H120Z" />
+                  <path
+                    fill="#255578"
+                    d="M116 144H124V172H116ZM94 141 113 138 120 132 127 138 146 141 151 151 127 146 120 153 113 146 89 151Z"
+                  />
+                  <path
+                    fill="#ead071"
+                    d="M114 171 120 169 126 171 120 180Z M120 137 124 142 120 147 116 142Z"
+                  />
+                </g>
+              </svg>
+              <button type="button" aria-label="Up" aria-pressed="true" style="--angle:0deg"
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2 22 19 12 15 2 19Z" /></svg
+              ></button>
+              <button type="button" aria-label="Up right" aria-pressed="false" style="--angle:45deg"
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2 22 19 12 15 2 19Z" /></svg
+              ></button>
+              <button type="button" aria-label="Right" aria-pressed="false" style="--angle:90deg"
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2 22 19 12 15 2 19Z" /></svg
+              ></button>
+              <button
+                type="button"
+                aria-label="Down right"
+                aria-pressed="false"
+                style="--angle:135deg"
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2 22 19 12 15 2 19Z" /></svg
+              ></button>
+              <button type="button" aria-label="Down" aria-pressed="false" style="--angle:180deg"
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2 22 19 12 15 2 19Z" /></svg
+              ></button>
+              <button
+                type="button"
+                aria-label="Down left"
+                aria-pressed="false"
+                style="--angle:225deg"
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2 22 19 12 15 2 19Z" /></svg
+              ></button>
+              <button type="button" aria-label="Left" aria-pressed="false" style="--angle:270deg"
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2 22 19 12 15 2 19Z" /></svg
+              ></button>
+              <button type="button" aria-label="Up left" aria-pressed="false" style="--angle:315deg"
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2 22 19 12 15 2 19Z" /></svg
+              ></button>
+            </div>
+            <p class="swipe-label" role="status">Swipe up</p>
+            <p>Swipe across the dial or pick an arrow.</p>
+          </div>
+        </div>
+      </section>
+      <section class="sky-status guide-width" aria-labelledby="status-title">
+        <h2 class="sky-heading" id="status-title">Development notes</h2>
+        <div
+          class="guide-progress"
+          role="progressbar"
+          aria-label="Port development"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="20"
+          >Port development · 20%<span style="width:20%"></span
+        ></div>
+        <p
+          >The experimental build boots on New 3DS XL. File selection, the introduction, walking and
+          first-person view have been tested in Azahar. A full playthrough is still unverified.</p
+        >
+        <p
+          >There’s no public installer yet. Building the port requires the modified game source tree
+          and data from your own US Wii disc (<code>SOUE01</code>). The public repository does not
+          include that tree or the game data.</p
+        >
+        <a
+          class="sky-link"
+          href="https://github.com/EstebanPdN/skyward-sword-3d/blob/main/juego/README.md"
+          target="_blank"
+          rel="noreferrer"
+          >Build notes <span aria-hidden="true">↗</span></a
+        >
+      </section>
+      <footer class="guide-footer"
+        ><a href="index.html#collection">‹ Collection</a
+        ><span>Independent fan project · Game and art © Nintendo</span
+        ><a href="wind-waker-3d.html">Wind Waker 3D ›</a></footer
+      >
+    </main>
+  </body></html
+>

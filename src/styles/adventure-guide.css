@@ -1,0 +1,145 @@
+body {
+  margin: 0;
+}
+.adventure,
+.adventure * {
+  box-sizing: border-box;
+}
+.adventure {
+  font:
+    500 17px/1.6 'DM Sans',
+    system-ui,
+    sans-serif;
+  overflow: clip;
+}
+.adventure [hidden] {
+  display: none !important;
+}
+.adventure :where(h1, h2, h3, p, figure, dl, dd) {
+  margin: 0;
+}
+.adventure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.adventure a {
+  color: inherit;
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1.5px;
+  font-weight: 750;
+}
+.adventure a:hover {
+  text-decoration-thickness: 3px;
+}
+.adventure button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.adventure :focus-visible,
+.skip-link:focus-visible {
+  outline: 3px solid #f98a22;
+  outline-offset: 4px;
+}
+.adventure-sr,
+.skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip-link:focus {
+  position: fixed;
+  top: 5px;
+  left: 5px;
+  z-index: 11000;
+  background: white;
+  color: #153956;
+  padding: 12px;
+}
+.guide-width {
+  width: min(1080px, 88%);
+  margin-inline: auto;
+}
+.guide-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px max(6%, (100% - 1080px)/2);
+  font-size: 14px;
+  text-align: center;
+}
+.guide-footer a {
+  text-decoration: none;
+}
+.guide-footer a:hover {
+  text-decoration: underline;
+}
+.source-link {
+  display: inline-block;
+  padding: 12px 4px;
+  font-size: 15px;
+}
+.adventure code {
+  font-size: 0.94em;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 740px) {
+  .adventure {
+    font-size: 16px;
+  }
+  .guide-footer {
+    display: grid;
+    gap: 14px;
+    grid-template-columns: auto auto;
+  }
+  .guide-footer span {
+    grid-row: 2;
+    grid-column: 1/-1;
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .adventure :is(button, a) {
+    transition:
+      transform 0.2s,
+      filter 0.2s,
+      background-color 0.2s;
+  }
+  .sea-scene,
+  .save-screen figure {
+    animation: capture-in 0.3s ease-out;
+  }
+  @keyframes capture-in {
+    from {
+      opacity: 0;
+      transform: translateY(5px);
+    }
+  }
+}
+
+.guide-progress {
+  font-weight: 700;
+  margin: 1rem 0;
+  position: relative;
+  padding-bottom: 10px;
+}
+.guide-progress::before,
+.guide-progress span {
+  content: '';
+  height: 5px;
+  background: currentColor;
+  border-radius: 5px;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+}
+.guide-progress::before {
+  width: 100%;
+  opacity: 0.18;
+}

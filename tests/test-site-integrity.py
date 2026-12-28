@@ -19,11 +19,13 @@ PROJECTS = {
     "minish": ("the-minish-cap.html", 100, "zelda-tmc-3ds"),
     "alttp": ("a-link-to-the-past.html", 100, "zelda-alttp-3ds"),
     "doom": ("legend-of-doom.html", 100, "legend-of-doom-3ds"),
-    "starwing": ("star-fox.html", 70, "starwing-3ds"),
+    "starwing": ("star-fox.html", 100, "starwing-3ds"),
     "dusklight": ("twilight-princess-3d.html", 100, None),
-    "sm64ds": ("super-mario-64-ds.html", 85, None),
+    "sm64ds": ("super-mario-64-ds.html", 80, None),
     "viper": ("red-viper-color.html", 50, None),
-    "worms": ("worms-3d.html", 70, None),
+    "worms": ("worms-3d.html", 60, None),
+    "windwaker": ("wind-waker-3d.html", 60, None),
+    "skyward": ("skyward-sword-3d.html", 20, None),
 }
 
 
@@ -155,8 +157,8 @@ def check_site(directory):
     require(index is not None, "Missing index.html")
     if index:
         tiles = [node for node in index.nodes if node.has_class("game-channel")]
-        expected_tiles = ["alttp", "minish", "kart", "doom", "starwing", "dusklight", "sm64ds", "viper", "worms"]
-        require(len(tiles) == 9, f"Collection must contain exactly nine tiles, found {len(tiles)}")
+        expected_tiles = ["alttp", "minish", "kart", "doom", "starwing", "dusklight", "sm64ds", "viper", "worms", "windwaker", "skyward"]
+        require(len(tiles) == len(expected_tiles), f"Collection must contain all project tiles, found {len(tiles)}")
         for group_class, keys, title_id, title in (
             ("released-mosaic", expected_tiles[:7], "library-title", "Released Ports"),
             ("development-mosaic", expected_tiles[7:], "development-library-title", "Ports in Development"),
@@ -175,23 +177,23 @@ def check_site(directory):
             require(any(node.has_class("channel-wallpaper") for node in tile.all()), f"Collection {key}: original wallpaper missing")
             require(any(node.has_class("channel-logo") for node in tile.all()), f"Collection {key}: original logo missing")
             asset_name = "starwing" if key == "starwing" else filename.removesuffix(".html")
-            artwork = {"sm64ds": "assets/mario-ds/collection-ds-scene.jpg", "dusklight": "assets/dusklight/collection-amber-twilight.webp", "viper": "assets/red-viper/virtual-boy-tile.png", "worms": "assets/worms/wallpaper.webp"}.get(key, f"assets/artwork/{asset_name}.png")
+            artwork = {"windwaker": "assets/forge-converter/windwaker-art.webp", "skyward": "assets/skyward/skyloft.webp", "sm64ds": "assets/mario-ds/collection-ds-scene.jpg", "dusklight": "assets/dusklight/collection-amber-twilight.webp", "viper": "assets/red-viper/virtual-boy-tile.png", "worms": "assets/worms/wallpaper.webp"}.get(key, f"assets/artwork/{asset_name}.png")
             # The owner requested a clean alpha variant; its original is retained.
-            logo = {"sm64ds": "assets/logos/super-mario-64-ds-clean.svg", "viper": "assets/red-viper/menu-wordmark.png", "worms": "assets/worms/logo.webp", "dusklight": "assets/logos/twilight-princess-3d-outline.webp"}.get(key, f"assets/logos/{asset_name}.png")
+            logo = {"windwaker": "assets/forge-converter/windwaker-logo.webp", "skyward": "assets/skyward/crest.webp", "sm64ds": "assets/logos/super-mario-64-ds-clean.svg", "viper": "assets/red-viper/menu-wordmark.png", "worms": "assets/worms/logo.webp", "dusklight": "assets/logos/twilight-princess-3d-outline.webp"}.get(key, f"assets/logos/{asset_name}.png")
             require(any(node.has_class("channel-wallpaper") and node.attrs.get("src") == artwork for node in tile.all()), f"Collection {key}: approved artwork changed")
             require(any(node.tag == "image" and node.attrs.get("href") == logo for node in tile.all()), f"Collection {key}: approved logo changed")
         rail = [node.attrs.get("data-console") for node in index.nodes if node.has_class("rail-project")]
-        require(rail == ["alttp", "minish", "kart", "doom", "starwing", "dusklight", "sm64ds", "viper", "worms", "mutiny"], f"Carousel games/order changed: {rail}")
+        require(rail == ["alttp", "minish", "kart", "doom", "starwing", "dusklight", "sm64ds", "viper", "worms", "mutiny", "windwaker", "skyward"], f"Carousel games/order changed: {rail}")
         ports = index.with_id("progress-ports")
         cards = [node for node in ports.all() if node.has_class("progress-card")] if ports else []
-        require(len(cards) == 9, f"Owner progress must show nine projects, found {len(cards)}")
+        require(len(cards) == len(PROJECTS), f"Owner progress must show all projects, found {len(cards)}")
         for key, (filename, value, _) in PROJECTS.items():
             card = next((node for node in cards if node.has_class("port-" + key)), None)
             require(card is not None, f"Missing progress card: {key}")
             if card is None:
                 continue
             meters = [node for node in card.all() if node.attrs.get("role") == "progressbar"]
-            require(len(meters) == 1 and meters[0].attrs.get("aria-valuenow") == str(value), f"{key}: accessible progress must equal {value}%")
+            require([m.attrs.get("aria-valuenow") for m in meters] == ([] if value is None else [str(value)]), f"{key}: accessible progress must equal {value}%")
             require(any(node.tag == "a" and node.attrs.get("href") == filename for node in card.all()), f"{key}: missing detail link")
             text = card.text().casefold()
             if value == 100:
@@ -220,7 +222,7 @@ def check_site(directory):
         require(any(node.tag == "h1" and node.text().strip() for node in page.nodes), f"{filename}: missing descriptive h1")
         require(any(node.tag == "a" and urlsplit(node.attrs.get("href", "")).path == "index.html" for node in page.nodes), f"{filename}: no return link to portfolio")
         meters = [node for node in page.nodes if node.attrs.get("role") == "progressbar"]
-        require(len(meters) == 1 and meters[0].attrs.get("aria-valuenow") == str(value), f"{filename}: detail progress must equal index progress ({value}%)")
+        require([m.attrs.get("aria-valuenow") for m in meters] == ([] if value is None else [str(value)]), f"{filename}: detail progress must equal index progress ({value}%)")
         if repository:
             expected = f"https://github.com/EstebanPdN/{repository}"
             links = [node.attrs.get("href", "").rstrip("/") for node in page.nodes if node.tag == "a"]
@@ -261,6 +263,27 @@ def check_site(directory):
             guide = page.with_id("install")
             require(guide is not None and all(word in guide.text() for word in ("v1.0", "CIA", "data.sm64ds", "Forge 3DS Converter", "SD:/3ds/sm64ds/")), "Mario needs v1.0 installation instructions with the converter")
             require(guide is not None and any(node.tag == "a" and node.attrs.get("href") == "https://github.com/EstebanPdN/forge-3ds-converter/releases/latest" for node in guide.all()), "Mario must link the latest Forge 3DS Converter")
+        elif key in {"skyward", "windwaker"}:
+            repo = "https://github.com/EstebanPdN/" + filename.removesuffix(".html")
+            links = {n.attrs.get("href") for n in page.nodes if n.tag == "a"}
+            require(repo in links, f"{filename}: missing source repository")
+            scenes = [n for n in page.nodes if "data-scenes" in n.attrs]
+            buttons = [n for group in scenes for n in group.all() if n.tag == "button"]
+            require(len(buttons) == 3 and sum(b.attrs.get("aria-pressed") == "true" for b in buttons) == 1,
+                    f"{filename}: expected three panels and one selection")
+            for button in buttons:
+                panel = page.with_id(button.attrs.get("aria-controls"))
+                require(panel and ("hidden" not in panel.attrs) == (button.attrs.get("aria-pressed") == "true"),
+                        f"{filename}: inconsistent capture visibility")
+            if key == "windwaker":
+                require(repo + "/releases/download/beta-01/Wind-Waker-3D-beta-01-New3DS.cia" in links, "Wrong beta installer")
+                require("forge-converter.html?port=windwaker#online" in links and
+                        "SD:/3ds/WindWaker/" in page.root.text(), "Missing converter instructions")
+            else:
+                require("No public release yet" in page.root.text() and "data-dl-open" not in page.source,
+                        "Skyward Sword has no public package")
+                require(len([b for n in page.nodes if n.has_class("compass") for b in n.all() if b.tag == "button"]) == 8,
+                        "Skyward Sword must support eight directions")
         elif key == "viper":
             require(page.with_id("viper-gallery") is not None and len([node for node in page.nodes if node.has_class("vb-scene")]) == 7, "Red Viper Color needs its menu preview and six captured scenes")
             require("design preview" in page.root.text().casefold() and "azahar" in page.root.text().casefold(), "Red Viper Color must distinguish menu designs from Azahar captures")
@@ -281,7 +304,7 @@ def check_site(directory):
         print("FAIL: site integration checks")
         print("\n".join(f"  - {message}" for message in errors))
         return 1
-    print(f"PASS: {len(documents)} HTML pages, {references} local references, nine collection links in two groups, nine exact progress values, and project navigation/repositories.")
+    print(f"PASS: {len(documents)} HTML pages, {references} local references, {len(tiles)} collection links in two groups, {len(cards)} progress cards, and project navigation/repositories.")
     return 0
 
 

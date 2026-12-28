@@ -10,8 +10,8 @@ const server = await serve(dist);
 const routes = (await readdir(dist)).filter((file) => file.endsWith('.html')).sort();
 assert.equal(
   routes.length,
-  20,
-  'The published route set includes Twilight Princess 3D and the four DuskLight addresses that open it',
+  22,
+  'The published routes include all three 3D Zelda projects and the four DuskLight redirects',
 );
 
 // Both engines by default. "npm run test:browser -- WebKit" checks one.
@@ -124,7 +124,7 @@ for (const [engineName, browserType] of engines) {
       'Reduced motion uses stills',
     );
     const rail = collection.locator('.rail-project');
-    assert.equal(await rail.count(), 10);
+    assert.equal(await rail.count(), 12);
     for (const button of await rail.all()) {
       await button.press('Enter');
       const key = await button.getAttribute('data-console');
@@ -136,7 +136,7 @@ for (const [engineName, browserType] of engines) {
     const openDownloads = collection.locator('#dual-collection [data-dl-open]');
     await openDownloads.press('Enter');
     await stats.waitFor({ state: 'visible' });
-    assert.equal(await stats.locator('[data-dl-port]').count(), 10);
+    assert.equal(await stats.locator('[data-dl-port]').count(), 11);
     await stats.locator('[data-dl-port="mutiny"]').click();
     await stats.locator('[data-dl-group="game"]').press('Enter');
     await stats.locator('summary').first().press('Enter');

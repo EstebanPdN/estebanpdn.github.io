@@ -858,5 +858,24 @@
         ]
       }
     ]
+  },
+  "windwaker": {
+    "checkedAt": "2026-12-28T02:10:07.861Z",
+    "versions": [
+      {
+        "tag": "beta-01",
+        "prerelease": true,
+        "files": [
+          {
+            "name": "QR-beta-01.png",
+            "count": 1857
+          },
+          {
+            "name": "Wind-Waker-3D-beta-01-New3DS.cia",
+            "count": 166
+          }
+        ]
+      }
+    ]
   }
 }

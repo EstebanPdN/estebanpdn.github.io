@@ -1,0 +1,477 @@
+@font-face {
+  font-family: Philosopher;
+  src: url('assets/wind-waker/Philosopher-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+}
+body {
+  background: #083857;
+}
+.adventure {
+  --sea-type: Philosopher, Georgia, serif;
+  --sand: #fff5d0;
+  --deep: #083857;
+  color: var(--sand);
+  background: var(--deep);
+  font-family: Nunito, sans-serif;
+  font-weight: 650;
+}
+.sea-cover {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  min-height: clamp(630px, calc(95svh - var(--forge-header-height)), 880px);
+  padding: 58px 0 120px;
+  color: #083958;
+  background: #57cbec;
+}
+.sea-horizon,
+.sea-foam {
+  position: absolute;
+  inset: 0;
+  background: url('assets/wind-waker/great-sea.svg') center/100% 100%;
+  z-index: -2;
+}
+.adventure .sea-boat {
+  position: absolute;
+  z-index: -1;
+  bottom: 10%;
+  left: 72%;
+  transform: translateX(-50%);
+  height: 85%;
+  width: auto;
+  max-width: 49%;
+  object-fit: contain;
+  object-position: bottom;
+  filter: drop-shadow(0 5px 0 #155d7661);
+}
+.sea-foam {
+  background-image: url('assets/wind-waker/foam.svg');
+  top: auto;
+  height: 18%;
+  bottom: -1px;
+  z-index: -1;
+}
+.sea-intro {
+  width: min(46%, 635px);
+  margin-left: max(4%, (100% - 1400px)/2);
+  text-align: center;
+}
+.sea-platform {
+  font: 700 clamp(13px, 1.15vw, 17px) var(--sea-type);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #073854;
+}
+.sea-platform span {
+  color: #fff3a5;
+  font-size: 0.82em;
+  margin-inline: 0.6em;
+  text-shadow: 0 1px #277390;
+}
+.sea-intro h1 img {
+  width: clamp(320px, min(38vw, 59vh), 548px);
+  margin: 16px auto 20px;
+  filter: drop-shadow(1px 2px 0 #fff7c8) drop-shadow(0 5px 3px #0d4d6840);
+}
+.sea-intro p {
+  font: 700 clamp(20px, 1.8vw, 28px)/1.15 var(--sea-type);
+  text-wrap: balance;
+  color: #073459;
+  text-shadow:
+    0 2px white,
+    0 0 12px #fff,
+    0 0 22px #fff;
+}
+.sea-intro .port-release {
+  align-items: stretch;
+  justify-content: center;
+  max-width: 465px;
+  width: 95%;
+  margin: 25px auto 11px;
+  font-size: 14px;
+  font-weight: 900;
+  gap: 8px;
+}
+.sea-intro .port-release > :is(a, button) {
+  flex: 1 0 auto;
+  min-height: 48px;
+  border-radius: 8px 18px 8px 18px;
+  color: #32240c;
+  background: linear-gradient(#ffe884, #ffc43b);
+  border: 2px solid #463525;
+  box-shadow:
+    inset 0 0 0 2px #fff6b8,
+    0 3px 0 #32220a9e;
+}
+.sea-intro .port-release button {
+  background: #fbf5d9;
+  color: #183f4a;
+}
+.sea-intro .port-release > :is(a, button):hover {
+  transform: translateY(-2px);
+  filter: brightness(1.07);
+}
+.adventure .sea-next {
+  display: inline-block;
+  padding: 8px 15px;
+  font-size: 16px;
+  color: white;
+  text-decoration: none;
+  text-shadow:
+    0 1px 3px #002a4a,
+    0 0 5px #002a4a;
+}
+.sea-next span {
+  padding-left: 6px;
+}
+.sea-next:hover {
+  text-decoration: underline;
+}
+.adventure h2,
+.adventure h3 {
+  font: 700 clamp(32px, 3.9vw, 52px)/1.05 var(--sea-type);
+  letter-spacing: -0.025em;
+}
+.sea-deck {
+  margin: clamp(28px, 4vw, 64px) auto clamp(70px, 8vw, 124px);
+}
+.sea-deck h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  text-shadow: 0 3px #112836;
+}
+.sea-deck h2:before,
+.sea-deck h2:after {
+  content: '◆';
+  display: inline-block;
+  color: #f4be43;
+  vertical-align: middle;
+  font-size: 0.4em;
+  margin: 0 1em;
+}
+.sea-tabs {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  align-items: end;
+  gap: 1.2%;
+}
+.sea-tabs button {
+  --tab: #73d6eb;
+  background: linear-gradient(120deg, #ffffff54, transparent), var(--tab);
+  color: #193b45;
+  font: 700 clamp(18px, 2vw, 26px)/1 var(--sea-type);
+  border: 3px solid var(--sand);
+  border-bottom: 0;
+  border-radius: 10px 10px 0 0;
+  box-shadow: inset 0 -6px 0 #3e260f42;
+  flex: 1;
+  min-height: 54px;
+  padding: 10px 0;
+}
+.sea-tabs button:nth-child(2) {
+  --tab: #ffc340;
+  color: #57350f;
+}
+.sea-tabs button:nth-child(3) {
+  --tab: #98d846;
+  color: #244514;
+}
+.sea-tabs [aria-pressed='true'] {
+  min-height: 66px;
+  box-shadow: none;
+  position: relative;
+}
+.sea-tabs [aria-pressed='true']:after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 12px solid transparent;
+  border-top-color: var(--tab);
+}
+.sea-tabs button:hover {
+  filter: brightness(1.1);
+}
+.sea-paper {
+  padding: clamp(30px, 5vw, 65px);
+  background: radial-gradient(ellipse, #fff9e2, transparent), #efe0b6;
+  color: #523519;
+  border: 5px solid #fff6d5;
+  outline: 2px dashed #96753f;
+  outline-offset: -12px;
+  border-radius: 6px 16px 8px 16px;
+  box-shadow:
+    0 8px 0 #152f38,
+    0 18px 32px #011e3780;
+}
+.sea-scene {
+  display: grid;
+  grid-template-columns: 1.18fr 1fr;
+  gap: 7%;
+  align-items: center;
+}
+.sea-screens {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  gap: 15px;
+  align-items: center;
+}
+.sea-screens svg {
+  width: 100%;
+  aspect-ratio: 5/3;
+  display: block;
+  outline: 4px solid #423521;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.sea-screens svg + svg {
+  width: 80%;
+  aspect-ratio: 4/3;
+}
+.adventure h3 {
+  font-size: clamp(24px, 2.5vw, 36px);
+  margin-bottom: 16px;
+}
+.sea-tip {
+  margin-top: 16px;
+  border-top: 2px dotted #a58045;
+  padding-top: 13px;
+  color: #116078;
+  font-size: 16px;
+  font-weight: 800;
+}
+.sea-install {
+  color: #1c4153;
+  background: linear-gradient(110deg, #fdf3cc, #fffbea 51%, #f7e7c4);
+  border-block: 9px double #af8c54;
+  padding-block: clamp(48px, 6vw, 84px);
+}
+.sea-install .guide-width,
+.sea-help {
+  display: grid;
+  gap: 8%;
+  align-items: center;
+  grid-template-columns: 1.5fr 0.75fr;
+}
+.sea-install h2,
+.sea-help h2 {
+  margin-bottom: 24px;
+}
+.sea-install strong {
+  color: #844119;
+}
+.sea-install a,
+.sea-help a {
+  color: #086381;
+}
+.sea-install ol {
+  list-style: none;
+  counter-reset: steps;
+  padding: 0;
+  margin-block: 24px;
+}
+.sea-install li {
+  counter-increment: steps;
+  padding: 0 0 18px 46px;
+  position: relative;
+}
+.sea-install li:before {
+  content: counter(steps);
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: #157377;
+  border: 2px solid #164555;
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  font: 700 20px var(--sea-type);
+}
+.sea-install figure {
+  text-align: center;
+  color: #593825;
+  font-weight: 900;
+}
+.sea-install figure img {
+  margin: 0 auto 16px;
+  border-radius: 8px;
+  outline: 4px solid #563b21;
+  box-shadow:
+    0 0 0 7px #cc9f54,
+    0 12px 20px #5d391531;
+}
+.sea-actions {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.sea-actions .sea-download {
+  border: 2px solid #453313;
+  background: #ffd55e;
+  box-shadow:
+    inset 0 0 0 2px #fff3b3,
+    0 3px 0 #885711;
+  color: #392609;
+  text-decoration: none;
+  padding: 11px 24px;
+  border-radius: 7px 16px;
+  font: 700 20px var(--sea-type);
+}
+.sea-download:hover {
+  transform: translateY(-3px);
+}
+.sea-help {
+  grid-template-columns: 0.67fr 1fr;
+  padding-block: clamp(56px, 7vw, 98px);
+}
+.sea-help a {
+  color: #94edf4;
+}
+.sea-help details {
+  border-top: 1px solid #9ad9ea59;
+}
+.sea-help summary {
+  font-weight: 800;
+  cursor: pointer;
+  padding: 15px 0;
+}
+.sea-help p {
+  padding-bottom: 18px;
+  color: #edf9ff;
+}
+.guide-footer {
+  background: #032c47;
+}
+:root[data-theme='dark'] .sea-horizon {
+  filter: brightness(0.71) saturate(1.35) hue-rotate(12deg);
+}
+:root[data-theme='dark'] .sea-intro :is(p, .sea-platform) {
+  color: #fff8de;
+  text-shadow:
+    0 2px 2px #05294c,
+    0 0 8px #05294c;
+}
+:root[data-theme='dark'] .sea-install {
+  background: #113e56;
+  color: #f5f2dd;
+}
+:root[data-theme='dark'] .sea-install :is(figure, strong) {
+  color: #ffdb91;
+}
+:root[data-theme='dark'] .sea-install a:not(.sea-download) {
+  color: #91e9ff;
+}
+@media (min-width: 1100px) {
+  .sea-screens svg {
+    max-width: 400px;
+  }
+  .sea-screens svg + svg {
+    max-width: 320px;
+  }
+  .sea-scene {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 1099px) {
+  .sea-intro .port-release {
+    max-width: 290px;
+    gap: 10px;
+  }
+}
+@media (max-width: 760px) {
+  .sea-cover {
+    --sail-height: clamp(210px, 56vw, 312px);
+    --logo-width: min(70vw, 336px);
+    padding: 24px 0 56px;
+    background: #0a569a;
+    min-height: 0;
+    display: block;
+  }
+  .sea-horizon {
+    height: calc((44px + var(--logo-width) * 0.57 + var(--sail-height)) * 1.48);
+    background-size: 210% 100%;
+    background-position: 91% center;
+    mask-image: linear-gradient(#000 82%, transparent);
+  }
+  .sea-foam {
+    height: 80px;
+    background-size: 200% 100%;
+    background-position: 85%;
+  }
+  .sea-intro {
+    width: 95%;
+    margin: auto;
+  }
+  .sea-intro h1 img {
+    width: var(--logo-width);
+    margin: 9px auto 12px;
+  }
+  .adventure .sea-boat {
+    position: static;
+    margin: 0 auto 14px;
+    height: var(--sail-height);
+    transform: none;
+  }
+  .sea-intro p {
+    font-size: clamp(18px, 5vw, 22px);
+    color: white;
+    text-shadow:
+      0 1px 3px #002749,
+      0 0 8px #113456;
+  }
+  .sea-intro .port-release {
+    margin: 16px auto 7px;
+    max-width: 316px;
+  }
+  .sea-deck h2:before,
+  .sea-deck h2:after {
+    display: none;
+  }
+  .sea-deck h2 {
+    margin-bottom: 24px;
+  }
+  .sea-scene,
+  .sea-install .guide-width,
+  .sea-help {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .sea-tabs {
+    width: 96%;
+  }
+  .sea-tabs button {
+    font-size: 17px;
+    min-height: 46px;
+  }
+  .sea-tabs [aria-pressed='true'] {
+    min-height: 56px;
+  }
+  .sea-screens {
+    max-width: 385px;
+    margin: auto;
+    width: 100%;
+  }
+  .sea-help img {
+    width: 60%;
+    margin: auto;
+    max-width: 240px;
+  }
+  .sea-install figure {
+    max-width: 226px;
+    margin: 10px auto 0;
+  }
+  .sea-actions {
+    gap: 20px;
+    justify-content: center;
+  }
+}

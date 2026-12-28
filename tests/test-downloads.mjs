@@ -28,7 +28,15 @@ test('the included snapshot matches every public page and counts each asset once
     readFileSync(new URL('../public/data/port-releases.json', import.meta.url)),
   );
   assert.deepEqual(Object.keys(snapshot).sort(), [...portIds].sort());
-  assert.deepEqual([...portIds].sort(), [...Object.keys(registry.ports), 'mutiny'].sort());
+  assert.deepEqual(
+    [...portIds].sort(),
+    [
+      ...Object.keys(registry.ports).filter(
+        (id) => registry.ports[id].stable || registry.ports[id].beta,
+      ),
+      'mutiny',
+    ].sort(),
+  );
   const { projects, counts } = summarize(snapshot);
   assert.equal(new Set(portIds.map((id) => ports[id].repo)).size, portIds.length);
   for (const { id, counts: c } of projects) {
@@ -36,7 +44,11 @@ test('the included snapshot matches every public page and counts each asset once
     if (port?.stable) assert.ok(port.stable.url.includes('/' + ports[id].repo + '/releases/'));
     assert.ok(
       readFileSync(
-        new URL('../public/assets/forge-store/icons/' + ports[id].icon + '.webp', import.meta.url),
+        new URL(
+          '../public/' +
+            (ports[id].iconPath ?? 'assets/forge-store/icons/' + ports[id].icon + '.webp'),
+          import.meta.url,
+        ),
       ).length,
     );
     assert.equal(c.game, c.cia + c['3dsx'] + c.zip);

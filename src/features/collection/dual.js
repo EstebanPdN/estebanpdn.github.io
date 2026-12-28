@@ -141,7 +141,7 @@ const consoleMedia = {
       'captures/super-mario-64-ds/castle-grounds.webp',
     ],
   },
-  // These three have stills only: without a poster, setScreen() never asks for a video.
+  // These projects have stills only: without a poster, setScreen() never asks for a video.
   viper: {
     name: 'Red Viper Color',
     platform: 'VIRTUAL BOY → NINTENDO 3DS',
@@ -166,6 +166,22 @@ const consoleMedia = {
     top: ['captures/mutiny/aim.webp', 720, 240, '0 0 400 240'],
     bottom: ['captures/mutiny/aim.webp', 720, 240, '400 0 320 240'],
   },
+  windwaker: {
+    name: 'Wind Waker 3D',
+    platform: 'GAMECUBE → NEW NINTENDO 3DS',
+    description: 'Sail the Great Sea.\nChart your course below.',
+    logo: ['forge-converter/windwaker-logo.webp', 1015, 579, '0 0 1015 579'],
+    top: ['wind-waker/hd-rail.webp', 400, 240, '0 0 400 240'],
+    bottom: ['wind-waker/chart-en.webp', 320, 240, '0 0 320 240'],
+  },
+  skyward: {
+    name: 'Skyward Sword 3D',
+    platform: 'WII → NEW NINTENDO 3DS',
+    description: 'Explore Skyloft.\nSwing with the stylus.',
+    logo: ['skyward/crest.webp', 632, 446, '0 0 632 446'],
+    top: ['skyward/island.webp', 400, 240, '0 0 400 240'],
+    bottom: ['skyward/controls.svg', 320, 240, '0 0 320 240'],
+  },
 };
 const dual = document.getElementById('dual');
 const projectButtons = [...dual.querySelectorAll('[data-console]')];
@@ -181,6 +197,8 @@ const gameKeys = [
   'viper',
   'worms',
   'mutiny',
+  'windwaker',
+  'skyward',
 ];
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const phoneLayout = window.matchMedia('(max-width: 900px)');
@@ -202,6 +220,8 @@ const mobileLogoBounds = {
   sm64ds: '0 0 1925 992',
   viper: '0 0 416 326',
   worms: '0 0 1200 600',
+  windwaker: '0 0 1015 579',
+  skyward: '0 0 632 446',
   mutiny: '0 0 632 216',
 };
 let currentGame = 'kart';

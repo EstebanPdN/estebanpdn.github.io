@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 155" preserveAspectRatio="none">
+<defs>
+ <g id="curl">
+  <path fill="#e9ffff" d="M0 95C90 97 119 37 188 29C272 20 260 106 218 94Q192 84 205 66Q217 54 225 70Q217 65 216 75Q225 88 236 73Q245 34 200 47C163 57 232 105 330 92V158H0Z"/>
+  <path fill="#19b3d0" d="M0 100C90 100 127 50 173 43C143 73 240 116 330 97V158H0Z"/>
+  <path fill="#106caa" d="M0 106Q97 106 151 61Q214 124 330 101V158H0Z"/>
+ </g>
+</defs>
+<path fill="#0b689f" d="M0 103Q158 68 373 105T801 106Q955 92 1069 111T1500 106V155H0Z"/>
+<use href="#curl" transform="translate(-80 -15) scale(1.25 1.2)"/>
+<use href="#curl" transform="translate(248 48) scale(.82 .72)"/>
+<use href="#curl" transform="translate(720 29) scale(1.1 .96)"/>
+<use href="#curl" transform="translate(1050 24) scale(1.37 .96)"/>
+<use href="#curl" transform="translate(1296 -32) scale(1.05 1.37)"/>
+<path fill="#064674" d="M0 93Q71 54 189 105T518 95Q618 60 747 100T1012 113Q1207 75 1288 108T1500 64V155H0Z"/>
+<path fill="#083857" d="M0 102Q71 63 189 114T518 104Q618 69 747 109T1012 122Q1207 84 1288 117T1500 73V155H0Z"/>
+</svg>

@@ -1,0 +1,89 @@
+{
+  "design_references": {
+    "manual": "https://m1.nintendo.net/docvc/RVL/USA/SOUE/SOUE_E.pdf",
+    "textures": "https://www.henrikomagnifico.com/zelda-skyward-sword-4k-wii-edition",
+    "notes": "Reference only. No manual scans or third-party texture packs are bundled."
+  },
+  "files": [
+    {
+      "file": "skyloft.webp",
+      "source": "https://images6.alphacoders.com/769/769641.jpg",
+      "author": "Nintendo",
+      "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+      "processing": "Resized to 2400 × 1700 and encoded as WebP.",
+      "sha256": "ef92fd0192ff600c7dd1edd80d5965174df52aabdfbf38efb299fee8ea59f3f0"
+    },
+    {
+      "file": "crest.webp",
+      "source": "https://zelda.nintendo.com/assets/img/timeline/skyward-sword/logo_2x.png",
+      "author": "Nintendo",
+      "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+      "processing": "Converted to WebP with transparency.",
+      "sha256": "02b46ff1cfdd1629ee8eff869d647950fb5a529c86fd55a0668686d04bbeeac6"
+    },
+    {
+      "file": "icon-48.png",
+      "source": "https://github.com/EstebanPdN/skyward-sword-3d/blob/main/assets/icon-48.png",
+      "author": "Nintendo",
+      "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+      "processing": "Unmodified.",
+      "sha256": "d5773944142c67257aeacbafa4202cd30a856b885c63ff572314172536efa778"
+    },
+    {
+      "file": "trim.svg",
+      "source": "Created for this portfolio",
+      "author": "Esteban’s Forge",
+      "license": "Project terms in LICENSE.md.",
+      "processing": "Hand-authored SVG.",
+      "sha256": "cdcb0cde7394622975f134e477c840070489df72432faa7a95efe797f16a378f"
+    },
+    {
+      "file": "Metamorphous-Regular.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/metamorphous/Metamorphous-Regular.ttf",
+      "author": "Sorkin Type Co",
+      "license": "SIL Open Font License 1.1, included in OFL.txt",
+      "processing": "Unmodified.",
+      "sha256": "55939a5664e06807e87fa4af64f52039ead12f002dda8317393fdce2f7ff57fe"
+    },
+    {
+      "file": "OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/metamorphous/OFL.txt",
+      "author": "Sorkin Type Co",
+      "license": "SIL Open Font License 1.1, included in OFL.txt",
+      "processing": "Unmodified.",
+      "sha256": "4fece81b541808b40293b0cd3f5b1990274e1100e1c20455dc2987cd96639d3f"
+    },
+    {
+      "file": "controls.svg",
+      "source": "Created for this portfolio",
+      "author": "Esteban’s Forge",
+      "license": "Project terms in LICENSE.md.",
+      "processing": "Hand-authored SVG.",
+      "sha256": "0fbd6ccd7a2e945905cadb497ef1b2e28612e78280f050fdc1ed8a62b7ee0475"
+    },
+    {
+      "file": "flight.webp",
+      "source": "Skyward Sword 3D · intro_altarea.png",
+      "author": "EstebanPdN / Nintendo",
+      "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+      "processing": "Upper screen, column 1 row 2. Lossless WebP.",
+      "sha256": "a153e688ab37840bfb12adca9a54d53a88233e72084047c539b2463a39492705"
+    },
+    {
+      "file": "island.webp",
+      "source": "Skyward Sword 3D · intro_altarea.png",
+      "author": "EstebanPdN / Nintendo",
+      "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+      "processing": "Upper screen, column 3 row 3. Lossless WebP.",
+      "sha256": "d70809d5241c35eff8f6d4c422991276e530a38a76be1bfbdb64bf5aa15a6912"
+    },
+    {
+      "file": "quest.webp",
+      "source": "Skyward Sword 3D · menu_partidas.png",
+      "author": "EstebanPdN / Nintendo",
+      "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+      "processing": "First upper screen. Lossless WebP.",
+      "sha256": "9443e2b1bfd1a14e3177164fde426781c8c9adb879de5d328045a6d00a420faf"
+    }
+  ]
+}

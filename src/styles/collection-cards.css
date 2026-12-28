@@ -390,3 +390,31 @@
     transform: none;
   }
 }
+
+#dual .game-windwaker {
+  --card-base: #c0e6ee;
+  --card-ink: #153f60;
+  --card-muted: #225875;
+  --card-art-position: 50% 74%;
+}
+#dual .game-skyward {
+  --card-base: #eee5cc;
+  --card-ink: #3e361d;
+  --card-muted: #624f32;
+  --card-art-position: 50% 62%;
+}
+[data-theme='dark'] #dual .game-windwaker,
+[data-theme='dark'] #dual .game-skyward {
+  --card-base: #24364a;
+  --card-ink: #faf8e1;
+  --card-muted: #ede2cb;
+}
+@media (max-width: 680px) {
+  #dual .channel-status.is-development {
+    height: auto;
+    min-height: 24px;
+    white-space: normal;
+    line-height: 1.25;
+    padding-block: 5px;
+  }
+}

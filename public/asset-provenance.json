@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "project": "Esteban’s Forge · v1.0.0",
   "generatedBy": "tools/build-provenance.mjs",
-  "assetFileCount": 597,
+  "assetFileCount": 622,
   "counts": {
     "context-only-permission-not-established": 217,
-    "license-named-in-source-record-recheck-rights-holder": 7,
-    "source-and-permission-not-documented": 82,
+    "license-named-in-source-record-recheck-rights-holder": 30,
+    "source-and-permission-not-documented": 84,
     "source-recorded-permission-not-established": 291
   },
   "reviewScope": "This inventory records bundled evidence and file hashes. It does not independently verify copyright ownership, the continued availability of source pages, or permissions beyond the terms recorded in source manifests.",
@@ -4545,6 +4545,30 @@
             "license": "SIL Open Font License 1.1",
             "purpose": "Open-license DS-like pixel typography"
           }
+        },
+        {
+          "record": "public/assets/skyward/sources.json",
+          "match": "filename",
+          "field": "files.5.file",
+          "details": {
+            "file": "OFL.txt",
+            "source": "https://github.com/google/fonts/blob/main/ofl/metamorphous/OFL.txt",
+            "author": "Sorkin Type Co",
+            "license": "SIL Open Font License 1.1, included in OFL.txt",
+            "processing": "Unmodified."
+          }
+        },
+        {
+          "record": "public/assets/wind-waker/sources.json",
+          "match": "filename",
+          "field": "files.5.file",
+          "details": {
+            "file": "OFL.txt",
+            "source": "https://github.com/google/fonts/blob/main/ofl/philosopher/OFL.txt",
+            "author": "The Philosopher Project Authors",
+            "license": "SIL Open Font License 1.1, included in OFL.txt",
+            "processing": "Unmodified."
+          }
         }
       ],
       "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
@@ -7941,6 +7965,30 @@
             "license": "SIL Open Font License 1.1",
             "purpose": "Open-license DS-like pixel typography"
           }
+        },
+        {
+          "record": "public/assets/skyward/sources.json",
+          "match": "filename",
+          "field": "files.5.file",
+          "details": {
+            "file": "OFL.txt",
+            "source": "https://github.com/google/fonts/blob/main/ofl/metamorphous/OFL.txt",
+            "author": "Sorkin Type Co",
+            "license": "SIL Open Font License 1.1, included in OFL.txt",
+            "processing": "Unmodified."
+          }
+        },
+        {
+          "record": "public/assets/wind-waker/sources.json",
+          "match": "filename",
+          "field": "files.5.file",
+          "details": {
+            "file": "OFL.txt",
+            "source": "https://github.com/google/fonts/blob/main/ofl/philosopher/OFL.txt",
+            "author": "The Philosopher Project Authors",
+            "license": "SIL Open Font License 1.1, included in OFL.txt",
+            "processing": "Unmodified."
+          }
         }
       ],
       "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
@@ -9390,6 +9438,236 @@
       "permissionStatus": "source-and-permission-not-documented"
     },
     {
+      "path": "public/assets/skyward/Metamorphous-Regular.ttf",
+      "bytes": 135740,
+      "sha256": "55939a5664e06807e87fa4af64f52039ead12f002dda8317393fdce2f7ff57fe",
+      "evidence": [
+        {
+          "record": "public/assets/skyward/sources.json",
+          "match": "path",
+          "field": "files.4.file",
+          "details": {
+            "file": "Metamorphous-Regular.ttf",
+            "source": "https://github.com/google/fonts/blob/main/ofl/metamorphous/Metamorphous-Regular.ttf",
+            "author": "Sorkin Type Co",
+            "license": "SIL Open Font License 1.1, included in OFL.txt",
+            "processing": "Unmodified."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/skyward/OFL.txt",
+      "bytes": 4407,
+      "sha256": "4fece81b541808b40293b0cd3f5b1990274e1100e1c20455dc2987cd96639d3f",
+      "evidence": [
+        {
+          "record": "public/assets/mario-ds/sources.json",
+          "match": "filename",
+          "field": "assets.7.file",
+          "details": {
+            "file": "OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/pixelifysans/OFL.txt",
+            "license": "SIL Open Font License 1.1",
+            "purpose": "Open-license DS-like pixel typography"
+          }
+        },
+        {
+          "record": "public/assets/skyward/sources.json",
+          "match": "path",
+          "field": "files.5.file",
+          "details": {
+            "file": "OFL.txt",
+            "source": "https://github.com/google/fonts/blob/main/ofl/metamorphous/OFL.txt",
+            "author": "Sorkin Type Co",
+            "license": "SIL Open Font License 1.1, included in OFL.txt",
+            "processing": "Unmodified."
+          }
+        },
+        {
+          "record": "public/assets/wind-waker/sources.json",
+          "match": "filename",
+          "field": "files.5.file",
+          "details": {
+            "file": "OFL.txt",
+            "source": "https://github.com/google/fonts/blob/main/ofl/philosopher/OFL.txt",
+            "author": "The Philosopher Project Authors",
+            "license": "SIL Open Font License 1.1, included in OFL.txt",
+            "processing": "Unmodified."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/skyward/controls.svg",
+      "bytes": 2162,
+      "sha256": "0fbd6ccd7a2e945905cadb497ef1b2e28612e78280f050fdc1ed8a62b7ee0475",
+      "evidence": [
+        {
+          "record": "public/assets/skyward/sources.json",
+          "match": "path",
+          "field": "files.6.file",
+          "details": {
+            "file": "controls.svg",
+            "source": "Created for this portfolio",
+            "author": "Esteban’s Forge",
+            "license": "Project terms in LICENSE.md.",
+            "processing": "Hand-authored SVG."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/skyward/crest.webp",
+      "bytes": 88182,
+      "sha256": "02b46ff1cfdd1629ee8eff869d647950fb5a529c86fd55a0668686d04bbeeac6",
+      "evidence": [
+        {
+          "record": "public/assets/skyward/sources.json",
+          "match": "path",
+          "field": "files.1.file",
+          "details": {
+            "file": "crest.webp",
+            "source": "https://zelda.nintendo.com/assets/img/timeline/skyward-sword/logo_2x.png",
+            "author": "Nintendo",
+            "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+            "processing": "Converted to WebP with transparency."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/skyward/flight.webp",
+      "bytes": 57058,
+      "sha256": "a153e688ab37840bfb12adca9a54d53a88233e72084047c539b2463a39492705",
+      "evidence": [
+        {
+          "record": "public/assets/skyward/sources.json",
+          "match": "path",
+          "field": "files.7.file",
+          "details": {
+            "file": "flight.webp",
+            "source": "Skyward Sword 3D · intro_altarea.png",
+            "author": "EstebanPdN / Nintendo",
+            "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+            "processing": "Upper screen, column 1 row 2. Lossless WebP."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/skyward/icon-48.png",
+      "bytes": 5778,
+      "sha256": "d5773944142c67257aeacbafa4202cd30a856b885c63ff572314172536efa778",
+      "evidence": [
+        {
+          "record": "public/assets/skyward/sources.json",
+          "match": "path",
+          "field": "files.2.file",
+          "details": {
+            "file": "icon-48.png",
+            "source": "https://github.com/EstebanPdN/skyward-sword-3d/blob/main/assets/icon-48.png",
+            "author": "Nintendo",
+            "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+            "processing": "Unmodified."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/skyward/island.webp",
+      "bytes": 112138,
+      "sha256": "d70809d5241c35eff8f6d4c422991276e530a38a76be1bfbdb64bf5aa15a6912",
+      "evidence": [
+        {
+          "record": "public/assets/skyward/sources.json",
+          "match": "path",
+          "field": "files.8.file",
+          "details": {
+            "file": "island.webp",
+            "source": "Skyward Sword 3D · intro_altarea.png",
+            "author": "EstebanPdN / Nintendo",
+            "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+            "processing": "Upper screen, column 3 row 3. Lossless WebP."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/skyward/quest.webp",
+      "bytes": 96794,
+      "sha256": "9443e2b1bfd1a14e3177164fde426781c8c9adb879de5d328045a6d00a420faf",
+      "evidence": [
+        {
+          "record": "public/assets/skyward/sources.json",
+          "match": "path",
+          "field": "files.9.file",
+          "details": {
+            "file": "quest.webp",
+            "source": "Skyward Sword 3D · menu_partidas.png",
+            "author": "EstebanPdN / Nintendo",
+            "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+            "processing": "First upper screen. Lossless WebP."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/skyward/skyloft.webp",
+      "bytes": 739100,
+      "sha256": "ef92fd0192ff600c7dd1edd80d5965174df52aabdfbf38efb299fee8ea59f3f0",
+      "evidence": [
+        {
+          "record": "public/assets/skyward/sources.json",
+          "match": "path",
+          "field": "files.0.file",
+          "details": {
+            "file": "skyloft.webp",
+            "source": "https://images6.alphacoders.com/769/769641.jpg",
+            "author": "Nintendo",
+            "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+            "processing": "Resized to 2400 × 1700 and encoded as WebP."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/skyward/sources.json",
+      "bytes": 3920,
+      "sha256": "5c5f818023c4af73d65e113559d84bddae9cc461bf427366978e8d8ff14db004",
+      "evidence": [],
+      "permissionStatus": "source-and-permission-not-documented"
+    },
+    {
+      "path": "public/assets/skyward/trim.svg",
+      "bytes": 423,
+      "sha256": "cdcb0cde7394622975f134e477c840070489df72432faa7a95efe797f16a378f",
+      "evidence": [
+        {
+          "record": "public/assets/skyward/sources.json",
+          "match": "path",
+          "field": "files.3.file",
+          "details": {
+            "file": "trim.svg",
+            "source": "Created for this portfolio",
+            "author": "Esteban’s Forge",
+            "license": "Project terms in LICENSE.md.",
+            "processing": "Hand-authored SVG."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
       "path": "public/assets/starfox/arwing.json",
       "bytes": 1748,
       "sha256": "a5c68d81afbff668635c19fc30393788c2ee5220c339817786e0c0271814a479",
@@ -9603,6 +9881,296 @@
       "path": "public/assets/v10-mario/kinopio-highway.png",
       "bytes": 450771,
       "sha256": "81a4ee341f353104ef2ce52bc5afb938315a33e066e144f794ec0ccab1752ec7",
+      "evidence": [],
+      "permissionStatus": "source-and-permission-not-documented"
+    },
+    {
+      "path": "public/assets/wind-waker/OFL.txt",
+      "bytes": 4393,
+      "sha256": "f1e511c19c29907ff2e7a3a575e7fa4cbbf5cedf551a0044db74cf4dc52fde89",
+      "evidence": [
+        {
+          "record": "public/assets/mario-ds/sources.json",
+          "match": "filename",
+          "field": "assets.7.file",
+          "details": {
+            "file": "OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/pixelifysans/OFL.txt",
+            "license": "SIL Open Font License 1.1",
+            "purpose": "Open-license DS-like pixel typography"
+          }
+        },
+        {
+          "record": "public/assets/skyward/sources.json",
+          "match": "filename",
+          "field": "files.5.file",
+          "details": {
+            "file": "OFL.txt",
+            "source": "https://github.com/google/fonts/blob/main/ofl/metamorphous/OFL.txt",
+            "author": "Sorkin Type Co",
+            "license": "SIL Open Font License 1.1, included in OFL.txt",
+            "processing": "Unmodified."
+          }
+        },
+        {
+          "record": "public/assets/wind-waker/sources.json",
+          "match": "path",
+          "field": "files.5.file",
+          "details": {
+            "file": "OFL.txt",
+            "source": "https://github.com/google/fonts/blob/main/ofl/philosopher/OFL.txt",
+            "author": "The Philosopher Project Authors",
+            "license": "SIL Open Font License 1.1, included in OFL.txt",
+            "processing": "Unmodified."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/wind-waker/Philosopher-Bold.ttf",
+      "bytes": 110068,
+      "sha256": "2277c78b95657274b949f40b64b58d18fe7bbe0ec968c104d38906ec700024ea",
+      "evidence": [
+        {
+          "record": "public/assets/wind-waker/sources.json",
+          "match": "path",
+          "field": "files.4.file",
+          "details": {
+            "file": "Philosopher-Bold.ttf",
+            "source": "https://github.com/google/fonts/blob/main/ofl/philosopher/Philosopher-Bold.ttf",
+            "author": "The Philosopher Project Authors",
+            "license": "SIL Open Font License 1.1, included in OFL.txt",
+            "processing": "Unmodified."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/wind-waker/chart-en.webp",
+      "bytes": 45258,
+      "sha256": "e21b6e43cf173fedd68fe6609878ebbcf1687be36d123b2aab0ed865194ad5f8",
+      "evidence": [
+        {
+          "record": "public/assets/wind-waker/sources.json",
+          "match": "path",
+          "field": "files.7.file",
+          "details": {
+            "file": "chart-en.webp",
+            "source": "Wind Waker 3D · beta-01/screens/panel-en.png",
+            "author": "EstebanPdN / Nintendo",
+            "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+            "processing": "Lossless WebP of the HD Mode frame or individual English touch panel."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/wind-waker/conductor.webp",
+      "bytes": 194554,
+      "sha256": "90ed8b7fbe8eced3ac158f7c28b8a4726aa2054c78c8b0d58f7b30022dd12aa2",
+      "evidence": [
+        {
+          "record": "public/assets/wind-waker/sources.json",
+          "match": "path",
+          "field": "files.1.file",
+          "details": {
+            "file": "conductor.webp",
+            "source": "https://zelda-temple.net/wp-content/uploads/2017/07/The_Wind_Waker_Scene-1380.webp",
+            "author": "Nintendo",
+            "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+            "processing": "Unmodified WebP."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/wind-waker/foam.svg",
+      "bytes": 1113,
+      "sha256": "383018e526363ab621720464830876e74a7546826b728a72fca0d7ec1f1f821b",
+      "evidence": [
+        {
+          "record": "public/assets/wind-waker/sources.json",
+          "match": "path",
+          "field": "files.2.file",
+          "details": {
+            "file": "foam.svg",
+            "source": "Created for this portfolio",
+            "author": "Esteban’s Forge",
+            "license": "Project terms in LICENSE.md.",
+            "processing": "Hand-authored SVG."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/wind-waker/great-sea.svg",
+      "bytes": 3923,
+      "sha256": "2411097718f8763b05b3e5c3f8b889b88a51e944c864a1e37dae5478ed7c10f4",
+      "evidence": [
+        {
+          "record": "public/assets/wind-waker/sources.json",
+          "match": "path",
+          "field": "files.3.file",
+          "details": {
+            "file": "great-sea.svg",
+            "source": "Created for this portfolio",
+            "author": "Esteban’s Forge",
+            "license": "Project terms in LICENSE.md.",
+            "processing": "Hand-authored SVG."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/wind-waker/hd-deck20.webp",
+      "bytes": 52410,
+      "sha256": "9662eafbf37606e57775dea5284da34ea03eb9d547663b40c49c6462029c5236",
+      "evidence": [
+        {
+          "record": "public/assets/wind-waker/sources.json",
+          "match": "path",
+          "field": "files.8.file",
+          "details": {
+            "file": "hd-deck20.webp",
+            "source": "Wind Waker 3D · hd-final-deck20.png",
+            "author": "EstebanPdN / Nintendo",
+            "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+            "processing": "Lossless WebP of the HD Mode frame or individual English touch panel."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/wind-waker/hd-rail.webp",
+      "bytes": 56802,
+      "sha256": "c91a253ef7faef25858af2d5b52659a88714257f7678ad1a4d3ad223c4a42860",
+      "evidence": [
+        {
+          "record": "public/assets/wind-waker/sources.json",
+          "match": "path",
+          "field": "files.9.file",
+          "details": {
+            "file": "hd-rail.webp",
+            "source": "Wind Waker 3D · hd-final-rail.png",
+            "author": "EstebanPdN / Nintendo",
+            "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+            "processing": "Lossless WebP of the HD Mode frame or individual English touch panel."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/wind-waker/hd-turn_a.webp",
+      "bytes": 64372,
+      "sha256": "af6f4c2a152b72a161754c193777b1ae55025905d4c92acc7841a14031b11e1e",
+      "evidence": [
+        {
+          "record": "public/assets/wind-waker/sources.json",
+          "match": "path",
+          "field": "files.10.file",
+          "details": {
+            "file": "hd-turn_a.webp",
+            "source": "Wind Waker 3D · hd-final-turn_a.png",
+            "author": "EstebanPdN / Nintendo",
+            "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+            "processing": "Lossless WebP of the HD Mode frame or individual English touch panel."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/wind-waker/items-en.webp",
+      "bytes": 54822,
+      "sha256": "fa5418431a5142a761f7b3d44101684f0fef28bfaa36f6005c2ded3c083c2d31",
+      "evidence": [
+        {
+          "record": "public/assets/wind-waker/sources.json",
+          "match": "path",
+          "field": "files.11.file",
+          "details": {
+            "file": "items-en.webp",
+            "source": "Wind Waker 3D · beta-01/screens/panel-en.png",
+            "author": "EstebanPdN / Nintendo",
+            "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+            "processing": "Lossless WebP of the HD Mode frame or individual English touch panel."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/wind-waker/options-en.webp",
+      "bytes": 41822,
+      "sha256": "f526af4793341567383e9ae9ac091ec253ddedf47abe92198d76840921b5b80e",
+      "evidence": [
+        {
+          "record": "public/assets/wind-waker/sources.json",
+          "match": "path",
+          "field": "files.12.file",
+          "details": {
+            "file": "options-en.webp",
+            "source": "Wind Waker 3D · beta-01/screens/panel-en.png",
+            "author": "EstebanPdN / Nintendo",
+            "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+            "processing": "Lossless WebP of the HD Mode frame or individual English touch panel."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/wind-waker/qr-beta-01.png",
+      "bytes": 896,
+      "sha256": "a650c959ca55e561e73cea154785e7bd70c0492e503f7f87f3a0a4f5c0d36c9c",
+      "evidence": [
+        {
+          "record": "public/assets/wind-waker/sources.json",
+          "match": "path",
+          "field": "files.6.file",
+          "details": {
+            "file": "qr-beta-01.png",
+            "source": "https://github.com/EstebanPdN/wind-waker-3d/releases/download/beta-01/QR-beta-01.png",
+            "author": "EstebanPdN",
+            "license": "No separate license stated.",
+            "processing": "Unmodified QR for the New 3DS beta CIA."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/wind-waker/red-lions.webp",
+      "bytes": 109956,
+      "sha256": "9f10c59dd5262e53703e462e74057441f26304cee8b4d5b5826180eb6c23e570",
+      "evidence": [
+        {
+          "record": "public/assets/wind-waker/sources.json",
+          "match": "path",
+          "field": "files.0.file",
+          "details": {
+            "file": "red-lions.webp",
+            "source": "https://zelda-temple.net/wp-content/uploads/2017/07/King_of_Red_Lions-1374.webp",
+            "author": "Nintendo",
+            "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+            "processing": "Unmodified WebP."
+          }
+        }
+      ],
+      "permissionStatus": "license-named-in-source-record-recheck-rights-holder"
+    },
+    {
+      "path": "public/assets/wind-waker/sources.json",
+      "bytes": 5369,
+      "sha256": "b1e700237dde4c106f1a0720e69a9cff375165baa97953cec259f5c32806cdd9",
       "evidence": [],
       "permissionStatus": "source-and-permission-not-documented"
     },

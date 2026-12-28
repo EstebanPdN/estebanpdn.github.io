@@ -64,7 +64,7 @@ def render_release_metadata(html, root):
         elif beta:
             content = f'<a href="{escape(beta["url"], quote=True)}">{escape(beta["version"])} · Play now</a>'
         else:
-            content = '<span>In development · No public release yet</span>'
+            return f'<p class="port-unreleased" data-port-status="{project}">In development · No public release yet</p>'
         return f'<div class="port-release" data-port-release="{project}" role="group" aria-label="Releases and downloads">{content}{download_summary(project, snapshot)}</div>'
 
     return MARKER.sub(render, html)

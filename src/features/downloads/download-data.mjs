@@ -10,6 +10,11 @@ export const ports = {
   sm64ds: { name: 'Super Mario 64 3DS', repo: 'super-mario-64-3ds', icon: 'sm64ds' },
   worms: { name: 'Worms 3D', repo: 'worms-3ds', icon: 'worms' },
   viper: { name: 'Red Viper Color', repo: 'red-viper-color-3ds', icon: 'rvc' },
+  windwaker: {
+    name: 'Wind Waker 3D',
+    repo: 'wind-waker-3d',
+    iconPath: 'assets/forge-converter/windwaker.webp',
+  },
   mutiny: { name: 'Mutiny', repo: 'mutiny-3ds', icon: 'mutiny' },
 };
 

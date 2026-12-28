@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240">
+ <title>Web guide · Swipe in eight directions</title>
+ <defs>
+   <radialGradient id="sky">
+     <stop stop-color="#3889a5"/><stop offset=".55" stop-color="#164568"/><stop offset="1" stop-color="#102841"/>
+   </radialGradient>
+   <g id="direction">
+     <path fill="#144259" stroke="#e5ce8f" stroke-width="1.6" d="M0-85a12 12 0 1 1-.001 0Z"/>
+     <path fill="#f7df9c" d="M0-81 7-67 0-70 -7-67Z"/>
+   </g>
+   <path id="rule" d="M0 0h129l6-4 6 4-6 4-6-4m12 0h38l6-4 6 4-6 4-6-4m12 0h129" fill="none" stroke="#daba71" />
+ </defs>
+ <path fill="url(#sky)" d="M0 0h320v240H0Z"/>
+ <g stroke="#e8d49f" fill="none">
+   <circle cx="160" cy="116" r="87" stroke-width="2"/>
+   <circle cx="160" cy="116" r="83"/>
+   <circle cx="160" cy="116" r="63" stroke-width="3" stroke-dasharray="1.5 4.68"/>
+   <path opacity=".48" d="m160 54 44 106-106-44 106-44-44 106-44-106 106 44-106 44Z"/>
+   <path opacity=".65" d="M0 112h74m-74 8h74m172-8h74m-74 8h74M39 116l15-12 15 12-15 12Zm212 0 15-12 15 12-15 12Z"/>
+ </g>
+ <g transform="translate(160 116)">
+ <use href="#direction" transform="rotate(0)"/>
+ <use href="#direction" transform="rotate(45)"/>
+ <use href="#direction" transform="rotate(90)"/>
+ <use href="#direction" transform="rotate(135)"/>
+ <use href="#direction" transform="rotate(180)"/>
+ <use href="#direction" transform="rotate(225)"/>
+ <use href="#direction" transform="rotate(270)"/>
+ <use href="#direction" transform="rotate(315)"/>
+ <g transform="rotate(45)">
+  <path fill="#fffce8" d="M0-54 8-34 5 21H-5L-8-34Z"/>
+  <path fill="#87e6fa" d="M0-51 6-34 3 21H0Z"/>
+  <path fill="#165387" stroke="#e6c478" stroke-width="1.7" d="M-4 26H4V46H-4ZM-24 18-7 17 0 11 7 17 24 18 28 27 7 23 0 30-7 23-28 27Z"/>
+  <path fill="#ffdf7a" d="M0 15 5 20 0 25-5 20ZM-6 46H6L0 52Z"/>
+ </g>
+ </g>
+ <use href="#rule" y="6"/><use href="#rule" y="234"/>
+ <g text-anchor="middle" fill="#fff1c8" font-family="Georgia,serif" font-weight="bold">
+   <text x="160" y="22" font-size="12" letter-spacing="2">WEB GUIDE</text>
+   <text x="160" y="223" font-size="16">Swipe in eight directions</text>
+ </g>
+</svg>

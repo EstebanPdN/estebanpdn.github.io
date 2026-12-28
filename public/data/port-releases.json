@@ -78,6 +78,18 @@
         "version": "Public Beta 02",
         "url": "worms-3d.html#install"
       }
+    },
+    "windwaker": {
+      "page": "wind-waker-3d.html",
+      "stable": null,
+      "beta": {
+        "version": "Public Beta 01",
+        "url": "wind-waker-3d.html#install"
+      }
+    },
+    "skyward": {
+      "page": "skyward-sword-3d.html",
+      "stable": null
     }
   }
 }

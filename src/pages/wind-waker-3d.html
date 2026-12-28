@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en"
+  ><head>
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" /><meta
+      name="theme-color"
+      content="#57c8ed" />
+    <meta
+      name="description"
+      content="Get the Wind Waker 3D public beta for the New Nintendo 3DS family, prepare your GameCube disc and explore the touch screen." />
+    <title>Wind Waker 3D · Esteban’s Forge</title>
+
+    <link rel="stylesheet" href="forge-header.css" /><link
+      rel="stylesheet"
+      href="adventure-guide.css" /><link rel="stylesheet" href="page-transitions.css" />
+    <script src="theme.js"></script
+    ><script src="page-transitions.js"></script
+    ><script src="interaction-motion.js"></script
+    ><script src="adventure-guide.js" defer></script
+    ><script src="forge-header.js" defer></script>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/icons/hub-20261014/estebans-forge/favicon.svg" /><link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/icons/hub-20261014/estebans-forge/favicon-32.png" /><link
+      rel="icon"
+      sizes="16x16 32x32 48x48"
+      href="/icons/hub-20261014/estebans-forge/favicon.ico" /><link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/icons/hub-20261014/estebans-forge/apple-touch-icon.png" /><link
+      rel="apple-touch-icon-precomposed"
+      sizes="180x180"
+      href="/icons/hub-20261014/estebans-forge/apple-touch-icon.png" /><link
+      rel="manifest"
+      href="/manifest.webmanifest?v=hub-20261014" />
+    <link rel="stylesheet" href="port-releases.css" /><link
+      rel="stylesheet"
+      href="wind-waker.css" /></head
+  ><body data-game="windwaker">
+    <!-- forge-header -->
+    <a class="skip-link" href="#project-main">Skip to project</a>
+    <main id="project-main" class="adventure">
+      <section class="sea-cover" aria-labelledby="sea-title">
+        <div class="sea-horizon" aria-hidden="true"></div>
+        <div class="sea-foam" aria-hidden="true"></div>
+        <div class="sea-intro">
+          <div class="sea-platform"
+            >GameCube <span aria-hidden="true">◆</span> New Nintendo 3DS</div
+          >
+          <h1 id="sea-title"
+            ><span class="adventure-sr">The Wind Waker 3D</span
+            ><img src="assets/forge-converter/windwaker-logo.webp" alt="" width="1015" height="579"
+          /></h1>
+          <img
+            class="sea-boat"
+            src="assets/wind-waker/red-lions.webp"
+            alt=""
+            width="954"
+            height="1500"
+            fetchpriority="high"
+          />
+          <p>Set sail on the top screen.<br />Keep your sea chart at your fingertips.</p>
+          <!-- port-release: windwaker -->
+          <a class="sea-next" href="#screens"
+            >Explore both screens <span aria-hidden="true">↓</span></a
+          >
+        </div>
+      </section>
+      <section class="sea-deck guide-width" id="screens" aria-labelledby="screens-title">
+        <h2 id="screens-title">On the lower screen</h2>
+        <div class="sea-tabs" role="group" aria-label="Choose a touch screen panel" data-scenes>
+          <button type="button" aria-pressed="false" aria-controls="items">Items</button>
+          <button type="button" aria-pressed="true" aria-controls="map">Map</button>
+          <button type="button" aria-pressed="false" aria-controls="options">Options</button>
+        </div>
+        <div class="sea-paper" aria-live="polite">
+          <div class="sea-scene" id="items" hidden>
+            <div
+              class="sea-screens"
+              role="img"
+              aria-label="Link and the seagulls above the English inventory"
+            >
+              <svg viewBox="0 0 400 240" aria-hidden="true" style="overflow: hidden">
+                <image href="assets/wind-waker/hd-deck20.webp" width="400" height="240" />
+              </svg>
+              <svg viewBox="0 0 320 240" aria-hidden="true">
+                <image href="assets/wind-waker/items-en.webp" width="320" height="240" />
+              </svg>
+            </div>
+            <div
+              ><h3>Equip on the fly</h3
+              ><p
+                >Tap an item on the lower screen to change your equipment. Your view of the action
+                stays on the top screen.</p
+              ><p class="sea-tip">Use the C Stick to look around.</p></div
+            >
+          </div>
+          <div class="sea-scene" id="map">
+            <div class="sea-screens" role="img" aria-label="Link on deck above the Great Sea chart">
+              <svg viewBox="0 0 400 240" aria-hidden="true" style="overflow: hidden">
+                <image href="assets/wind-waker/hd-rail.webp" width="400" height="240" />
+              </svg>
+              <svg viewBox="0 0 320 240" aria-hidden="true">
+                <image href="assets/wind-waker/chart-en.webp" width="320" height="240" />
+              </svg>
+            </div>
+            <div
+              ><h3>Chart the Great Sea</h3
+              ><p
+                >Check your position and heading on the sea chart. Zoom in for a closer look at an
+                island or switch floors inside a dungeon.</p
+              ><p class="sea-tip">Tap Map again to return to the local view.</p></div
+            >
+          </div>
+          <div class="sea-scene" id="options" hidden>
+            <div class="sea-screens" role="img" aria-label="Link by the sea above the Options menu">
+              <svg viewBox="30 28 310 186" aria-hidden="true" style="overflow: hidden">
+                <image href="assets/wind-waker/hd-turn_a.webp" width="400" height="240" />
+              </svg>
+              <svg viewBox="0 0 320 240" aria-hidden="true">
+                <image href="assets/wind-waker/options-en.webp" width="320" height="240" />
+              </svg>
+            </div>
+            <div
+              ><h3>Choose your view</h3
+              ><p
+                >Play in widescreen 5:3 or the original 4:3. Switch between GC Mode and HD Mode with
+                SELECT at the title screen.</p
+              ><p class="sea-tip">Press START twice to skip a supported cutscene.</p></div
+            >
+          </div>
+        </div>
+      </section>
+      <section class="sea-install" id="install" aria-labelledby="install-title">
+        <div class="guide-width">
+          <div>
+            <h2 id="install-title">Install beta-01</h2>
+            <p
+              ><strong>New 3DS, New 3DS XL or New 2DS XL only.</strong> You’ll need custom firmware
+              and about 1.4 GB free on the SD card. Back up your saves first. This public beta may
+              slow down or crash.</p
+            >
+            <ol>
+              <li
+                >Open <a href="forge-converter.html?port=windwaker#online">forge.converter</a> and
+                select your GameCube disc image (ISO or RVZ). Use revision 0 of the US
+                <code>GZLE01</code> or European <code>GZLP01</code> disc.</li
+              >
+              <li>Copy <code>data.waker</code> to <code>SD:/3ds/WindWaker/</code> on your card.</li>
+              <li
+                >In FBI, choose <strong>Remote Install → Scan QR Code</strong> or install the CIA
+                manually.</li
+              >
+            </ol>
+            <div class="sea-actions">
+              <a
+                class="sea-download"
+                href="https://github.com/EstebanPdN/wind-waker-3d/releases/download/beta-01/Wind-Waker-3D-beta-01-New3DS.cia"
+                >Download CIA <span aria-hidden="true">↓</span></a
+              >
+              <a
+                href="https://github.com/EstebanPdN/wind-waker-3d/releases/tag/beta-01"
+                target="_blank"
+                rel="noreferrer"
+                >Release notes <span aria-hidden="true">↗</span></a
+              >
+            </div>
+          </div>
+          <figure
+            ><img
+              width="490"
+              height="490"
+              loading="lazy"
+              src="assets/wind-waker/qr-beta-01.png"
+              alt="FBI installation QR code for Wind Waker 3D beta-01, New 3DS family only"
+            /><figcaption>FBI · beta-01</figcaption></figure
+          >
+        </div>
+      </section>
+      <section class="sea-help guide-width" aria-labelledby="help-title">
+        <img
+          src="assets/wind-waker/conductor.webp"
+          width="1849"
+          height="1500"
+          alt=""
+          loading="lazy"
+        />
+        <div
+          ><h2 id="help-title">Captain’s log</h2>
+          <div
+            class="guide-progress"
+            role="progressbar"
+            aria-label="Port development"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="60"
+            >Port development · 60%<span style="width:60%"></span
+          ></div>
+          <details
+            ><summary>Which languages can I play in?</summary
+            ><p
+              >The US disc uses English. The European disc supports English, French, German, Spanish
+              and Italian. It starts in your system language. Change languages at file selection for
+              the current session.</p
+            ></details
+          >
+          <details
+            ><summary>Can I use a Dolphin save?</summary
+            ><p
+              >Yes. Use a GCI save that matches your disc region. Back up your files before
+              replacing anything. See the
+              <a
+                href="https://github.com/EstebanPdN/wind-waker-3d/blob/main/Documentation/technical/console.md#files"
+                target="_blank"
+                rel="noreferrer"
+                >save locations</a
+              >.</p
+            ></details
+          >
+          <details
+            ><summary>How do I report a bug?</summary
+            ><p
+              ><a
+                href="https://github.com/EstebanPdN/wind-waker-3d/issues/new/choose"
+                target="_blank"
+                rel="noreferrer"
+                >Open an issue</a
+              >
+              with beta-01, your console model, disc region, location and steps to reproduce it.
+              Keep saves, dumps and game files private.</p
+            ></details
+          >
+          <a
+            class="source-link"
+            href="https://github.com/EstebanPdN/wind-waker-3d"
+            target="_blank"
+            rel="noreferrer"
+            >View source on GitHub <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+      <footer class="guide-footer"
+        ><a href="index.html#collection">‹ Collection</a
+        ><span>Independent fan project · Game and art © Nintendo</span
+        ><a href="skyward-sword-3d.html">Skyward Sword 3D ›</a></footer
+      >
+    </main>
+  </body></html
+>

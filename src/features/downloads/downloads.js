@@ -18,7 +18,7 @@ import { createDownloads, groups, portIds, ports, ranked, summarize } from './do
   const escape = (value) =>
     value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
   const icon = (id) =>
-    `<img width="40" height="40" alt="" src="assets/forge-store/icons/${ports[id].icon}.webp">`;
+    `<img width="40" height="40" alt="" src="${ports[id].iconPath ?? `assets/forge-store/icons/${ports[id].icon}.webp`}">`;
   const glyph = (path) =>
     `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${path}"/></svg>`;
   const arrow = glyph('m9 5 7 7-7 7');

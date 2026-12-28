@@ -1,0 +1,113 @@
+{
+  "design_references": {
+    "manual": "https://www.gamingalexandria.com/gc/The%20Legend%20of%20Zelda%20The%20Wind%20Waker/The%20Legend%20of%20Zelda%20The%20Wind%20Waker%20-%20Cleartype.pdf",
+    "textures": "https://www.henrikomagnifico.com/wind-waker-4k",
+    "notes": "Reference only. No manual scans or third-party texture packs are bundled."
+  },
+  "files": [
+    {
+      "file": "red-lions.webp",
+      "source": "https://zelda-temple.net/wp-content/uploads/2017/07/King_of_Red_Lions-1374.webp",
+      "author": "Nintendo",
+      "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+      "processing": "Unmodified WebP.",
+      "sha256": "9f10c59dd5262e53703e462e74057441f26304cee8b4d5b5826180eb6c23e570"
+    },
+    {
+      "file": "conductor.webp",
+      "source": "https://zelda-temple.net/wp-content/uploads/2017/07/The_Wind_Waker_Scene-1380.webp",
+      "author": "Nintendo",
+      "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+      "processing": "Unmodified WebP.",
+      "sha256": "90ed8b7fbe8eced3ac158f7c28b8a4726aa2054c78c8b0d58f7b30022dd12aa2"
+    },
+    {
+      "file": "foam.svg",
+      "source": "Created for this portfolio",
+      "author": "Esteban’s Forge",
+      "license": "Project terms in LICENSE.md.",
+      "processing": "Hand-authored SVG.",
+      "sha256": "383018e526363ab621720464830876e74a7546826b728a72fca0d7ec1f1f821b"
+    },
+    {
+      "file": "great-sea.svg",
+      "source": "Created for this portfolio",
+      "author": "Esteban’s Forge",
+      "license": "Project terms in LICENSE.md.",
+      "processing": "Hand-authored SVG.",
+      "sha256": "2411097718f8763b05b3e5c3f8b889b88a51e944c864a1e37dae5478ed7c10f4"
+    },
+    {
+      "file": "Philosopher-Bold.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/philosopher/Philosopher-Bold.ttf",
+      "author": "The Philosopher Project Authors",
+      "license": "SIL Open Font License 1.1, included in OFL.txt",
+      "processing": "Unmodified.",
+      "sha256": "2277c78b95657274b949f40b64b58d18fe7bbe0ec968c104d38906ec700024ea"
+    },
+    {
+      "file": "OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/philosopher/OFL.txt",
+      "author": "The Philosopher Project Authors",
+      "license": "SIL Open Font License 1.1, included in OFL.txt",
+      "processing": "Unmodified.",
+      "sha256": "f1e511c19c29907ff2e7a3a575e7fa4cbbf5cedf551a0044db74cf4dc52fde89"
+    },
+    {
+      "file": "qr-beta-01.png",
+      "source": "https://github.com/EstebanPdN/wind-waker-3d/releases/download/beta-01/QR-beta-01.png",
+      "author": "EstebanPdN",
+      "license": "No separate license stated.",
+      "processing": "Unmodified QR for the New 3DS beta CIA.",
+      "sha256": "a650c959ca55e561e73cea154785e7bd70c0492e503f7f87f3a0a4f5c0d36c9c"
+    },
+    {
+      "file": "chart-en.webp",
+      "source": "Wind Waker 3D · beta-01/screens/panel-en.png",
+      "author": "EstebanPdN / Nintendo",
+      "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+      "processing": "Lossless WebP of the HD Mode frame or individual English touch panel.",
+      "sha256": "e21b6e43cf173fedd68fe6609878ebbcf1687be36d123b2aab0ed865194ad5f8"
+    },
+    {
+      "file": "hd-deck20.webp",
+      "source": "Wind Waker 3D · hd-final-deck20.png",
+      "author": "EstebanPdN / Nintendo",
+      "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+      "processing": "Lossless WebP of the HD Mode frame or individual English touch panel.",
+      "sha256": "9662eafbf37606e57775dea5284da34ea03eb9d547663b40c49c6462029c5236"
+    },
+    {
+      "file": "hd-rail.webp",
+      "source": "Wind Waker 3D · hd-final-rail.png",
+      "author": "EstebanPdN / Nintendo",
+      "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+      "processing": "Lossless WebP of the HD Mode frame or individual English touch panel.",
+      "sha256": "c91a253ef7faef25858af2d5b52659a88714257f7678ad1a4d3ad223c4a42860"
+    },
+    {
+      "file": "hd-turn_a.webp",
+      "source": "Wind Waker 3D · hd-final-turn_a.png",
+      "author": "EstebanPdN / Nintendo",
+      "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+      "processing": "Lossless WebP of the HD Mode frame or individual English touch panel.",
+      "sha256": "af6f4c2a152b72a161754c193777b1ae55025905d4c92acc7841a14031b11e1e"
+    },
+    {
+      "file": "items-en.webp",
+      "source": "Wind Waker 3D · beta-01/screens/panel-en.png",
+      "author": "EstebanPdN / Nintendo",
+      "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+      "processing": "Lossless WebP of the HD Mode frame or individual English touch panel.",
+      "sha256": "fa5418431a5142a761f7b3d44101684f0fef28bfaa36f6005c2ded3c083c2d31"
+    },
+    {
+      "file": "options-en.webp",
+      "source": "Wind Waker 3D · beta-01/screens/panel-en.png",
+      "author": "EstebanPdN / Nintendo",
+      "license": "Copyright Nintendo. No open license verified for this editorial reference.",
+      "processing": "Lossless WebP of the HD Mode frame or individual English touch panel.",
+      "sha256": "f526af4793341567383e9ae9ac091ec253ddedf47abe92198d76840921b5b80e"
+    }
+  ]
+}

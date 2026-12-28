@@ -1,4 +1,5 @@
 {
+  "adventure-guide.js": "src/features/games/adventure-guide.js",
   "app.js": "src/app/app.js",
   "page-transitions.js": "src/app/page-transitions.js",
   "scene-runtime.js": "src/app/scene-runtime.js",
