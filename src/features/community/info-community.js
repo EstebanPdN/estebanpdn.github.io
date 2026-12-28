@@ -54,14 +54,19 @@
     }
     pending = true;
     try {
+      const server = panel
+        .querySelector('a.info-discord')
+        .pathname.split('/')
+        .filter(Boolean)
+        .pop();
       const response = await fetch(
-        'https://discord.com/api/v10/invites/BjbzfRYpV?with_counts=true&with_expiration=true',
+        `https://discord.com/api/v10/invites/${server}?with_counts=true&with_expiration=true`,
         { cache: 'no-store' },
       );
       if (!response.ok) throw new Error('Community unavailable');
       const data = await response.json(),
         guild = data.guild;
-      if (!guild?.id || !Number.isFinite(data.approximate_member_count))
+      if (guild?.id !== server.split('-').pop() || !Number.isFinite(data.approximate_member_count))
         throw new Error('Community data unavailable');
       const snapshot = {
         name: guild.name,
