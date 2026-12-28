@@ -171,7 +171,7 @@ const consoleMedia = {
     platform: 'GAMECUBE → NEW NINTENDO 3DS',
     description: 'Sail the Great Sea.\nChart your course below.',
     logo: ['forge-converter/windwaker-logo.webp', 1015, 579, '0 0 1015 579'],
-    top: ['wind-waker/hd-rail.webp', 400, 240, '0 0 400 240'],
+    top: ['wind-waker/hd-lookout-en.webp', 400, 240, '0 0 400 240'],
     bottom: ['wind-waker/chart-en.webp', 320, 240, '0 0 320 240'],
   },
   skyward: {

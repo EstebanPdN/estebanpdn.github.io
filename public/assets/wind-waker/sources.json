@@ -70,28 +70,28 @@
       "sha256": "e21b6e43cf173fedd68fe6609878ebbcf1687be36d123b2aab0ed865194ad5f8"
     },
     {
-      "file": "hd-island.webp",
-      "source": "Wind Waker 3D · hd-final-initia.png",
+      "file": "hd-shore-en.webp",
+      "source": "Wind Waker 3D · Sombras-terreno-Azahar-1x/04-Otras-vistas/104-shore.png",
       "author": "EstebanPdN / Nintendo",
       "license": "Copyright Nintendo. No open license verified for this editorial reference.",
-      "processing": "Lossless WebP of the HD Mode frame or individual English touch panel.",
-      "sha256": "dd91bd528fbc5ad4bd6ed451b0295edecfc99bc1922feaa9f61026118ce192e2"
+      "processing": "Full 400 × 240 HD Mode capture with English controls, lossless WebP.",
+      "sha256": "6c9bf2eb1096471f5ca9971fd56af1881e1bd4332e00de288ec97ad41dba5f0c"
     },
     {
-      "file": "hd-rail.webp",
-      "source": "Wind Waker 3D · hd-final-rail.png",
+      "file": "hd-lookout-en.webp",
+      "source": "Wind Waker 3D · Sombras-terreno-Azahar-1x/04-Otras-vistas/116-again.png",
       "author": "EstebanPdN / Nintendo",
       "license": "Copyright Nintendo. No open license verified for this editorial reference.",
-      "processing": "Lossless WebP of the HD Mode frame or individual English touch panel.",
-      "sha256": "c91a253ef7faef25858af2d5b52659a88714257f7678ad1a4d3ad223c4a42860"
+      "processing": "Full 400 × 240 HD Mode capture with English controls, lossless WebP.",
+      "sha256": "3e340ff26640246ea2f703318e55a488be8d89b09a301d6fa2a2d87102e22c7c"
     },
     {
-      "file": "hd-turn_a.webp",
-      "source": "Wind Waker 3D · hd-final-turn_a.png",
+      "file": "hd-beach-en.webp",
+      "source": "Wind Waker 3D · Sombras-terreno-Azahar-1x/04-Otras-vistas/107-hero.png",
       "author": "EstebanPdN / Nintendo",
       "license": "Copyright Nintendo. No open license verified for this editorial reference.",
-      "processing": "Lossless WebP of the HD Mode frame or individual English touch panel.",
-      "sha256": "af6f4c2a152b72a161754c193777b1ae55025905d4c92acc7841a14031b11e1e"
+      "processing": "Full 400 × 240 HD Mode capture with English controls, lossless WebP.",
+      "sha256": "ccf30f0a4d38b58bda2d348a9903630a9594cab2580cda7cda91a45ad72ab9fe"
     },
     {
       "file": "items-en.webp",

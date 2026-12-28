@@ -88,6 +88,33 @@ for (const [engineName, browserType] of engines) {
           assert.ok(aligned, engineName + ' ' + route + ': release controls at ' + width + 'px');
         }
       }
+      if (route === 'wind-waker-3d.html') {
+        for (const width of [375, 820, 1280]) {
+          await routePage.setViewportSize({ width, height: 900 });
+          for (const panel of ['items', 'map', 'options']) {
+            await routePage.locator(`[data-scenes] [aria-controls="${panel}"]`).click();
+            const screens = routePage.locator(`#${panel} .sea-screens`);
+            const aligned = await screens.evaluate((pair) => {
+              const [top, bottom] = pair.querySelectorAll('img');
+              const a = top.getBoundingClientRect();
+              const b = bottom.getBoundingClientRect();
+              return (
+                top.naturalWidth === 400 &&
+                bottom.naturalWidth === 320 &&
+                top.naturalHeight === 240 &&
+                bottom.naturalHeight === 240 &&
+                a.width > 0 &&
+                a.width <= 400 &&
+                Math.abs(a.left + a.width / 2 - (b.left + b.width / 2)) < 1 &&
+                Math.abs(a.height - (a.width * 3) / 5) < 1 &&
+                Math.abs(b.height - (b.width * 3) / 4) < 1 &&
+                Math.abs(a.height - b.height) < 1
+              );
+            });
+            assert.ok(aligned, `${engineName}: Wind Waker ${panel} screen alignment at ${width}px`);
+          }
+        }
+      }
       if (route === 'the-minish-cap.html') {
         for (const width of [320, 441, 480]) {
           await routePage.setViewportSize({ width, height: 850 });

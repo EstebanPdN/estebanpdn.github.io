@@ -217,22 +217,19 @@ body {
 }
 .sea-screens {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
+  width: min(100%, 400px);
+  margin-inline: auto;
   justify-items: center;
   gap: 15px;
-  align-items: center;
 }
-.sea-screens svg {
+.sea-screens img {
   width: 100%;
-  aspect-ratio: 5/3;
-  display: block;
   outline: 4px solid #423521;
   border-radius: 3px;
-  overflow: hidden;
 }
-.sea-screens svg + svg {
+.sea-screens img + img {
   width: 80%;
-  aspect-ratio: 4/3;
 }
 .adventure h3 {
   font-size: clamp(24px, 2.5vw, 36px);
@@ -372,12 +369,6 @@ body {
   color: #91e9ff;
 }
 @media (min-width: 1100px) {
-  .sea-screens svg {
-    max-width: 400px;
-  }
-  .sea-screens svg + svg {
-    max-width: 320px;
-  }
   .sea-scene {
     grid-template-columns: 1fr 1fr;
   }
@@ -458,8 +449,6 @@ body {
   }
   .sea-screens {
     max-width: 385px;
-    margin: auto;
-    width: 100%;
   }
   .sea-help img {
     width: 60%;
