@@ -114,7 +114,16 @@ def check_site(directory):
                     f"{location}: missing fragment: {value}")
 
     require(bool(documents), f"No HTML found in {directory}; run tools/build.py first.")
+    # The short Discord URL is a standalone redirect outside the portfolio router.
+    redirect = directory / "discord/index.html"
+    discord_url = "https://discord.com/servers/esteban-s-forge-1533248895663210506"
+    require(redirect in documents, "Missing Discord shortcut")
     for path, document in documents.items():
+        if path == redirect:
+            refresh = [n.attrs.get("content") for n in document.nodes if n.attrs.get("http-equiv") == "refresh"]
+            links = [n.attrs.get("href") for n in document.nodes if n.tag == "a"]
+            require(refresh == [f"0; url={discord_url}"] and links == [discord_url], "Invalid Discord shortcut")
+            continue
         banners = [node for node in document.nodes if node.has_class('forge-header-band')]
         require(len(banners) == 1, f"{path.name}: needs one shared system bar")
         if banners:
