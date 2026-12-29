@@ -4,6 +4,7 @@ This is a static integration check. It does not replace browser checks of
 animation, layout, navigation, or current remote repository availability.
 """
 import argparse
+import json
 from collections import Counter
 from dataclasses import dataclass, field
 from html.parser import HTMLParser
@@ -157,12 +158,23 @@ def check_site(directory):
     require(index is not None, "Missing index.html")
     if index:
         tiles = [node for node in index.nodes if node.has_class("game-channel")]
-        expected_tiles = ["alttp", "minish", "kart", "doom", "starwing", "dusklight", "sm64ds", "viper", "worms", "windwaker", "skyward"]
+        registry = json.loads((directory / 'data/port-releases.json').read_text())['ports']
+        order = ["alttp", "minish", "kart", "doom", "starwing", "dusklight", "sm64ds", "viper", "worms", "mutiny", "windwaker"]
+        stable = [key for key in order if registry[key].get('stable')]
+        released = [key for key in stable if key != "mutiny"]
+        testing = [key for key in order if registry[key].get('beta')]
+        expected_tiles = released + testing
+        require("skyward" not in index.source.split('id="dual-progress"')[0], "Unreleased Skyward Sword on homepage")
+        require("{{release:" not in index.source, "Unresolved release marker")
+        require(sorted(n.attrs['data-backdrop'] for n in index.nodes if 'data-backdrop' in n.attrs) == sorted(stable),
+                "Carousel artwork must match the stable releases")
         require(len(tiles) == len(expected_tiles), f"Collection must contain all project tiles, found {len(tiles)}")
         for group_class, keys, title_id, title in (
-            ("released-mosaic", expected_tiles[:7], "library-title", "Released Ports"),
-            ("development-mosaic", expected_tiles[7:], "development-library-title", "Ports in Development"),
+            ("released-mosaic", released, "library-title", "Released Ports"),
+            ("development-mosaic", testing, "development-library-title", "Ports in Development"),
         ):
+            if not keys:
+                continue
             group = next((node for node in index.nodes if node.has_class(group_class)), None)
             links = [node.attrs.get("href") for node in group.all() if node.has_class("game-channel")] if group else []
             require(links == [PROJECTS[key][0] for key in keys], f"Collection {title}: incorrect membership/order")
@@ -177,13 +189,15 @@ def check_site(directory):
             require(any(node.has_class("channel-wallpaper") for node in tile.all()), f"Collection {key}: original wallpaper missing")
             require(any(node.has_class("channel-logo") for node in tile.all()), f"Collection {key}: original logo missing")
             asset_name = "starwing" if key == "starwing" else filename.removesuffix(".html")
-            artwork = {"windwaker": "assets/forge-converter/windwaker-art.webp", "skyward": "assets/skyward/skyloft.webp", "sm64ds": "assets/mario-ds/collection-ds-scene.jpg", "dusklight": "assets/dusklight/collection-amber-twilight.webp", "viper": "assets/red-viper/virtual-boy-tile.png", "worms": "assets/worms/wallpaper.webp"}.get(key, f"assets/artwork/{asset_name}.png")
+            artwork = {"windwaker": "assets/forge-converter/windwaker-art.webp", "sm64ds": "assets/mario-ds/collection-ds-scene.jpg", "dusklight": "assets/dusklight/collection-amber-twilight.webp", "viper": "assets/red-viper/virtual-boy-tile.png", "worms": "assets/worms/wallpaper.webp"}.get(key, f"assets/artwork/{asset_name}.png")
             # The owner requested a clean alpha variant; its original is retained.
-            logo = {"windwaker": "assets/forge-converter/windwaker-logo.webp", "skyward": "assets/skyward/crest.webp", "sm64ds": "assets/logos/super-mario-64-ds-clean.svg", "viper": "assets/red-viper/menu-wordmark.png", "worms": "assets/worms/logo.webp", "dusklight": "assets/logos/twilight-princess-3d-outline.webp"}.get(key, f"assets/logos/{asset_name}.png")
+            logo = {"windwaker": "assets/forge-converter/windwaker-logo.webp", "sm64ds": "assets/logos/super-mario-64-ds-clean.svg", "viper": "assets/red-viper/menu-wordmark.png", "worms": "assets/worms/logo.webp", "dusklight": "assets/logos/twilight-princess-3d-outline.webp"}.get(key, f"assets/logos/{asset_name}.png")
             require(any(node.has_class("channel-wallpaper") and node.attrs.get("src") == artwork for node in tile.all()), f"Collection {key}: approved artwork changed")
             require(any(node.tag == "image" and node.attrs.get("href") == logo for node in tile.all()), f"Collection {key}: approved logo changed")
         rail = [node.attrs.get("data-console") for node in index.nodes if node.has_class("rail-project")]
-        require(rail == ["alttp", "minish", "kart", "doom", "starwing", "dusklight", "sm64ds", "viper", "worms", "mutiny", "windwaker", "skyward"], f"Carousel games/order changed: {rail}")
+        require(rail == stable, f"Carousel games/order changed: {rail}")
+        require([n.text() for n in index.nodes if n.has_class('rail-number')] == [f'{i+1:02}' for i in range(len(stable))],
+                "Rail numbering must be contiguous")
         ports = index.with_id("progress-ports")
         cards = [node for node in ports.all() if node.has_class("progress-card")] if ports else []
         require(len(cards) == len(PROJECTS), f"Owner progress must show all projects, found {len(cards)}")
@@ -203,9 +217,9 @@ def check_site(directory):
             elif key == "doom":
                 require("future improvements" not in text, "Doom must not imply future improvements")
             elif key == "dusklight":
-                require(all(label in text for label in ("v1.1", "60 fps in 2d", "30 fps in 3d")), "Twilight Princess must distinguish 2D and 3D targets")
+                require(all(label in text for label in (registry[key]["stable"]["version"], "60 fps in 2d", "30 fps in 3d")), "Twilight Princess must distinguish 2D and 3D targets")
             elif key == "sm64ds":
-                require("v1.0" in text and "nintendo ds" in text, "Super Mario 64 DS must show its v1.0 Nintendo DS port")
+                require(registry[key]["stable"]["version"] in text and "nintendo ds" in text, "Super Mario 64 DS must show its current Nintendo DS port")
         require("Check it out!" in index.source, "Approved welcome button text is missing")
 
     icon = directory / "assets/brand/estebans-forge-icon.png"
@@ -261,7 +275,7 @@ def check_site(directory):
             require(page.with_id(journal) is not None, f"{filename}: completed port needs its gameplay section")
         elif key == "sm64ds":
             guide = page.with_id("install")
-            require(guide is not None and all(word in guide.text() for word in ("v1.0", "CIA", "data.sm64ds", "Forge 3DS Converter", "SD:/3ds/sm64ds/")), "Mario needs v1.0 installation instructions with the converter")
+            require(guide is not None and all(word in guide.text() for word in (registry[key]["stable"]["version"], "CIA", "data.sm64ds", "Forge 3DS Converter", "SD:/3ds/sm64ds/")), "Mario needs current installation instructions with the converter")
             require(guide is not None and any(node.tag == "a" and node.attrs.get("href") == "https://github.com/EstebanPdN/forge-3ds-converter/releases/latest" for node in guide.all()), "Mario must link the latest Forge 3DS Converter")
         elif key in {"skyward", "windwaker"}:
             repo = "https://github.com/EstebanPdN/" + filename.removesuffix(".html")
@@ -276,7 +290,7 @@ def check_site(directory):
                 require(panel and ("hidden" not in panel.attrs) == (button.attrs.get("aria-pressed") == "true"),
                         f"{filename}: inconsistent capture visibility")
             if key == "windwaker":
-                require(repo + "/releases/download/beta-01/Wind-Waker-3D-beta-01-New3DS.cia" in links, "Wrong beta installer")
+                require((registry[key]["stable"] or registry[key]["beta"])["cia"] in links, "Wrong Wind Waker installer")
                 require("forge-converter.html?port=windwaker#online" in links and
                         "SD:/3ds/WindWaker/" in page.root.text(), "Missing converter instructions")
             else:

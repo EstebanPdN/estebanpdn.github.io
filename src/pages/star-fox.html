@@ -79,17 +79,15 @@
             An entire squadron, now on two screens.</p
           ><div class="hero-actions"
             ><a class="sf-button" href="#gallery">Enter the flight deck <span>↓</span></a
-            ><a
-              class="text-link"
-              href="https://github.com/EstebanPdN/starwing-3ds/releases/tag/v2.0"
-              target="_blank"
-              rel="noreferrer"
-              >Download v2.0</a
+            ><a class="text-link" href="{{release:starwing.url}}" target="_blank" rel="noreferrer"
+              >Download {{release:starwing.version}}</a
             ></div
           ><div class="hero-status"
             ><span class="signal-dot"></span
-            ><div><strong>STARWING 3DS</strong><span>Latest release · v2.0</span></div
-            ><b>2.0</b></div
+            ><div
+              ><strong>STARWING 3DS</strong
+              ><span>Latest release · {{release:starwing.version}}</span></div
+            ><b>{{release:starwing.number}}</b></div
           ></div
         >
         <figure class="hero-fleet"
@@ -789,9 +787,9 @@
             ><h2 id="install-title">Prepare for your next launch.</h2></div
           ><span class="chapter-code">GETTING READY</span></header
         ><p class="availability"
-          ><b>Public release: v2.0.</b> CIA and 3DSX packages are available on GitHub and in
-          <a href="forge-store.html">forge.store</a>. Version 2.0 installs over v1.x and keeps your
-          files and saves.</p
+          ><b>Public release: {{release:starwing.version}}.</b> CIA and 3DSX packages are available
+          on GitHub and in <a href="forge-store.html">forge.store</a>. Version 2.0 installs over
+          v1.x and keeps your files and saves.</p
         ><div class="preflight-layout"
           ><ol class="install-steps"
             ><li
@@ -799,9 +797,9 @@
               ><div
                 ><h3>Install the CIA.</h3
                 ><p
-                  >Scan the QR code on the v2.0 release page with FBI, install the CIA from your SD
-                  card, or install Starwing from forge.store. The 3DSX works in the Homebrew
-                  Launcher.</p
+                  >Scan the QR code on the {{release:starwing.version}} release page with FBI,
+                  install the CIA from your SD card, or install Starwing from forge.store. The 3DSX
+                  works in the Homebrew Launcher.</p
                 ></div
               ></li
             ><li
@@ -883,8 +881,8 @@ sdmc:/
                 ><b aria-hidden="true">+</b></summary
               ><div class="faq-answer"
                 ><p
-                  >Yes. Version 2.0 is on GitHub as a CIA and a 3DSX, and in forge.store. The
-                  preflight checklist covers setup.</p
+                  >Yes. Version {{release:starwing.number}} is on GitHub as a CIA and a 3DSX, and in
+                  forge.store. The preflight checklist covers setup.</p
                 ></div
               ></details
             ><details class="flight-faq"
@@ -1021,7 +1019,7 @@ sdmc:/
           ></div
         ><div class="progress-display"
           ><strong>100<span>%</span></strong
-          ><p>PORT DEVELOPMENT · v2.0 OUT NOW</p
+          ><p>PORT DEVELOPMENT · {{release:starwing.version}} OUT NOW</p
           ><div
             class="flight-progress"
             role="progressbar"

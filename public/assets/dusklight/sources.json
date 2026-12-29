@@ -344,6 +344,14 @@
       "source_url": "https://github.com/EstebanPdN/twilight-princess-3d/releases/download/v1.1/QR-v1.1-github.png",
       "processing": "Unmodified release asset. Encodes the direct CIA download URL.",
       "sha256": "76769caa3abb793625ec75d3d927d98ac6bc5c338cc72c58965cc758ef590cf5"
+    },
+    {
+      "file": "qr-v1.2.png",
+      "title": "FBI installation QR for the Twilight Princess 3D v1.2 CIA",
+      "author": "EstebanPdN",
+      "source_url": "https://github.com/EstebanPdN/twilight-princess-3d/releases/download/v1.2/QR-v1.2-github.png",
+      "processing": "Unmodified release asset. Encodes the direct CIA download URL.",
+      "sha256": "3568e28099627ccccc4f9f40eb8b5c208fc00f0d596ba9b136eed141b71255b8"
     }
   ]
 }

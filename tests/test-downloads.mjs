@@ -30,12 +30,9 @@ test('the included snapshot matches every public page and counts each asset once
   assert.deepEqual(Object.keys(snapshot).sort(), [...portIds].sort());
   assert.deepEqual(
     [...portIds].sort(),
-    [
-      ...Object.keys(registry.ports).filter(
-        (id) => registry.ports[id].stable || registry.ports[id].beta,
-      ),
-      'mutiny',
-    ].sort(),
+    Object.keys(registry.ports)
+      .filter((id) => registry.ports[id].stable || registry.ports[id].beta)
+      .sort(),
   );
   const { projects, counts } = summarize(snapshot);
   assert.equal(new Set(portIds.map((id) => ports[id].repo)).size, portIds.length);

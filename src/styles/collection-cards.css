@@ -44,8 +44,15 @@
     transform 0.3s var(--ease-out),
     box-shadow 0.3s;
 }
-#dual .released-mosaic .game-channel:nth-child(-n + 3) {
-  grid-column: span 2;
+@media (min-width: 681px) {
+  #dual
+    .game-mosaic:has(> :last-child:nth-child(odd)):has(> :nth-child(3))
+    .game-channel:nth-child(-n + 3) {
+    grid-column: span 2;
+  }
+  #dual .game-mosaic .game-channel:only-child {
+    grid-column: 1 / -1;
+  }
 }
 #dual .game-channel:hover {
   transform: translateY(-3px);
@@ -326,13 +333,12 @@
     grid-auto-rows: 210px;
     gap: 12px;
   }
-  #dual .game-mosaic .game-channel,
-  #dual .released-mosaic .game-channel:nth-child(-n + 3) {
+  #dual .game-mosaic .game-channel {
     grid-column: span 1;
     padding: 4px;
     border-radius: 18px;
   }
-  #dual .released-mosaic .game-channel:last-child:nth-child(odd) {
+  #dual .game-mosaic .game-channel:last-child:nth-child(odd) {
     grid-column: 1 / -1;
   }
   #dual .channel-art {
@@ -397,14 +403,7 @@
   --card-muted: #225875;
   --card-art-position: 50% 74%;
 }
-#dual .game-skyward {
-  --card-base: #eee5cc;
-  --card-ink: #3e361d;
-  --card-muted: #624f32;
-  --card-art-position: 50% 62%;
-}
-[data-theme='dark'] #dual .game-windwaker,
-[data-theme='dark'] #dual .game-skyward {
+[data-theme='dark'] #dual .game-windwaker {
   --card-base: #24364a;
   --card-ink: #faf8e1;
   --card-muted: #ede2cb;

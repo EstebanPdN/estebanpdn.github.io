@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "project": "Esteban’s Forge · v1.0.0",
   "generatedBy": "tools/build-provenance.mjs",
-  "assetFileCount": 622,
+  "assetFileCount": 623,
   "counts": {
     "context-only-permission-not-established": 217,
     "license-named-in-source-record-recheck-rights-holder": 30,
     "source-and-permission-not-documented": 84,
-    "source-recorded-permission-not-established": 291
+    "source-recorded-permission-not-established": 292
   },
   "reviewScope": "This inventory records bundled evidence and file hashes. It does not independently verify copyright ownership, the continued availability of source pages, or permissions beyond the terms recorded in source manifests.",
   "attributionNotice": "A credit or source link does not by itself grant permission to copy, adapt, or redistribute a work. Unknown permissions remain unknown.",
@@ -3220,9 +3220,37 @@
       "permissionStatus": "source-recorded-permission-not-established"
     },
     {
+      "path": "public/assets/dusklight/qr-v1.2.png",
+      "bytes": 902,
+      "sha256": "3568e28099627ccccc4f9f40eb8b5c208fc00f0d596ba9b136eed141b71255b8",
+      "evidence": [
+        {
+          "record": "public/assets/dusklight/font-sources.json",
+          "match": "directory",
+          "details": {
+            "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+            "license": "SIL Open Font License 1.1"
+          }
+        },
+        {
+          "record": "public/assets/dusklight/sources.json",
+          "match": "path",
+          "field": "assets.50.file",
+          "details": {
+            "file": "qr-v1.2.png",
+            "title": "FBI installation QR for the Twilight Princess 3D v1.2 CIA",
+            "author": "EstebanPdN",
+            "source_url": "https://github.com/EstebanPdN/twilight-princess-3d/releases/download/v1.2/QR-v1.2-github.png",
+            "processing": "Unmodified release asset. Encodes the direct CIA download URL."
+          }
+        }
+      ],
+      "permissionStatus": "source-recorded-permission-not-established"
+    },
+    {
       "path": "public/assets/dusklight/sources.json",
-      "bytes": 20334,
-      "sha256": "548c3ce04434791de168a1f74b69230478adeaab50018a2f77ddd157185294c0",
+      "bytes": 20767,
+      "sha256": "1fbd69a8ccd31fcd17734e71e1a2e8b3dc928aba1430fe9f425b6d2da307c404",
       "evidence": [
         {
           "record": "public/assets/dusklight/font-sources.json",

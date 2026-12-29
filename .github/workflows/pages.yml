@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  # Stars and download counts: every hour the site is built again with today's numbers.
+  # Refresh public releases, downloads and stars on the hourly Pages build.
   schedule:
     - cron: '23 * * * *'
 
@@ -38,12 +38,17 @@ jobs:
       - name: Install locked dependencies
         run: npm ci
 
-      - name: Read current stars and download counts
-        # Without an answer from GitHub, the numbers in the repository are used.
+      - name: Refresh versions and installers from public GitHub releases
+        # If GitHub is unavailable, keep the last successful site online.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: npm run releases:refresh
+
+      - name: Refresh store statistics
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
-        run: npm run downloads:refresh
+        run: node tools/refresh-store-stats.mjs
 
       - name: Install video metadata probe for asset checks
         run: |

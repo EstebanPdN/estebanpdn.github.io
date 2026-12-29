@@ -491,8 +491,8 @@
         "stereo": true
       },
       "release": {
-        "tag": "v1.1",
-        "date": "2026-12-25"
+        "tag": "v1.2",
+        "date": "2026-12-26"
       },
       "repo": "EstebanPdN/twilight-princess-3d",
       "page": "twilight-princess-3d.html",
@@ -502,7 +502,7 @@
       "icon": "assets/forge-store/icons/dusklight.webp",
       "iconBackground": null,
       "pixelIcon": false,
-      "download_bytes": 16339392,
+      "download_bytes": 16368064,
       "banner": {
         "art": "assets/forge-store/banners/dusklight-art.webp",
         "position": "50% 40%",

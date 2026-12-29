@@ -80,8 +80,13 @@ export async function readReleases(id, readPage, now = Date.now) {
       if (release.draft) continue;
       const files = release.assets
         .filter((asset) => asset.state === 'uploaded')
-        .map((asset) => ({ name: asset.name, count: asset.download_count }));
-      versions.push({ tag: release.tag_name, prerelease: release.prerelease, files });
+        .map((asset) => ({ name: asset.name, count: asset.download_count, size: asset.size }));
+      versions.push({
+        tag: release.tag_name,
+        prerelease: release.prerelease,
+        publishedAt: release.published_at,
+        files,
+      });
     }
     if (rows.length < 100) break;
     if (seen.size === previousSize) throw Error('Repeated release page');

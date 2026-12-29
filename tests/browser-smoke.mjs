@@ -1,6 +1,6 @@
 /** Exercise every built route and the core single-document interactions. */
 import assert from 'node:assert/strict';
-import { readdir } from 'node:fs/promises';
+import { readdir, readFile } from 'node:fs/promises';
 import { chromium, webkit } from 'playwright';
 import { serve } from './helpers/server.mjs';
 
@@ -151,10 +151,25 @@ for (const [engineName, browserType] of engines) {
       'Reduced motion uses stills',
     );
     const rail = collection.locator('.rail-project');
-    assert.equal(await rail.count(), 12);
+    const registry = JSON.parse(await readFile(new URL('data/port-releases.json', root)));
+    const stable = Object.keys(registry.ports).filter((key) => registry.ports[key].stable);
+    assert.equal(await rail.count(), stable.length);
+    assert.equal(
+      await collection.locator('#dual-collection [href="skyward-sword-3d.html"]').count(),
+      0,
+    );
+    assert.equal(
+      await collection.locator('#dual-progress [href="skyward-sword-3d.html"]').count(),
+      1,
+    );
+    assert.equal(
+      await collection.locator('.feature-position span').last().textContent(),
+      String(stable.length).padStart(2, '0'),
+    );
     for (const button of await rail.all()) {
       await button.press('Enter');
       const key = await button.getAttribute('data-console');
+      assert.ok(stable.includes(key));
       await collection.locator('#dual[data-game="' + key + '"]').waitFor({ state: 'attached' });
       assert.equal(await button.getAttribute('aria-pressed'), 'true');
       assert.equal(await collection.locator('.console-screen-surface video').count(), 0);

@@ -1,95 +1,144 @@
 {
-  "verified_at": "2026-12-25",
+  "verified_at": "2026-12-29",
   "scope": "Public releases of EstebanPdN ports; local candidates and upstream versions are excluded.",
   "ports": {
     "minish": {
       "page": "the-minish-cap.html",
       "stable": {
         "version": "v2.2",
-        "url": "https://github.com/EstebanPdN/zelda-tmc-3ds/releases/tag/v2.2"
+        "url": "https://github.com/EstebanPdN/zelda-tmc-3ds/releases/tag/v2.2",
+        "publishedAt": "2026-10-18T09:05:14Z",
+        "cia": "https://github.com/EstebanPdN/zelda-tmc-3ds/releases/download/v2.2/tmc-3ds-v2.2.cia",
+        "bytes": 3621824
       },
       "experimental": {
         "version": "v2.2-E1",
-        "url": "https://github.com/EstebanPdN/zelda-tmc-3ds/releases/tag/v2.2-E1"
+        "url": "https://github.com/EstebanPdN/zelda-tmc-3ds/releases/tag/v2.2-E1",
+        "publishedAt": "2026-10-04T15:32:11Z",
+        "cia": "https://github.com/EstebanPdN/zelda-tmc-3ds/releases/download/v2.2-E1/tmc-3ds-v2.2-E1.cia",
+        "bytes": 3625920
       }
     },
     "alttp": {
       "page": "a-link-to-the-past.html",
       "stable": {
         "version": "v4.1",
-        "url": "https://github.com/EstebanPdN/zelda-alttp-3ds/releases/tag/v4.1"
+        "url": "https://github.com/EstebanPdN/zelda-alttp-3ds/releases/tag/v4.1",
+        "publishedAt": "2026-11-11T05:20:13Z",
+        "cia": "https://github.com/EstebanPdN/zelda-alttp-3ds/releases/download/v4.1/zelda3-3ds-v4.1.cia",
+        "bytes": 7545792
       },
       "experimental": {
         "version": "v4.2-E2",
-        "url": "https://github.com/EstebanPdN/zelda-alttp-3ds/releases/tag/v4.2-E2"
+        "url": "https://github.com/EstebanPdN/zelda-alttp-3ds/releases/tag/v4.2-E2",
+        "publishedAt": "2026-11-12T16:10:58Z",
+        "cia": "https://github.com/EstebanPdN/zelda-alttp-3ds/releases/download/v4.2-E2/zelda3-3ds-v4.2-E2.cia",
+        "bytes": 7799744
       }
     },
     "doom": {
       "page": "legend-of-doom.html",
       "stable": {
         "version": "v1.0",
-        "url": "https://github.com/EstebanPdN/legend-of-doom-3ds/releases/tag/v1.0"
+        "url": "https://github.com/EstebanPdN/legend-of-doom-3ds/releases/tag/v1.0",
+        "publishedAt": "2026-09-13T03:18:08Z",
+        "cia": "https://github.com/EstebanPdN/legend-of-doom-3ds/releases/download/v1.0/legend-of-doom-3ds-v1.0.cia",
+        "bytes": 48624576
       }
     },
     "kart": {
       "page": "mario-kart-64.html",
       "stable": {
         "version": "v2.0",
-        "url": "https://github.com/EstebanPdN/mario-kart-64-3ds/releases/tag/v2.0"
+        "url": "https://github.com/EstebanPdN/mario-kart-64-3ds/releases/tag/v2.0",
+        "publishedAt": "2026-10-23T21:14:28Z",
+        "cia": "https://github.com/EstebanPdN/mario-kart-64-3ds/releases/download/v2.0/mk64-3ds-v2.0.cia",
+        "bytes": 46179264
       },
       "experimental": {
         "version": "v2.1-E2",
-        "url": "https://github.com/EstebanPdN/mario-kart-64-3ds/releases/tag/v2.1-E2"
+        "url": "https://github.com/EstebanPdN/mario-kart-64-3ds/releases/tag/v2.1-E2",
+        "publishedAt": "2026-10-31T18:03:06Z",
+        "cia": "https://github.com/EstebanPdN/mario-kart-64-3ds/releases/download/v2.1-E2/mk64-3ds-v2.1-E2.cia",
+        "bytes": 46183360
       }
     },
     "starwing": {
       "page": "star-fox.html",
       "stable": {
         "version": "v2.0",
-        "url": "https://github.com/EstebanPdN/starwing-3ds/releases/tag/v2.0"
+        "url": "https://github.com/EstebanPdN/starwing-3ds/releases/tag/v2.0",
+        "publishedAt": "2026-12-17T23:58:35Z",
+        "cia": "https://github.com/EstebanPdN/starwing-3ds/releases/download/v2.0/Starwing-3DS.cia",
+        "bytes": 4481984
       }
     },
     "sm64ds": {
       "page": "super-mario-64-ds.html",
       "stable": {
         "version": "v1.0",
-        "url": "https://github.com/EstebanPdN/super-mario-64-3ds/releases/tag/v1.0"
+        "url": "https://github.com/EstebanPdN/super-mario-64-3ds/releases/tag/v1.0",
+        "publishedAt": "2026-12-09T08:55:10Z",
+        "cia": "https://github.com/EstebanPdN/super-mario-64-3ds/releases/download/v1.0/Super-Mario-64-3DS-v1.0.cia",
+        "bytes": 4840896
       }
     },
     "dusklight": {
       "page": "twilight-princess-3d.html",
       "stable": {
-        "version": "v1.1",
-        "url": "https://github.com/EstebanPdN/twilight-princess-3d/releases/tag/v1.1"
+        "version": "v1.2",
+        "url": "https://github.com/EstebanPdN/twilight-princess-3d/releases/tag/v1.2",
+        "publishedAt": "2026-12-26T07:24:59Z",
+        "cia": "https://github.com/EstebanPdN/twilight-princess-3d/releases/download/v1.2/Twilight-Princess-3D-v1.2.cia",
+        "bytes": 16368064
       }
     },
     "viper": {
       "page": "red-viper-color.html",
       "stable": null,
       "beta": {
-        "version": "Public Beta 01",
-        "url": "red-viper-color.html#install"
+        "version": "beta-01",
+        "url": "https://github.com/EstebanPdN/red-viper-color-3ds/releases/tag/beta-01",
+        "publishedAt": "2026-11-25T04:36:11Z",
+        "cia": "https://github.com/EstebanPdN/red-viper-color-3ds/releases/download/beta-01/Red-Viper-Color-beta-01.cia",
+        "bytes": 775104
       }
     },
     "worms": {
       "page": "worms-3d.html",
       "stable": null,
       "beta": {
-        "version": "Public Beta 02",
-        "url": "worms-3d.html#install"
+        "version": "beta-02",
+        "url": "https://github.com/EstebanPdN/worms-3ds/releases/tag/beta-02",
+        "publishedAt": "2026-11-25T05:46:20Z",
+        "cia": "https://github.com/EstebanPdN/worms-3ds/releases/download/beta-02/Worms-3D-beta-02.cia",
+        "bytes": 53175232
       }
     },
     "windwaker": {
       "page": "wind-waker-3d.html",
       "stable": null,
       "beta": {
-        "version": "Public Beta 01",
-        "url": "wind-waker-3d.html#install"
+        "version": "beta-01",
+        "url": "https://github.com/EstebanPdN/wind-waker-3d/releases/tag/beta-01",
+        "publishedAt": "2026-12-27T22:28:13Z",
+        "cia": "https://github.com/EstebanPdN/wind-waker-3d/releases/download/beta-01/Wind-Waker-3D-beta-01-New3DS.cia",
+        "bytes": 28943296
       }
     },
     "skyward": {
       "page": "skyward-sword-3d.html",
       "stable": null
+    },
+    "mutiny": {
+      "stable": {
+        "version": "v1.0",
+        "url": "https://github.com/EstebanPdN/mutiny-3ds/releases/tag/v1.0",
+        "publishedAt": "2026-11-07T07:03:26Z",
+        "cia": "https://github.com/EstebanPdN/mutiny-3ds/releases/download/v1.0/mutiny-3ds-v1.0.cia",
+        "bytes": 7541696
+      }
     }
-  }
+  },
+  "converter": "v2.4"
 }

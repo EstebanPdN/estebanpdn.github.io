@@ -52,10 +52,6 @@
   --accent: #13798c;
   --accent-rgb: 19, 121, 140;
 }
-.dual[data-game='skyward'] {
-  --accent: #5275a3;
-  --accent-rgb: 82, 117, 163;
-}
 .dual[data-game='mutiny'] {
   --accent: #b0673f;
   --accent-rgb: 176, 103, 63;

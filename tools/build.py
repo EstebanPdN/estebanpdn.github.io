@@ -149,6 +149,7 @@ def build(destination):
     with tempfile.TemporaryDirectory(prefix='portfolio-build-', dir=destination.parent) as temporary:
         staged = Path(temporary) / 'dist'
         shutil.copytree(ROOT / 'public', staged, ignore=shutil.ignore_patterns('.DS_Store'))
+        subprocess.run(['node', str(ROOT / 'tools/build-qr.mjs'), str(staged)], check=True)
         copy_runtime_sources(staged)
         version_runtime_imports(staged)
         header = (ROOT / 'src/partials/forge-header.html').read_text()

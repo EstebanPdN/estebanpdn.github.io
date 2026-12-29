@@ -32,19 +32,25 @@ GitHub Actions builds from `main` and deploys only `dist/`. The site has no data
 
 ## Public port versions
 
-`public/data/port-releases.json` owns the displayed stable and experimental port
-versions, their release links and the verification date. It describes public
-distribution, independently of development percentages and upstream versions.
-`tools/port_releases.py` expands explicit `port-status` and `port-release` HTML
-comment markers during the build. Collection cards, progress cards and project
-headers therefore use the same records without browser requests or listeners.
-`src/styles/port-releases.css` owns the shared release labels; project themes
-retain their layout and visual identity. Unknown project markers fail the build.
+The hourly GitHub Pages job runs `npm run releases:refresh`. The download
+reader records published tags and uploaded assets for the repositories in
+`src/features/downloads/download-data.mjs`. The release sync chooses the highest
+numeric stable tag with a CIA or 3DSX, tracks experimental tags separately and
+uses public betas for ports without a stable release. It updates
+`public/data/port-releases.json` and matching forge.store entries. The desktop
+converter uses its own latest stable release. Refresh failures stop deployment
+so the previous site stays online.
 
-When a public release changes, verify its GitHub tag and channel, update the
-registry and any version-specific download instructions, and rebuild both hosted
-editions. Unreleased projects retain a null stable release instead of borrowing
-an upstream or private candidate version.
+The build expands `port-status`, `port-release` and `{{release:project.field}}`
+from that snapshot. Archive entries, benchmarks, feature descriptions and
+development percentages retain their original context. Installation QR codes
+must decode to the selected CIA URL. The build creates a new 490 × 490 PNG
+when a bundled code does not match.
+
+The carousel uses only stable games. The lower collection separates releases
+and public betas. A port without a public build can still have a progress card
+and a standalone guide. Add its repository and collection artwork when its
+first public build becomes available.
 
 ## Blog and live project progress
 

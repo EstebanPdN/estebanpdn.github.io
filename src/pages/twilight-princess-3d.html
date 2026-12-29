@@ -198,9 +198,9 @@
             to 30 FPS.</p
           ><div class="twilight-actions"
             ><a class="twilight-button is-primary is-down" href="#install"
-              >Download v1.1 <span aria-hidden="true">↓</span></a
+              >Download {{release:dusklight.version}} <span aria-hidden="true">↓</span></a
             ><a class="twilight-button is-down" href="#whats-new"
-              >See what’s new <span aria-hidden="true">↓</span></a
+              >Feature highlights <span aria-hidden="true">↓</span></a
             ></div
           ><p class="twilight-small-status"
             ><i aria-hidden="true"></i> For New 3DS, New 3DS XL and New 2DS XL</p
@@ -226,21 +226,19 @@
         <section class="beta-card beta-install" id="install" aria-labelledby="install-title"
           ><div class="beta-install-copy"
             ><p class="beta-section-mark"><span>1</span>Installation</p
-            ><h2 id="install-title">Install v1.1</h2
+            ><h2 id="install-title">Install {{release:dusklight.version}}</h2
             ><p
-              >Already on v1.0? Install the new CIA over it. Keep your save and
+              >Already on an earlier stable version? Install the new CIA over it. Keep your save and
               <code>data.twilight</code>.</p
             ><p
               >In FBI, choose <strong>Remote Install</strong>, then <strong>Scan QR Code</strong>.
               You can also download the CIA and install it from your SD card.</p
             ><div class="beta-install-actions"
-              ><a
-                class="twilight-button is-primary beta-download"
-                href="https://github.com/EstebanPdN/twilight-princess-3d/releases/download/v1.1/Twilight-Princess-3D-v1.1.cia"
+              ><a class="twilight-button is-primary beta-download" href="{{release:dusklight.cia}}"
                 >Download CIA <span aria-hidden="true">↓</span></a
               ><a
                 class="twilight-button"
-                href="https://github.com/EstebanPdN/twilight-princess-3d/releases/tag/v1.1"
+                href="{{release:dusklight.url}}"
                 target="_blank"
                 rel="noreferrer"
                 >Release notes on GitHub <span aria-hidden="true">↗</span></a
@@ -250,10 +248,10 @@
           <figure class="beta-qr-frame"
             ><img
               class="beta-qr"
-              src="assets/dusklight/qr-v1.1.png"
+              src="{{release:dusklight.qr}}"
               width="490"
               height="490"
-              alt="FBI installation QR for the Twilight Princess 3D v1.1 CIA"
+              alt="FBI installation QR for the Twilight Princess 3D {{release:dusklight.version}} CIA"
             /><figcaption>Scan with FBI</figcaption></figure
           ></section
         >
@@ -261,8 +259,8 @@
           ><p class="beta-section-mark"><span>2</span>Game data</p
           ><h2 id="extractor-title">Prepare the game data</h2
           ><p
-            >Forge 3DS Converter 2.3 turns your own GameCube ISO or RVZ into
-            <code>data.twilight</code> (1.28 GB). It runs on Windows, macOS and Linux.</p
+            >Forge 3DS Converter {{release:converter.version}} turns your own GameCube ISO or RVZ
+            into <code>data.twilight</code> (1.28 GB). It runs on Windows, macOS and Linux.</p
           >
           <dl class="tp-discs"
             ><div
@@ -534,20 +532,20 @@
       >
         <header class="art-heading"
           ><div
-            ><p class="twilight-eyebrow">NEW IN V1.1</p
-            ><h2 id="features-title">Widescreen and a new Options menu</h2></div
+            ><p class="twilight-eyebrow">INTRODUCED IN V1.2</p
+            ><h2 id="features-title">Lock-on Gyro and quicker item access</h2></div
           ><a
             class="twilight-button"
-            href="https://github.com/EstebanPdN/twilight-princess-3d/releases/tag/v1.1"
+            href="https://github.com/EstebanPdN/twilight-princess-3d/releases/tag/v1.2"
             target="_blank"
             rel="noreferrer"
-            >All the changes <span aria-hidden="true">↗</span></a
+            >v1.2 release notes <span aria-hidden="true">↗</span></a
           ></header
         >
         <p
-          >Pause the game and open <strong>Options</strong> to switch between 5:3 and 4:3, change
-          the frame rate or shadows, and adjust sound or aiming. You can now fish with the Circle
-          Pad, too.</p
+          >Turn on <strong>Lock-on Gyro</strong> in Options → Controls to aim while targeting. Each
+          save now remembers items I and II. Press ZL + X or ZL + Y in human form. The map has
+          larger buttons and returns to Link five seconds after you stop dragging.</p
         ><div class="tp-duo">
           <article class="tp-card" id="stereoscopic-3d">
             <figure class="tp-eyes"
@@ -1219,7 +1217,7 @@
               rel="noreferrer"
               >Release notes</a
             ></li
-          ><li class="is-current"
+          ><li
             ><strong>v1.1</strong><time>December 25, 2026</time
             ><p>Widescreen, up to 60 FPS in 2D and Circle Pad fishing.</p
             ><a
@@ -1229,7 +1227,17 @@
               rel="noreferrer"
               >Release notes</a
             ></li
-          ></ol
+          ><li
+            ><strong>v1.2</strong><time>December 26, 2026</time>
+            <p>Lock-on Gyro, saved item shortcuts and a fix for the New 2DS XL frame rate.</p>
+            <a
+              class="folio-link"
+              href="https://github.com/EstebanPdN/twilight-princess-3d/releases/tag/v1.2"
+              target="_blank"
+              rel="noreferrer"
+              >Release notes</a
+            >
+          </li></ol
         ><div class="tp-done"
           ><span>Port development</span
           ><div

@@ -6,53 +6,50 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
-from port_releases import render_release_metadata
+from port_releases import render_release_metadata, render_collection
 
 
 class PortReleaseTests(unittest.TestCase):
-    def test_stable_and_experimental_channels_are_distinct(self):
-        html = render_release_metadata('<!-- port-release: minish -->', ROOT)
-        self.assertIn('Stable release · v2.2', html)
-        self.assertIn('Experimental · v2.2-E1', html)
-        self.assertIn('/releases/tag/v2.2-E1', html)
+    def test_channel_labels_match_the_registry_and_installation_links(self):
+        ports = json.loads((ROOT / 'public/data/port-releases.json').read_text())['ports']
+        for key, entry in ports.items():
+            if not entry.get('page'):
+                continue
+            with self.subTest(project=key):
+                html = render_release_metadata(f'<!-- port-release: {key} -->', ROOT)
+                status = render_release_metadata(f'<!-- port-status: {key} completed -->', ROOT)
+                guide = (ROOT / 'dist' / entry['page']).read_text()
+                self.assertNotIn('{{release:', guide)
+                release = entry.get('stable') or entry.get('beta')
+                if not release:
+                    self.assertIn('No public release yet', html)
+                    continue
+                self.assertIn(release['url'], guide)
+                if entry.get('stable'):
+                    self.assertIn('Stable release · ' + release['version'], html)
+                    self.assertEqual(status, 'Completed · ' + release['version'])
+                    if entry.get('experimental'):
+                        self.assertIn('Experimental · ' + entry['experimental']['version'], html)
+                        self.assertIn(entry['experimental']['url'], html)
+                else:
+                    self.assertNotIn('Stable release', html)
+                    self.assertIn(entry['page'] + '#install', html)
+                    self.assertIn('Public Beta ' + release['version'].split('-')[1], status)
+                    self.assertIn('id="install"', guide)
+        viper = (ROOT / 'dist/red-viper-color.html').read_text()
+        self.assertIn('CIA replaces Red Viper', viper)
+        self.assertNotIn('UNRELEASED', viper)
 
-    def test_completion_does_not_hide_public_version(self):
-        self.assertEqual(render_release_metadata('<!-- port-status: alttp completed -->', ROOT), 'Completed · v4.1')
-
-    def test_viper_beta_links_to_install_and_warns_about_replacement(self):
-        html = render_release_metadata('<!-- port-release: viper -->', ROOT)
-        self.assertIn('red-viper-color.html#install', html)
-        self.assertIn('Public Beta 01', html)
-        guide = (ROOT / 'src/pages/red-viper-color.html').read_text()
-        self.assertIn('id="install"', guide)
-        self.assertIn('/red-viper-color-3ds/releases/tag/beta-01', guide)
-        self.assertIn('CIA replaces Red Viper', guide)
-        self.assertNotIn('UNRELEASED', guide)
-
-    def test_twilight_princess_links_its_full_release(self):
-        html = render_release_metadata('<!-- port-release: dusklight -->', ROOT)
-        self.assertIn('EstebanPdN/twilight-princess-3d/releases/tag/v1.1', html)
-        self.assertIn('Stable release · v1.1', html)
-        self.assertNotIn('Beta', html)
-        self.assertEqual(render_release_metadata('<!-- port-status: dusklight completed -->', ROOT), 'Completed · v1.1')
-
-    def test_public_beta_links_its_local_page_without_claiming_a_release(self):
-        html = render_release_metadata('<!-- port-release: worms -->', ROOT)
-        self.assertNotIn('Stable release', html)
-        self.assertEqual(
-            render_release_metadata('<!-- port-status: worms -->', ROOT),
-            'In development · Public Beta 02',
-        )
-
-    def test_worms_beta_opens_its_installation_guide(self):
-        html = render_release_metadata('<!-- port-release: worms -->', ROOT)
-        self.assertIn('href="worms-3d.html#install"', html)
-        self.assertIn('Public Beta 02', html)
-
-    def test_mario_stable_links_to_its_release(self):
-        html = render_release_metadata('<!-- port-release: sm64ds -->', ROOT)
-        self.assertIn('EstebanPdN/super-mario-64-3ds/releases/tag/v1.0', html)
-        self.assertIn('Stable release · v1.0', html)
+    def test_beta_promotion_moves_the_card_and_enables_the_carousel(self):
+        ports = json.loads((ROOT / 'public/data/port-releases.json').read_text())['ports']
+        source = (ROOT / 'src/pages/index.html').read_text()
+        ports['worms'] = {'stable': None, 'beta': {'version': 'beta-03'}}
+        self.assertNotIn('data-console="worms"', render_collection(source, ports))
+        ports['worms'] = {'stable': {'version': 'v1.0'}}
+        html = render_collection(source, ports)
+        self.assertIn('data-console="worms"', html)
+        self.assertIn('game-channel game-worms', html.split('class="library-heading-row development-heading"')[0])
+        self.assertEqual(html.count('game-channel game-worms'), 1)
 
     def test_download_buttons_use_all_files_and_keep_the_port_identity(self):
         snapshot = json.loads((ROOT / 'public/data/port-downloads.json').read_text())

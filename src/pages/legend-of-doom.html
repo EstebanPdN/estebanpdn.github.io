@@ -200,7 +200,9 @@
               ></nav
             ><div class="release-stamp"
               ><span class="status-light" aria-hidden="true"></span
-              ><div>READY TO EXPLORE<small>v1.0 · Stable release</small></div></div
+              ><div
+                >READY TO EXPLORE<small>{{release:doom.version}} · Stable release</small></div
+              ></div
             ></div
           >
           <div class="hero-layout"
@@ -905,7 +907,7 @@
                 ><p>LEGEND<br />OF DOOM</p><span>NINTENDO 3DS EDITION</span
                 ><div class="setup-rule"></div
                 ><p class="setup-side-note">Your next adventure<br />starts here.</p
-                ><span class="setup-version">VERSION 1.0</span></aside
+                ><span class="setup-version">VERSION {{release:doom.number}}</span></aside
               >
               <div class="setup-content"
                 ><p class="small-label">INSTALLATION GUIDE</p
@@ -958,10 +960,10 @@
                     rel="noreferrer"
                     >Download release</a
                   ><button class="plain-link" type="button" id="show-install-qr"
-                    >Install v1.0 with QR</button
+                    >Install {{release:doom.version}} with QR</button
                   ><a
                     class="plain-link"
-                    href="https://github.com/EstebanPdN/legend-of-doom-3ds/blob/v1.0/README.md"
+                    href="https://github.com/EstebanPdN/legend-of-doom-3ds/blob/{{release:doom.version}}/README.md"
                     target="_blank"
                     rel="noreferrer"
                     >Full setup notes</a
@@ -1190,7 +1192,7 @@
                 ><p
                   ><a
                     class="plain-link"
-                    href="https://github.com/EstebanPdN/legend-of-doom-3ds/blob/v1.0/platform/3ds/README.md"
+                    href="https://github.com/EstebanPdN/legend-of-doom-3ds/blob/{{release:doom.version}}/platform/3ds/README.md"
                     target="_blank"
                     rel="noreferrer"
                     >Diagnostic documentation</a
@@ -1243,7 +1245,7 @@
             ></section
           > </div
         ><footer class="manager-status"
-          ><span>Legend of Doom 3DS</span><span>v1.0 · Stable</span
+          ><span>Legend of Doom 3DS</span><span>{{release:doom.version}} · Stable</span
           ><span>New Nintendo 3DS family</span></footer
         ></div
       >
@@ -1264,20 +1266,16 @@
             <path fill="#808080" d="M3 7h12v4H3Z" />
             <path fill="#111" d="M3 7h12v3H3Z" />
             <path fill="#c0c0c0" d="M4 8h10v1H4Z" /></svg></button
-        ><h2 id="qr-title">FBI - Install Legend of Doom v1.0</h2></header
+        ><h2 id="qr-title">FBI - Install Legend of Doom {{release:doom.version}}</h2></header
       ><div
         ><p>On your New Nintendo 3DS, open <strong>FBI → Remote Install → Scan QR Code</strong>.</p
         ><img
-          src="assets/doom/install-v1-qr.png"
-          alt="Official FBI QR code for the Legend of Doom v1.0 CIA download"
+          src="{{release:doom.qr}}"
+          alt="Official FBI QR code for the Legend of Doom {{release:doom.version}} CIA download"
           width="400"
           height="400"
-        /><p>Official v1.0 release · CIA with embedded data</p
-        ><a
-          class="plain-link"
-          href="https://github.com/EstebanPdN/legend-of-doom-3ds/releases/tag/v1.0"
-          target="_blank"
-          rel="noreferrer"
+        /><p>Official {{release:doom.version}} release · CIA with embedded data</p
+        ><a class="plain-link" href="{{release:doom.url}}" target="_blank" rel="noreferrer"
           >View the release on GitHub</a
         ></div
       ></dialog

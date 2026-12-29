@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "EstebanPdN\u2019s Nintendo 3DS portfolio \u2014 static source for GitHub Pages.",
+  "description": "EstebanPdN’s Nintendo 3DS portfolio — static source for GitHub Pages.",
   "engines": {
     "node": ">=22",
     "npm": ">=10"
@@ -14,7 +14,8 @@
     "test": "npm run provenance:check && python3 tools/build.py && python3 tools/check.py",
     "format": "prettier --write src tools tests docs .github README.md CONTRIBUTING.md CHANGELOG.md package.json .prettierrc.json",
     "format:check": "prettier --check src tools tests docs .github README.md CONTRIBUTING.md CHANGELOG.md package.json .prettierrc.json",
-    "downloads:refresh": "node tools/refresh-downloads.mjs && node tools/refresh-store-stats.mjs",
+    "downloads:refresh": "npm run releases:refresh && node tools/refresh-store-stats.mjs",
+    "releases:refresh": "node tools/refresh-downloads.mjs && node tools/sync-releases.mjs",
     "provenance": "node tools/build-provenance.mjs",
     "provenance:check": "node tools/build-provenance.mjs --check",
     "test:browser": "node tests/browser-smoke.mjs",
@@ -22,10 +23,12 @@
   },
   "devDependencies": {
     "acorn": "8.19.0",
+    "jsqr": "1.4.0",
+    "pixelmatch": "7.1.0",
+    "playwright": "1.64.0",
+    "pngjs": "7.0.0",
     "postcss": "8.5.29",
     "prettier": "3.9.10",
-    "playwright": "1.64.0",
-    "pixelmatch": "7.1.0",
-    "pngjs": "7.0.0"
+    "qrcode-generator": "2.0.4"
   }
 }

@@ -605,8 +605,8 @@
 /* From beta to release */
 .tp-releases {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 34px 0;
   margin: 6px 2% 20px;
   padding: 0;
   list-style: none;

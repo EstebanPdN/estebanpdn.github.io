@@ -174,32 +174,11 @@ const consoleMedia = {
     top: ['wind-waker/hd-lookout-en.webp', 400, 240, '0 0 400 240'],
     bottom: ['wind-waker/chart-en.webp', 320, 240, '0 0 320 240'],
   },
-  skyward: {
-    name: 'Skyward Sword 3D',
-    platform: 'WII → NEW NINTENDO 3DS',
-    description: 'Explore Skyloft.\nSwing with the stylus.',
-    logo: ['skyward/crest.webp', 632, 446, '0 0 632 446'],
-    top: ['skyward/island.webp', 400, 240, '0 0 400 240'],
-    bottom: ['skyward/controls.svg', 320, 240, '0 0 320 240'],
-  },
 };
 const dual = document.getElementById('dual');
 const projectButtons = [...dual.querySelectorAll('[data-console]')];
 const railButtons = projectButtons.filter((button) => button.classList.contains('rail-project'));
-const gameKeys = [
-  'alttp',
-  'minish',
-  'kart',
-  'doom',
-  'starwing',
-  'dusklight',
-  'sm64ds',
-  'viper',
-  'worms',
-  'mutiny',
-  'windwaker',
-  'skyward',
-];
+const gameKeys = railButtons.map((button) => button.dataset.console);
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const phoneLayout = window.matchMedia('(max-width: 900px)');
 const initialPage = ['#progress', '#info'].includes(location.hash)
@@ -221,7 +200,6 @@ const mobileLogoBounds = {
   viper: '0 0 416 326',
   worms: '0 0 1200 600',
   windwaker: '0 0 1015 579',
-  skyward: '0 0 632 446',
   mutiny: '0 0 632 216',
 };
 let currentGame = 'kart';
@@ -654,7 +632,7 @@ async function runConsoleTransitions() {
   }
 }
 function showConsoleProject(key, { animate = true } = {}) {
-  if (!consoleMedia[key]) return;
+  if (!gameKeys.includes(key) || !consoleMedia[key]) return;
   const changedRequest = requestedGame !== key;
   requestedGame = key;
   requestedAnimation = animate;
