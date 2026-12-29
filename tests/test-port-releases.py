@@ -34,7 +34,10 @@ class PortReleaseTests(unittest.TestCase):
                 else:
                     self.assertNotIn('Stable release', html)
                     self.assertIn(entry['page'] + '#install', html)
-                    self.assertIn('Public Beta ' + release['version'].split('-')[1], status)
+                    label = 'Beta ' + release['version'].split('-')[1]
+                    self.assertEqual(status, 'In development · ' + label)
+                    self.assertIn(f'>{label} · Play now</a>', html)
+                    self.assertNotIn('public beta', guide.casefold())
                     self.assertIn('id="install"', guide)
         viper = (ROOT / 'dist/red-viper-color.html').read_text()
         self.assertIn('CIA replaces Red Viper', viper)

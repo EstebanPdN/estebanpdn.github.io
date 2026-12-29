@@ -15,7 +15,7 @@ FIELD = re.compile(r'{{release:([a-z0-9-]+)\.([a-z-]+)}}')
 
 
 def release_label(release):
-    return re.sub(r'^beta-', 'Public Beta ', release['version'], flags=re.I)
+    return re.sub(r'^beta-', 'Beta ', release['version'], flags=re.I)
 
 
 def release_field(match, registry):
