@@ -22,7 +22,7 @@
     "test:visual": "node tests/visual.mjs"
   },
   "devDependencies": {
-    "acorn": "8.19.0",
+    "acorn": "8.19.2",
     "jsqr": "1.4.0",
     "pixelmatch": "7.1.0",
     "playwright": "1.64.0",
