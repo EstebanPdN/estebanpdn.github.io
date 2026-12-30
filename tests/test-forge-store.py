@@ -49,7 +49,8 @@ require(-1 < feature < promo < library, 'The forge.store section must sit betwee
 section = index[promo:library]
 require('href="forge-store.html"' in section and 'Explore forge.store' in section, 'Homepage section needs a labelled link to the store')
 require('<!-- forge-store: showcase -->' in section, 'Homepage section needs the animated showcase')
-require('id="forge-converter"' in section and 'href="forge-converter.html"' in section and '<!-- forge-store: converter -->' in section, 'The converter shares the row of the store')
+require('id="forge-converter"' in section and 'href="forge-converter.html"' in section and 'class="fc-flow"' in section, 'The converter shares the row of the store')
+require('ROM' in section and 'Converting on this device' in section and 'fc-device' not in render_store(section, ROOT), 'Homepage converter needs the desktop file preview')
 rendered = render_store(index, ROOT)
 grid_tabs = len(re.findall(r'class="fs-grid[ "]', rendered))
 require(grid_tabs == 4, f'Showcase must roll through four categories, found {grid_tabs}')

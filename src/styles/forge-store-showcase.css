@@ -1047,60 +1047,173 @@
   }
 }
 
-/* Collection placement, between the carousel and Released Ports: the store and
-   the converter share the row, and stack on a phone. */
+/* Compact collection cards. Keep the full-page showcases independent. */
 .store-pair {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(14px, 1.6vw, 24px);
   margin: clamp(48px, 6vw, 84px) 0 0;
 }
+.store-pair .store-promo {
+  container-type: inline-size;
+}
 #dual .store-pair .fs-hero {
-  grid-template-columns: minmax(0, 1fr);
-  align-content: space-between;
+  grid-template-columns: minmax(0, 1fr) 43%;
+  gap: 2cqw;
   height: 100%;
-  gap: clamp(26px, 3vw, 44px);
-  padding: clamp(28px, 3.2vw, 52px);
+  padding: clamp(16px, 4cqw, 28px);
 }
-.store-pair .fs-device {
-  max-width: 540px;
-  justify-self: center;
+.store-pair .fs-copy {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
 }
-.store-pair .fs-mark {
-  width: clamp(48px, 5vw, 76px);
-}
-.store-pair .fs-wordmark {
-  font-size: clamp(27px, 3.5vw, 54px);
-}
-.store-pair .fs-title {
-  font-size: clamp(24px, 2.6vw, 40px);
+.store-pair .fs-eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  margin: 0 0 7px;
 }
 .store-pair .fs-lockup {
-  margin-bottom: clamp(20px, 2.2vw, 32px);
+  gap: 9px;
+  margin-bottom: 12px;
+}
+.store-pair .fs-mark {
+  width: clamp(28px, 6cqw, 40px);
+  border-width: 2px;
+}
+.store-pair .fs-wordmark {
+  font-size: clamp(20px, 5cqw, 32px);
+}
+.store-pair .fs-title {
+  margin-bottom: 7px;
+  font-size: clamp(16px, 3.5cqw, 22px);
+}
+.store-pair .fs-lede {
+  font-size: clamp(13px, 2.45cqw, 15px);
+  line-height: 1.35;
+  max-width: 36ch;
+  text-wrap: pretty;
+}
+.store-pair .fs-actions {
+  margin-top: auto;
+  padding-top: 14px;
+}
+.store-pair .fs-button {
+  min-height: 44px;
+  padding: 0 16px;
+  font-size: 14px;
+  box-shadow:
+    inset 0 1px 0 #fff5,
+    0 4px 12px #ff6a282b;
+}
+.store-pair .fs-button svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Separate the live catalog from the artwork at every card width. */
+.store-pair [data-store-showcase] {
+  max-width: 246px;
+  justify-self: center;
+  aspect-ratio: 1.1;
+}
+.store-pair [data-store-showcase] .fs-top {
+  --u: calc(100cqw / 672);
+}
+.store-pair [data-store-showcase] .fs-bottom {
+  --u: calc(100cqw / 518);
+  inset: auto 0 0 auto;
 }
 .converter-promo {
-  --fs-haze-1: rgba(221, 226, 250, 0.8);
+  --fs-haze-1: rgba(213, 204, 255, 0.84);
   --fs-haze-2: rgba(200, 236, 224, 0.6);
 }
 :root[data-theme='dark'] .converter-promo {
-  --fs-haze-1: rgba(98, 88, 190, 0.24);
+  --fs-haze-1: rgba(98, 88, 190, 0.36);
   --fs-haze-2: rgba(65, 130, 108, 0.24);
 }
-@media (max-width: 760px) {
+.store-pair .converter-promo .fs-eyebrow {
+  color: color-mix(in srgb, var(--fs-lavender) 62%, var(--fs-ink));
+}
+/* Browser-based file conversion */
+.fc-flow {
+  container-type: inline-size;
+  width: 100%;
+  max-width: 276px;
+  justify-self: center;
+  color: var(--fs-ink);
+  background: var(--fs-surface);
+  border: 1px solid var(--fs-line-strong);
+  border-radius: clamp(7px, 2cqw, 14px);
+  box-shadow: var(--fs-shadow);
+}
+.fc-flow > svg {
+  display: block;
+  width: 100%;
+}
+.fc-transfer {
+  --u: calc(100cqw / 320);
+  --fc-turn: 4s;
+  text-align: center;
+  font-size: 5.5cqw;
+  font-weight: 800;
+  padding: 0 10% 9%;
+}
+.fc-transfer .fc-bar {
+  background: var(--fs-line-strong);
+  margin-top: 4cqw;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fc-transfer .fc-bar i {
+    animation: none;
+  }
+}
+@media (max-width: 820px) {
   .store-pair {
     grid-template-columns: minmax(0, 1fr);
   }
-  .store-pair .fs-mark {
-    width: 52px;
+}
+@container (max-width: 430px) {
+  #dual .store-pair .fs-hero {
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 0 8px;
+    padding: clamp(12px, 4.5cqw, 16px);
+  }
+  .store-pair .fs-copy {
+    display: contents;
+  }
+  .store-pair .fs-eyebrow {
+    letter-spacing: 0.17em;
   }
   .store-pair .fs-lockup {
-    gap: 12px;
+    margin-bottom: 10px;
+    gap: 6px;
   }
   .store-pair .fs-wordmark {
-    font-size: clamp(22px, 7.7vw, 52px);
+    font-size: clamp(17px, 6cqw, 26px);
   }
   .store-pair .fs-title {
-    font-size: clamp(26px, 7.4vw, 38px);
+    font-size: clamp(15px, 4.6cqw, 18px);
+    margin: 0;
+  }
+  .store-pair .fs-lede {
+    grid-column: 1 / -1;
+    max-width: none;
+    margin-top: 10px;
+  }
+  .store-pair .fs-actions {
+    grid-column: 1 / -1;
+    padding-top: 10px;
+  }
+  .store-pair :is([data-store-showcase], .fc-flow) {
+    grid-column: 2;
+    grid-row: 1 / 4;
+    justify-self: end;
+    width: 100%;
+    max-width: 116px;
+  }
+  .store-pair .fc-flow {
+    max-width: 142px;
   }
 }
 /* Spans the same width as the rail and Released Ports, framed by the same
