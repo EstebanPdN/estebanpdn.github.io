@@ -8,10 +8,31 @@ const root = new URL('../dist/', import.meta.url);
 const dist = decodeURIComponent(root.pathname);
 const server = await serve(dist);
 const routes = (await readdir(dist)).filter((file) => file.endsWith('.html')).sort();
-assert.equal(
-  routes.length,
-  22,
-  'The published routes include all three 3D Zelda projects and the four DuskLight redirects',
+assert.deepEqual(
+  routes,
+  [
+    'a-link-to-the-past.html',
+    'blog.html',
+    'credits.html',
+    'dusklight-beta-01.html',
+    'dusklight-beta-02.html',
+    'dusklight-beta-03.html',
+    'dusklight.html',
+    'forge-converter.html',
+    'forge-store.html',
+    'index.html',
+    'legend-of-doom.html',
+    'mario-kart-64.html',
+    'red-viper-color.html',
+    'skyward-sword-3d.html',
+    'star-fox.html',
+    'super-mario-64-ds.html',
+    'the-minish-cap.html',
+    'twilight-princess-3d.html',
+    'wind-waker-3d.html',
+    'worms-3d.html',
+  ],
+  'Only the blog index is hosted locally alongside the project pages and redirects',
 );
 
 // Both engines by default. "npm run test:browser -- WebKit" checks one.
@@ -60,6 +81,31 @@ for (const [engineName, browserType] of engines) {
       assert.ok(pageState.bodyText.length > 40, `${engineName} ${route}: content rendered`);
       assert.ok(pageState.controller, `${engineName} ${route}: page controller compiled`);
       assert.equal(pageState.theme, 'light', `${engineName} ${route}: saved theme is applied`);
+      if (route === 'blog.html') {
+        const links = await routePage
+          .locator('.blog-feature-link')
+          .evaluateAll((cards) => cards.map((card) => card.href).sort());
+        assert.deepEqual(
+          links,
+          [
+            'https://www.patreon.com/EstebanPdN/posts/mario-kart-64-v2-174403058',
+            'https://www.patreon.com/EstebanPdN/posts/legend-of-doom-1-168241411',
+            'https://www.patreon.com/EstebanPdN/posts/how-i-develop-174402976',
+            'https://www.patreon.com/EstebanPdN/posts/welcome-to-my-166325486',
+          ].sort(),
+        );
+      }
+      if (route === 'a-link-to-the-past.html') {
+        for (const width of [1280, 375]) {
+          await routePage.setViewportSize({ width, height: 900 });
+          const chapters = await routePage
+            .locator('.quest-index a')
+            .evaluateAll((items) => items.map((item) => item.offsetTop));
+          assert.equal(chapters.length, 5);
+          assert.equal(new Set(chapters).size, 1);
+        }
+        await routePage.setViewportSize({ width: 1280, height: 900 });
+      }
       // The page skin may change between games, but a release group uses one scale.
       const group = routePage.locator('[data-port-release]');
       if (await group.count()) {
