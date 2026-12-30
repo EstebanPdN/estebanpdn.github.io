@@ -83,7 +83,7 @@ const consoleMedia = {
   dusklight: {
     name: 'Twilight Princess 3D',
     platform: 'GAMECUBE → NEW NINTENDO 3DS',
-    description: 'Explore Hyrule.\nTap to change gear.',
+    description: 'Do you ever feel a strange\nsadness as dusk falls?',
     logo: ['logos/twilight-princess-3d-outline.webp', 1200, 828, '0 0 1200 828'],
     // Azahar recording of v1.0: open the inventory from the lower-screen map.
     top: [
@@ -153,7 +153,7 @@ const consoleMedia = {
   worms: {
     name: 'Worms 3D',
     platform: 'GAMECUBE → NEW NINTENDO 3DS',
-    description: 'Aim your shot.\nWatch the radar below.',
+    description: 'The worms are back,\nand so is the chaos.',
     logo: ['worms/logo.webp', 1200, 600, '0 0 1200 600'],
     top: ['captures/worms-3d/tower.webp', 720, 240, '0 0 400 240'],
     bottom: ['captures/worms-3d/tower.webp', 720, 240, '400 0 320 240'],
@@ -169,7 +169,7 @@ const consoleMedia = {
   windwaker: {
     name: 'Wind Waker 3D',
     platform: 'GAMECUBE → NEW NINTENDO 3DS',
-    description: 'Sail the Great Sea.\nChart your course below.',
+    description: 'The sea is calling.\nAdventure awaits.',
     logo: ['forge-converter/windwaker-logo.webp', 1015, 579, '0 0 1015 579'],
     top: ['wind-waker/hd-lookout-en.webp', 400, 240, '0 0 400 240'],
     bottom: ['wind-waker/chart-en.webp', 320, 240, '0 0 320 240'],
