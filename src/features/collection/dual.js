@@ -948,7 +948,7 @@ async function runFilterTransitions() {
       next.hidden = false;
       context.textContent =
         visibleFilter === 'community'
-          ? 'Live progress from the teams behind the games, with links to their code and PC projects.'
+          ? 'Live progress from the teams behind the games, with links to their code.'
           : 'My work adapting games to Nintendo 3DS.';
       stage.style.height = 'auto';
       const height = stage.getBoundingClientRect().height;

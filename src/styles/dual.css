@@ -532,6 +532,7 @@
 }
 .progress-filters button {
   position: relative;
+  text-align: center;
   background: #ffffffa0;
   border-radius: 14px;
   padding: 13px 21px;
@@ -541,11 +542,6 @@
   font-size: 16px;
   font-weight: 800;
   color: #7a8b95;
-}
-.progress-filters button span {
-  font-size: 12px;
-  opacity: 0.6;
-  margin-left: 12px;
 }
 .progress-filters button[aria-pressed='true'] {
   color: #3c5564;
@@ -619,7 +615,7 @@
   gap: 12px;
   font-size: 12px;
   font-weight: 700;
-  margin: 16px 0 8px;
+  margin: 7px 0 8px;
   color: #7c8f99;
 }
 .progress-meta a:hover {
@@ -864,9 +860,6 @@
   .progress-filters button {
     padding: 12px 14px;
     font-size: 14px;
-  }
-  .progress-filters button span {
-    display: none;
   }
   .progress-grid {
     grid-template-columns: 1fr;
@@ -2730,7 +2723,6 @@
   color: var(--port-color);
 }
 .progress-meta {
-  margin-top: 20px;
   color: #5e717c;
 }
 .progress-meta strong {
@@ -2797,9 +2789,6 @@
 @media (max-width: 600px) {
   .progress-card {
     gap: 16px;
-  }
-  .progress-meta {
-    margin-top: 17px;
   }
   .progress-art {
     width: 62px;

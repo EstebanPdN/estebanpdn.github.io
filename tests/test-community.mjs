@@ -113,6 +113,13 @@ assert.equal(
   '2026-10-02T01:00:00Z',
   'Activity is separate from an older progress report',
 );
+const compactCard = renderCard(game, live.projects.game);
+assert.match(compactCard, /Checked /);
+assert.ok(compactCard.includes('href="https://github.com/team/game"'));
+assert.doesNotMatch(
+  compactCard,
+  /Last commit|community-commit-message|community-related|team\/port|PC port/,
+);
 const hostile = renderCard(
   { ...game, name: '<script>alert(1)</script>' },
   {

@@ -214,20 +214,12 @@ export function renderCatalog(catalog, states = {}, completedOpen = true) {
   return `${completed.length ? `<details class="progress-completed" id="community-completed" data-progress-completed${completedOpen ? ' open' : ''}><summary><span class="progress-group-label">Completed decompilations <span class="progress-group-count">${completed.length}</span><small>100% of the tracked code metric</small></span><span class="progress-disclosure-action"><span class="progress-action-hide">Hide<span class="progress-action-suffix"> completed</span></span><span class="progress-action-show">Show<span class="progress-action-suffix"> completed</span></span><span class="progress-disclosure-mark" aria-hidden="true"></span></span></summary><div class="progress-grid">${cards(completed)}</div></details>` : ''}${ongoing.length ? `<section class="progress-ongoing" aria-labelledby="community-ongoing-title"><div class="progress-group-heading"><h2 id="community-ongoing-title">In progress <span class="progress-group-count">${ongoing.length}</span></h2><p>Closest to completion first · unavailable metrics last</p></div><div class="progress-grid">${cards(ongoing)}</div></section>` : ''}`;
 }
 export function renderCard(project, state = {}) {
-  const progress = state.progress ?? {},
-    activity = state.activity ?? {};
+  const progress = state.progress ?? {};
   const projectURL = project.url ?? `https://github.com/${project.repo}${project.sourcePath ?? ''}`;
   const author = project.owner ?? project.repo?.split('/')[0] ?? '';
-  const activityText = project.repo
-    ? activity.date
-      ? link(
-          activity.url,
-          `Last commit ${escape(dateText(activity.date))}${activity.sha ? ` · ${escape(activity.sha)}` : ''}`,
-        )
-      : link(`https://github.com/${project.repo}/commits`, `Repository activity`)
-    : progress.reportAt
-      ? link(projectURL, `Tracker updated ${escape(dateText(progress.reportAt))}`)
-      : link(projectURL, 'Open progress tracker');
+  const trackerLink = project.repo
+    ? ''
+    : `<p class="community-tracker">${link(projectURL, progress.reportAt ? `Tracker updated ${escape(dateText(progress.reportAt))}` : 'Open progress tracker')}</p>`;
   const value = percentage(progress.value),
     available = value !== null;
   const source =
@@ -246,14 +238,5 @@ export function renderCard(project, state = {}) {
   const bar = available
     ? `<div class="port-progress" role="progressbar" aria-label="${escape(project.name)} ${escape(progress.label)}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${value}"><span style="width:${value}%"></span></div>`
     : '<div class="unknown-progress" aria-hidden="true"></div>';
-  const related = project.related
-    .map((item) => {
-      const info = state.related?.[item.repo ?? item.name] ?? {};
-      const url = item.repo ? `https://github.com/${item.repo}` : item.url;
-      const status = info.status ?? item.announcement ?? 'View project';
-      const release = info.tag ? ` ${link(info.url, escape(info.tag))}` : '';
-      return `<div class="community-related-item">${link(url, `${escape(item.kind)} <span aria-hidden="true"></span>`, 'community-badge')}<span>${link(url, escape(item.name))} · ${escape(status)}${release}${info.stale ? ' · cached' : ''}</span></div>`;
-    })
-    .join('');
-  return `<article class="progress-card community-card" data-community-id="${escape(project.id)}"><div class="progress-art game-icon">${art}</div><div class="progress-content"><h3>${link(projectURL, `${escape(project.name)}<span class="progress-open" aria-hidden="true"></span>`)}</h3><p>${escape(project.platform)} · ${escape(author)}</p><div class="progress-meta"><span>${available && value === 100 ? '100% of this metric' : available ? 'In progress' : 'Source available'}</span><strong>${metric}</strong></div>${bar}<p class="community-measure">${link(source, escape(progress.label ?? project.progress.label ?? (available ? 'Matching code · decomp.dev' : 'No public progress metric')))}<br><span>${escape(progress.version ?? project.progress.version)}</span></p><p class="community-activity">${activityText}${activity.stale && activity.date ? ' · cached' : ''}</p>${activity.message ? `<p class="community-commit-message">${escape(activity.message)}</p>` : ''}<p class="community-check">${progress.checkedAt && available ? `${progress.stale ? 'Cached' : 'Checked'} ${escape(dateText(progress.checkedAt))}` : 'Live percentage unavailable'}${progress.reportAt ? ` · Report ${escape(dateText(progress.reportAt))}` : ''}</p>${project.note ? `<p class="community-detail">${escape(project.note)}</p>` : ''}${related ? `<div class="community-related">${related}</div>` : `<p class="community-no-port">${escape(project.noPortNote ?? 'No PC project linked yet.')}</p>`}</div></article>`;
+  return `<article class="progress-card community-card" data-community-id="${escape(project.id)}"><div class="progress-art game-icon">${art}</div><div class="progress-content"><h3>${link(projectURL, `${escape(project.name)}<span class="progress-open" aria-hidden="true"></span>`)}</h3><p>${escape(project.platform)} · ${escape(author)}</p><div class="progress-meta"><span>${available && value === 100 ? '100% of this metric' : available ? 'In progress' : 'Source available'}</span><strong>${metric}</strong></div>${bar}<p class="community-measure">${link(source, escape(progress.label ?? project.progress.label ?? (available ? 'Matching code · decomp.dev' : 'No public progress metric')))}<br><span>${escape(progress.version ?? project.progress.version)}</span></p>${trackerLink}<p class="community-check">${progress.checkedAt && available ? `Checked ${escape(dateText(progress.checkedAt))}${progress.stale ? ' · cached' : ''}` : 'Live percentage unavailable'}${progress.reportAt ? ` · Report ${escape(dateText(progress.reportAt))}` : ''}</p>${project.note ? `<p class="community-detail">${escape(project.note)}</p>` : ''}</div></article>`;
 }
