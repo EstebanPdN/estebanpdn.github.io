@@ -24,7 +24,6 @@
   "red-viper-color.js": "src/features/games/red-viper-color.js",
   "starfox.js": "src/features/games/starfox.js",
   "workshop-pages.js": "src/features/games/workshop-pages.js",
-  "blog-post.js": "src/features/blog/blog-post.js",
   "tracker-feed.mjs": "src/features/community/tracker-feed.mjs",
   "worms3d.js": "src/features/games/worms3d.js",
   "store-showcase.js": "src/features/store/store-showcase.js",

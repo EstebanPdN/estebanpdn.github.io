@@ -9,9 +9,9 @@ EstebanPdN’s static Nintendo 3DS project portfolio. [Visit the site](https://e
   <a href="https://www.patreon.com/c/EstebanPdN"><img src="public/assets/brand/patreon.svg" alt="Support on Patreon" width="216" height="46"></a>
 </p>
 
-This project was developed with the help of [OpenAI Codex](https://openai.com/codex/) and [Claude Code](https://claude.com/product/claude-code). Learn more about the development process [here](AI_DEVELOPMENT.md).
+This project was developed with the help of [OpenAI Codex](https://openai.com/codex/) and [Claude Code](https://claude.com/product/claude-code). Learn more about the development process [here](https://www.patreon.com/EstebanPdN/posts/how-i-develop-174402976).
 
-[Read the Mario Kart 64 v2.0 post](https://estebanpdn.github.io/blog-mario-kart-64-v2-0.html).
+[Read the Mario Kart 64 v2.0 post](https://www.patreon.com/EstebanPdN/posts/mario-kart-64-v2-174403058).
 
 ## Run locally
 

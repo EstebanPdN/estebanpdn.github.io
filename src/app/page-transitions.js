@@ -17,8 +17,6 @@
     'skyward-sword-3d.html',
     'wind-waker-3d.html',
     'blog.html',
-    'development.html',
-    'blog-mario-kart-64-v2-0.html',
     'forge-store.html',
     'forge-converter.html',
   ]);
@@ -229,7 +227,6 @@
     const colors = {
       'index.html': dark ? '#1b1b1d' : '#f7f9fa',
       'blog.html': dark ? '#1b1b1d' : '#f7f9fa',
-      'blog-mario-kart-64-v2-0.html': dark ? '#1b1b1d' : '#f7f9fa',
       'the-minish-cap.html': dark ? '#243921' : '#426521',
       'a-link-to-the-past.html': '#10271f',
       'legend-of-doom.html': '#086563',
