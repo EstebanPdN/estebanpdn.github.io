@@ -17,7 +17,7 @@
 }
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 26px;
+  scroll-padding-top: var(--forge-header-height, 100px);
 }
 body {
   margin: 0;
@@ -243,13 +243,6 @@ svg.svg-defs {
   color: #c1d0c3;
   margin-top: 20px;
 }
-.hero-actions {
-  display: flex;
-  gap: 25px;
-  align-items: center;
-  flex-wrap: wrap;
-  margin-top: 28px;
-}
 .gold-button,
 .red-button,
 .outline-button {
@@ -343,16 +336,33 @@ svg.svg-defs {
   font-size: 12px;
   letter-spacing: 0.5px;
   padding: 25px 12px;
-  transition:
-    background 0.25s,
-    color 0.25s;
+  position: relative;
+  transition: color 0.24s;
+}
+.quest-index a::after {
+  content: '';
+  position: absolute;
+  inset: auto 8% 12% 8%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold) 28% 72%, transparent);
+  transform: scaleX(0);
+  transition: transform 0.28s ease;
+}
+.quest-index a:is(:hover, :focus-visible, :active, [aria-current]) {
+  color: #f4e4b3;
+}
+.quest-index a:is(:hover, :focus-visible, :active, [aria-current])::after {
+  transform: scaleX(1);
 }
 .quest-index a:focus-visible {
-  outline-offset: -3px;
+  outline-offset: -4px;
+  border-radius: 18px;
 }
-.quest-index a:hover {
-  background: #a1b0810c;
-  color: #f4e4b3;
+.room-heading .eyebrow,
+.new-heading .eyebrow,
+.hardware-copy > .eyebrow,
+.manual-heading .eyebrow {
+  font-size: clamp(10px, 1vw, 12px);
 }
 .quest-index b {
   font:
@@ -468,9 +478,9 @@ svg.svg-defs {
   border-bottom: 5px solid #263c37;
 }
 .room-heading {
-  display: flex;
-  justify-content: space-between;
-  gap: 60px;
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 70px;
   align-items: flex-end;
   margin-bottom: 48px;
 }
@@ -486,7 +496,7 @@ svg.svg-defs {
 .room-heading > p {
   font-size: 14px;
   line-height: 1.9;
-  max-width: 280px;
+  max-width: 48ch;
   padding-bottom: 6px;
   color: #a7b5c1;
 }
@@ -503,6 +513,7 @@ svg.svg-defs {
   margin: auto;
 }
 .new-console {
+  display: block;
   width: 100%;
   height: auto;
   overflow: visible;
@@ -516,14 +527,17 @@ svg.svg-defs {
   margin-top: 22px;
 }
 .console-display {
-  height: 100%;
-  background: #070b12;
-}
-.gallery-stage {
   position: relative;
+}
+/* Match the upper LCD within the console's 1320 by 1420 viewBox. */
+.gallery-stage {
+  position: absolute;
   display: block;
-  width: 100%;
-  height: 100%;
+  top: 8.028%;
+  left: 17.045%;
+  width: 65.985%;
+  height: 36.831%;
+  overflow: hidden;
   padding: 0;
   background: #000;
   border: none;
@@ -537,25 +551,32 @@ svg.svg-defs {
 }
 .gallery-stage > span {
   position: absolute;
-  right: 12px;
-  bottom: 12px;
+  right: 4px;
+  bottom: 4px;
   background: #000a;
   color: #fff;
   font:
-    25px 'VT323',
+    12px 'VT323',
     monospace;
-  padding: 2px 9px;
+  padding: 2px 5px;
   opacity: 0.9;
 }
 .gallery-stage:hover > span {
   background: #143a29;
 }
-.gallery-thumbs {
-  display: flex;
-  gap: 10px;
-  justify-content: center;
+#gallery .console-column .gallery-thumbs.scene-thumbs {
+  justify-content: flex-start;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 3px;
   margin: 30px auto 0;
-  max-width: 465px;
+}
+#gallery .console-column .scene-thumbs.gallery-thumbs > .gallery-thumb {
+  flex-basis: calc((100% - 24px) / 3);
+}
+@media (max-width: 1050px) {
+  #gallery .console-column .scene-thumbs.gallery-thumbs > .gallery-thumb {
+    flex-basis: calc((100% - 12px) / 2);
+  }
 }
 .gallery-thumb {
   background: #0c1423;
@@ -563,7 +584,6 @@ svg.svg-defs {
   color: #aebaca;
   position: relative;
   padding: 5px 5px 8px;
-  width: calc((100% - 20px) / 3);
   transition:
     background 0.2s,
     border-color 0.2s,
@@ -616,13 +636,6 @@ svg.svg-defs {
   font-size: 12px;
   color: #a8b4c0;
   line-height: 1.8;
-}
-.preview-note {
-  font-size: 9px;
-  color: #a0a9b5;
-  letter-spacing: 0.5px;
-  text-align: center;
-  margin-top: 3px;
 }
 .inventory-column {
   padding-top: 10px;
@@ -761,7 +774,7 @@ svg.svg-defs {
   border-color: #e0d9b6;
 }
 .mode-diagram {
-  width: 160px;
+  width: min(88%, 320px);
   aspect-ratio: 5/3;
   border: 2px solid #8c9faf;
   margin: 24px auto 15px;
@@ -783,8 +796,8 @@ svg.svg-defs {
     height 0.35s;
 }
 .mode-diagram svg {
-  width: 35px;
-  height: 31px;
+  width: 56px;
+  height: 49px;
   fill: #c9b475;
   transition: transform 0.35s;
 }
@@ -797,8 +810,8 @@ svg.svg-defs {
 }
 .mode-diagram > span {
   position: absolute;
-  bottom: -18px;
-  font-size: 7px;
+  bottom: -21px;
+  font-size: 9px;
   letter-spacing: 1px;
   color: #8ea0b3;
   white-space: nowrap;
@@ -818,11 +831,6 @@ svg.svg-defs {
   font-size: 12px;
   line-height: 1.75;
   color: #a8b6c5;
-}
-.diagram-note {
-  font-size: 10px;
-  line-height: 1.6;
-  color: #889db3;
 }
 .hardware-section {
   background: #e2e9e3;
@@ -986,18 +994,42 @@ code {
   letter-spacing: 0.2px;
   font-size: 13px;
 }
+.setup-steps a {
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.button-combo {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: middle;
+  white-space: nowrap;
+}
 kbd {
   display: inline-grid;
-  min-width: 22px;
-  height: 22px;
   place-items: center;
-  border: 1px solid #8b947b;
-  border-bottom-width: 2px;
-  border-radius: 4px;
+  width: 24px;
+  height: 24px;
+  vertical-align: middle;
+  border-radius: 50%;
   font:
-    600 11px 'Archivo',
+    700 12px/1 'Archivo',
     sans-serif;
-  margin-inline: 1px;
+  color: #fff;
+  background: radial-gradient(circle at 40% 20%, #5e6462, #292f31 82%);
+  border: 1px solid #969e95;
+  box-shadow:
+    inset 0 1px 1px #ffffff40,
+    0 2px 0 #101e1c;
+  margin: 0 2px 2px;
+}
+kbd.shoulder {
+  width: 32px;
+  border-radius: 12px 6px 6px 6px;
+}
+kbd.shoulder + kbd.shoulder {
+  border-radius: 6px 12px 6px 6px;
 }
 .faq-layout {
   display: grid;
@@ -1336,9 +1368,6 @@ kbd {
   .hero-copy {
     width: 53%;
   }
-  .hero-actions {
-    gap: 15px;
-  }
   .hero-copy h1 > span {
     font-size: 26px;
     margin-left: 65px;
@@ -1354,11 +1383,10 @@ kbd {
     grid-template-columns: 1fr 1fr;
   }
   .room-heading {
-    gap: 30px;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
   }
-  .room-heading > p {
-    max-width: 245px;
-  }
+
   .inventory-box {
     padding: 17px;
   }
@@ -1458,15 +1486,6 @@ kbd {
     margin: 17px auto 0;
     font-size: 13px;
     max-width: 365px;
-  }
-  .hero-actions {
-    justify-content: center;
-    margin-top: 20px;
-    gap: 18px;
-  }
-  .hero-actions .gold-button {
-    padding: 12px 14px;
-    font-size: 11px;
   }
   .quiet-link {
     font-size: 11px;
@@ -1577,9 +1596,6 @@ kbd {
   }
   .gallery-caption {
     min-height: 104px;
-  }
-  .preview-note {
-    margin-top: 4px;
   }
   .inventory-column {
     padding: 0;
@@ -1811,9 +1827,6 @@ kbd {
   .hero-line {
     font-size: 27px;
   }
-  .hero-actions {
-    gap: 14px;
-  }
   .quest-index a {
     font-size: 10px;
     gap: 9px;
@@ -1884,8 +1897,26 @@ kbd {
   z-index: -1;
   inset: 0;
   background: linear-gradient(115deg, #cfc18a, #f0e6b8 48%, #dbcc94);
-  border: 1px solid #d4c380;
-  box-shadow: 0 8px 25px #0002;
+  border: 2px solid #e6cd85;
+  box-shadow:
+    inset 0 0 0 4px #3e432c,
+    inset 0 0 0 6px #a88949,
+    inset 0 0 0 8px #f9e9b7,
+    0 10px 28px #0004;
+}
+.hero-copy h1::after {
+  content: '';
+  position: absolute;
+  inset: 11px;
+  border: 1px solid #826a35;
+  pointer-events: none;
+  background:
+    linear-gradient(#826a35 0 0) top left,
+    linear-gradient(#826a35 0 0) top right,
+    linear-gradient(#826a35 0 0) bottom left,
+    linear-gradient(#826a35 0 0) bottom right;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
 }
 .hero-copy h1 img {
   display: block;
@@ -1999,6 +2030,42 @@ kbd {
 
 .gallery-thumb:last-child > svg {
   image-rendering: auto;
+}
+/* Reserve the same caption row below the two previews. */
+@media (min-width: 761px) {
+  .console-column,
+  .inventory-column,
+  .display-guide {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  .display-guide {
+    flex: 1;
+  }
+  .console-column .scene-thumbs {
+    width: 100%;
+  }
+  .console-column .gallery-caption,
+  .display-guide .mode-description {
+    min-height: 112px;
+    margin-top: auto;
+    padding-top: 8px;
+    width: 100%;
+  }
+  .display-guide .mode-diagram {
+    margin-bottom: 34px;
+  }
+  .gallery-caption h3,
+  .mode-description h4 {
+    font:
+      500 16px/1.25 'Archivo',
+      sans-serif;
+  }
+  .gallery-caption p,
+  .mode-description p {
+    line-height: 1.8;
+  }
 }
 /* Keep the framing visible while its dimensions move continuously. */
 .mode-description {
@@ -2229,10 +2296,12 @@ kbd {
 .new-more .new-list {
   margin-top: 0;
 }
+.new-copy .text-link,
 .new-more .text-link {
   display: inline-block;
   margin-top: 10px;
   color: var(--gold);
+  border-color: currentColor;
 }
 .new-more code {
   color: #efe9cc;

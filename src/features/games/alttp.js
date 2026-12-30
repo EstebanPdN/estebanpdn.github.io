@@ -7,6 +7,45 @@
     return element.animate(frames, { duration: 300, easing: ease, ...options });
   };
 
+  const chapters = document.querySelectorAll('.quest-index a');
+  function markChapter() {
+    for (const link of chapters) {
+      if (link.hash === location.hash) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+  markChapter();
+  window.addEventListener('hashchange', markChapter);
+  window.addEventListener('popstate', markChapter);
+  for (const link of chapters) {
+    link.addEventListener('click', (event) => {
+      if (
+        event.defaultPrevented ||
+        event.button !== 0 ||
+        event.metaKey ||
+        event.ctrlKey ||
+        event.shiftKey ||
+        event.altKey
+      )
+        return;
+      const target = document.getElementById(link.hash.slice(1));
+      if (!target) return;
+      event.preventDefault();
+      if (location.hash !== link.hash) {
+        history.replaceState(
+          { ...history.state, forgeScroll: [scrollX, scrollY] },
+          '',
+          location.href,
+        );
+        history.pushState(null, '', link.hash);
+      }
+      markChapter();
+      target.setAttribute('tabindex', '-1');
+      target.focus({ preventScroll: true });
+      target.scrollIntoView({ behavior: reduced.matches ? 'instant' : 'smooth', block: 'start' });
+    });
+  }
+
   const accordions = [...document.querySelectorAll('.faq-item, .art-credits')];
   const states = new WeakMap();
   function expand(details, open) {
@@ -64,19 +103,19 @@
     map: [
       'THE LOWER SCREEN',
       'Never lose your way.',
-      'Follow your position on a live overworld map, or check the floor you are exploring inside a dungeon, each with its own colors. Hyrule stays close at hand.',
+      'Follow your position on a live overworld map, or check the floor you are exploring inside a dungeon, each with its own colors.',
       'Overworld map · Dungeon floors · Gear',
     ],
     items: [
       'EQUIPMENT & TOUCH',
-      'The right tool. Within reach.',
-      'Select an item on the lower touchscreen and keep track of your equipment without covering the adventure on the upper display. L and R can cycle items too.',
+      'Keep your items close',
+      'Select an item on the lower touchscreen and keep track of your equipment without pausing the game. L and R can cycle items too.',
       'Touch item grid · Equipment page · L/R switching',
     ],
     screen: [
       'YOUR OWN PERSPECTIVE',
       'A little more room to explore.',
-      'Choose Wide, Original or Stretch, plus camera, zoom and top HUD, in Settings → Screen. Each ROM profile remembers its own display preferences and saves.',
+      'Choose Wide, Original or Stretch, plus camera, zoom and top HUD, in Settings → Screen.',
       '400 × 240 Wide · 256 × 224 Original · Stretch',
     ],
   };
@@ -107,7 +146,7 @@
   const modes = {
     wide: [
       'A wider window into Hyrule.',
-      'Native 400 × 240. Choose Standard or Fixed camera behavior in Settings → Screen.',
+      'Native 400 × 240. Choose Standard or Fixed camera in Settings → Screen.',
     ],
     original: [
       'The original proportions.',

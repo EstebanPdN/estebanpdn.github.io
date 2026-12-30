@@ -103,6 +103,45 @@ for (const [engineName, browserType] of engines) {
             .evaluateAll((items) => items.map((item) => item.offsetTop));
           assert.equal(chapters.length, 5);
           assert.equal(new Set(chapters).size, 1);
+          const layout = await routePage.evaluate(async () => {
+            await document.fonts.ready;
+            const rail = document.querySelector('.scene-thumbs');
+            const first = rail.querySelector('.gallery-thumb');
+            const fullCards = () => {
+              const box = rail.getBoundingClientRect();
+              const visible = [...rail.children]
+                .map((el) => el.getBoundingClientRect())
+                .filter((rect) => rect.right > box.left + 1 && rect.left < box.right - 1);
+              return (
+                visible.length > 0 &&
+                visible.every((rect) => rect.left >= box.left - 1 && rect.right <= box.right + 1)
+              );
+            };
+            rail.scrollLeft = 0;
+            const start =
+              fullCards() &&
+              first.getBoundingClientRect().left >= rail.getBoundingClientRect().left - 1;
+            await new Promise((resolve) =>
+              requestAnimationFrame(() => requestAnimationFrame(resolve)),
+            );
+            document.getElementById('gallery-scroll-next').click();
+            await new Promise((resolve) =>
+              requestAnimationFrame(() => requestAnimationFrame(resolve)),
+            );
+            const moved = rail.scrollLeft > 0 && fullCards();
+            rail.scrollLeft = 0;
+            const top = (id) => document.getElementById(id).getBoundingClientRect().top;
+            return {
+              start,
+              moved,
+              aligned: Math.abs(top('gallery-title') - top('mode-title')) <= 2,
+            };
+          });
+          assert.ok(
+            layout.start && layout.moved,
+            engineName + ': complete gallery cards at ' + width,
+          );
+          if (width === 1280) assert.ok(layout.aligned, engineName + ': aligned view captions');
         }
         await routePage.setViewportSize({ width: 1280, height: 900 });
       }

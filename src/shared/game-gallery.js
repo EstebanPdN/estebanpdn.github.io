@@ -14,6 +14,12 @@
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const toggle = document.getElementById('gallery-autoplay');
   const rail = document.querySelector('.scene-thumbs');
+  // Some galleries fit a whole number of cards. Align scripted moves as well as touch swipes.
+  function alignedOffset(left) {
+    if (!rail.hasAttribute('data-align-cards') || thumbs.length < 2) return left;
+    const step = thumbs[1].getBoundingClientRect().left - thumbs[0].getBoundingClientRect().left;
+    return step > 0 ? Math.round(left / step) * step : left;
+  }
   const scrollControls = document.getElementById('gallery-scroll-controls');
   const slider = document.getElementById('gallery-scroll');
   const scrollPrevious = document.getElementById('gallery-scroll-previous');
@@ -160,7 +166,11 @@
           : selectedBounds.right > bounds.right
             ? selectedBounds.right - bounds.right
             : 0;
-      if (delta) rail.scrollBy({ left: delta, behavior: reduced.matches ? 'instant' : 'smooth' });
+      if (delta)
+        rail.scrollTo({
+          left: alignedOffset(rail.scrollLeft + delta),
+          behavior: reduced.matches ? 'instant' : 'smooth',
+        });
     }
     decode(source(thumbs[(current + 1) % thumbs.length])).catch(() => {});
     await Promise.all(paints);
@@ -226,8 +236,8 @@
     }
     function browse(direction) {
       hold();
-      rail.scrollBy({
-        left: direction * rail.clientWidth * 0.8,
+      rail.scrollTo({
+        left: alignedOffset(rail.scrollLeft + direction * rail.clientWidth * 0.8),
         behavior: reduced.matches ? 'instant' : 'smooth',
       });
     }
@@ -235,7 +245,9 @@
     scrollNext.addEventListener('click', () => browse(1));
     slider.addEventListener('input', () => {
       hold();
-      rail.scrollLeft = ((rail.scrollWidth - rail.clientWidth) * Number(slider.value)) / 100;
+      rail.scrollLeft = alignedOffset(
+        ((rail.scrollWidth - rail.clientWidth) * Number(slider.value)) / 100,
+      );
     });
     rail.addEventListener('scroll', updateScroll, { passive: true });
     if ('ResizeObserver' in window) new ResizeObserver(updateScroll).observe(rail);
