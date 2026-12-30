@@ -43,7 +43,7 @@ const consoleMedia = {
   alttp: {
     name: 'A Link to the Past',
     platform: 'SUPER NINTENDO → NINTENDO 3DS',
-    description: 'Explore both worlds.\nKeep your map in reach.',
+    description: 'The adventure you grew up with,\nnow on two screens.',
     logo: ['logos/a-link-to-the-past.png', 1200, 1066, '0 0 1200 1066'],
     top: [
       'captures/a-link-to-the-past/v4-ice.mp4',
