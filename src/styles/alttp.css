@@ -328,11 +328,16 @@ svg.svg-defs {
   border-bottom: 1px solid #c9b36950;
 }
 .quest-index > .wrap {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  display: flex;
+  justify-content: space-between;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--gold) transparent;
 }
 .quest-index a {
   display: flex;
+  flex: none;
+  white-space: nowrap;
   align-items: center;
   gap: 18px;
   font-size: 12px;
@@ -341,6 +346,9 @@ svg.svg-defs {
   transition:
     background 0.25s,
     color 0.25s;
+}
+.quest-index a:focus-visible {
+  outline-offset: -3px;
 }
 .quest-index a:hover {
   background: #a1b0810c;
@@ -1318,6 +1326,10 @@ kbd {
   }
 }
 @media (max-width: 1050px) {
+  .quest-index a {
+    padding-inline: 6px;
+    gap: 10px;
+  }
   .wrap {
     width: calc(100% - 70px);
   }
@@ -1470,16 +1482,12 @@ kbd {
     font-size: 8px;
   }
   .quest-index > .wrap {
-    grid-template-columns: 1fr 1fr;
     column-gap: 20px;
   }
   .quest-index a {
     padding: 16px 0;
     gap: 14px;
     font-size: 11px;
-  }
-  .quest-index a:nth-child(-n + 2) {
-    border-bottom: 1px solid #7b906144;
   }
   .quest-index b {
     font-size: 21px;
