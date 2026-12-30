@@ -23,7 +23,7 @@ const consoleMedia = {
   minish: {
     name: 'The Minish Cap',
     platform: 'GAME BOY ADVANCE → NINTENDO 3DS',
-    description: 'Dig through Mount Crenel.\nTap to swap items.',
+    description: 'Rediscover Hyrule,\none tiny step at a time.',
     logo: ['logos/the-minish-cap.png', 844, 439, '0 0 844 439'],
     top: [
       'captures/the-minish-cap/crenel-dig.mp4',
@@ -124,7 +124,7 @@ const consoleMedia = {
   sm64ds: {
     name: 'Super Mario 64 DS',
     platform: 'NINTENDO DS → NINTENDO 3DS',
-    description: 'Move with the Circle Pad.\nKeep the map below.',
+    description: 'Step through the\ncastle doors once again.',
     logo: ['logos/super-mario-64-ds-clean.svg', 1925, 992, '0 0 1925 992'],
     top: [
       'captures/super-mario-64-ds/castle-grounds.mp4',
@@ -161,7 +161,7 @@ const consoleMedia = {
   mutiny: {
     name: 'Mutiny',
     platform: 'FLASH → NINTENDO 3DS',
-    description: 'Pull back, let go.\nThrow with the stylus.',
+    description: 'A Flash-era pirate adventure,\nready to play again.',
     logo: ['forge-store/banners/mutiny-logo.webp', 632, 216, '0 0 632 216'],
     top: ['captures/mutiny/aim.webp', 720, 240, '0 0 400 240'],
     bottom: ['captures/mutiny/aim.webp', 720, 240, '400 0 320 240'],
